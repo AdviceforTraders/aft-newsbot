@@ -1,0 +1,4 @@
+__pycache__/
+.env
+.tools/
+state.json.bak

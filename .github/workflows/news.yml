@@ -1,0 +1,46 @@
+name: Discord news
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"     # every 15 minutes (GitHub may run it a few minutes late)
+  workflow_dispatch:            # "Run workflow" button for a manual run
+    inputs:
+      brief:
+        description: "Post the morning brief now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write               # lets the bot save state.json (what it already posted)
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Post news
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK_CRYPTO: ${{ secrets.DISCORD_WEBHOOK_CRYPTO }}
+          DISCORD_WEBHOOK_STOCKS: ${{ secrets.DISCORD_WEBHOOK_STOCKS }}
+          DISCORD_WEBHOOK_ALERTS: ${{ secrets.DISCORD_WEBHOOK_ALERTS }}
+          DISCORD_WEBHOOK_BRIEF: ${{ secrets.DISCORD_WEBHOOK_BRIEF }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LOGO_URL: ${{ vars.LOGO_URL }}
+          KEYWORDS: ${{ vars.KEYWORDS }}
+        run: python bot.py ${{ github.event.inputs.brief == 'true' && '--brief' || '' }}
+      - name: Save state
+        run: |
+          git config user.name "newsbot"
+          git config user.email "newsbot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "Update news state" && git push)
