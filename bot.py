@@ -54,6 +54,7 @@ KEYWORDS = [k.strip().lower() for k in os.getenv("KEYWORDS", "").split(",") if k
 
 BOT_NAME = os.getenv("BOT_NAME", "Advice for Traders")
 LOGO_URL = os.getenv("LOGO_URL", "")
+ALERT_ROLE_ID = os.getenv("ALERT_ROLE_ID", "").strip()                   # Discord role pinged on price alerts (optional)
 FOOTER = "Advice for Traders • News only, not financial advice"
 MODEL = "claude-opus-5-5"
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
@@ -262,6 +263,8 @@ def post(kind, payload, dry):
         if not dry:
             print(f"  ! no webhook set for '{kind}'; printing instead", file=sys.stderr)
         e = payload["embeds"][0]
+        if payload.get("content"):
+            print(f"\n[{kind}] content: {payload['content']}", end="")
         print(f"\n[{kind}] {e.get('title', '')}\n  {e.get('description', '')[:300]}")
         return True
     body = json.dumps(payload).encode()
@@ -325,7 +328,12 @@ def price_alerts(state, prices, dry):
         if last and now() - last < timedelta(hours=ALERT_COOLDOWN_H):
             continue
         up = chg > 0
-        post("alerts", {"embeds": [{
+        payload = {"allowed_mentions": {"parse": []}}
+        if ALERT_ROLE_ID.isdigit():
+            # ping only this role; never @everyone or users
+            payload["content"] = f"<@&{ALERT_ROLE_ID}> {sym} just moved {'+' if up else ''}{chg:.1f}%"
+            payload["allowed_mentions"] = {"parse": [], "roles": [ALERT_ROLE_ID]}
+        post("alerts", {**payload, "embeds": [{
             "title": f"{'🟢' if up else '🔴'} {sym} {'+' if up else ''}{chg:.1f}% in 24h",
             "description": f"**{sym}** is trading at **{fmt_price(price)}**, {'up' if up else 'down'} {abs(chg):.1f}% over the last 24 hours.\nVolatility is up: size positions carefully and know your invalidation point.",
             "color": 0x2ECC71 if up else 0xE74C3C,
