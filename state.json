@@ -1,0 +1,82 @@
+{
+ "alerts": {
+  "ETH:up": "2026-12-17T22:17:06.534781+00:00",
+  "SOL:up": "2026-12-17T22:17:07.916200+00:00"
+ },
+ "last_brief": "2026-12-17",
+ "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-17T22:12:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/soccernetflix-wins-us-rights-for-2030-and-2034-world-cup-fifa-confirms-5093781",
+   "title": "Soccer-Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-17T22:11:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spinnova-delays-us-ipo-and-nasdaq-dual-listing-to-early-2027-432SI-5093732",
+   "title": "Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-17T22:06:45+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-5093769",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-17T22:02:28+00:00",
+   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-17T21:59:21+00:00",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Here\u2019s what happened in crypto today"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-17T21:44:08+00:00",
+   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap"
+  }
+ ],
+ "seen": [
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+  "https://cointelegraph.com/news/what-happened-in-crypto-today",
+  "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+  "https://decrypt.co/?p=385333",
+  "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+  "https://decrypt.co/?p=385319",
+  "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
+  "https://decrypt.co/?p=385310",
+  "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+  "https://decrypt.co/?p=385303",
+  "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+  "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
+  "https://decrypt.co/?p=385301",
+  "https://decrypt.co/?p=385298",
+  "https://www.investing.com/news/stock-market-news/soccernetflix-wins-us-rights-for-2030-and-2034-world-cup-fifa-confirms-5093781",
+  "https://www.investing.com/news/stock-market-news/spinnova-delays-us-ipo-and-nasdaq-dual-listing-to-early-2027-432SI-5093732",
+  "https://www.investing.com/news/stock-market-news/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-5093769",
+  "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
+  "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
+  "https://www.investing.com/news/stock-market-news/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports-5093567",
+  "https://www.investing.com/news/stock-market-news/eledon-pharmaceuticals-stock-drops-after-public-offering-launch-5093731",
+  "https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
+  "https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220",
+  "https://www.investing.com/news/stock-market-news/analysisban-on-chinese-cars-makes-us-auto-market-envy-of-the-world-5093358",
+  "WP-MKTW-0005395433",
+  "WP-MKTW-0005394926",
+  "WP-MKTW-0005394876",
+  "WP-MKTW-0005393861",
+  "WP-MKTW-0005394176",
+  "WP-MKTW-0005394781",
+  "WP-MKTW-0005395006",
+  "WP-MKTW-0005394939",
+  "WP-MKTW-0005394250",
+  "WP-MKTW-0005395146",
+  "108573074"
+ ]
+}
