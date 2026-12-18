@@ -7,6 +7,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T11:12:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+   "title": "Micron shares slide as export curbs, weak China demand cloud outlook"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T11:12:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+   "title": "Mangione due for sentencing in health insurance CEO killing case"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T11:03:42+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/equinor-picks-fpso-concept-for-arctic-wisting-oilfield-93CH-5094733",
+   "title": "Equinor picks FPSO concept for Arctic Wisting oilfield"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-18T11:03:17+00:00",
+   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "OKX credits regulated derivatives for its European volume surge"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T10:42:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663",
    "title": "Meta legal challenge against UK media regulator fails"
@@ -524,6 +548,10 @@
   "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-057-5094645",
   "https://www.investing.com/news/stock-market-news/bargain-hunting-in-beatendown-technology-funds-eases-us-equity-fund-outflows-in-week-to-december-16-5094610",
   "https://www.investing.com/news/stock-market-news/why-is-xplr-infrastructure-stock-sliding-today-93CH-5094606",
-  "https://www.investing.com/news/stock-market-news/why-is-factset-research-stock-gaining-today-93CH-5094605"
+  "https://www.investing.com/news/stock-market-news/why-is-factset-research-stock-gaining-today-93CH-5094605",
+  "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+  "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+  "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+  "https://www.investing.com/news/stock-market-news/equinor-picks-fpso-concept-for-arctic-wisting-oilfield-93CH-5094733"
  ]
 }
