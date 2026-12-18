@@ -53,7 +53,7 @@ BRIEF_HOUR_UTC = int(os.getenv("BRIEF_HOUR_UTC", "13"))                  # 13 UT
 KEYWORDS = [k.strip().lower() for k in os.getenv("KEYWORDS", "").split(",") if k.strip()]
 
 BOT_NAME = os.getenv("BOT_NAME", "Advice for Traders")
-LOGO_URL = os.getenv("LOGO_URL", "")
+LOGO_URL = os.getenv("LOGO_URL", "") or "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/logo.png"
 ALERT_ROLE_ID = os.getenv("ALERT_ROLE_ID", "").strip()                   # Discord role pinged on price alerts (optional)
 FOOTER = "Advice for Traders • News only, not financial advice"
 MODEL = "claude-opus-5-5"
@@ -141,6 +141,7 @@ def fetch_feed(source, url):
         desc_el = get("description") if get("description") is not None else get("summary")
         if not title or not link:
             continue
+        image = feed_image(it)
         items.append({
             "id": (guid_el.text.strip() if guid_el is not None and guid_el.text else link),
             "title": title,
@@ -148,8 +149,45 @@ def fetch_feed(source, url):
             "source": source,
             "desc": clean(desc_el.text if desc_el is not None else "", 350),
             "date": parse_date(date_el.text if date_el is not None else ""),
+            "image": image,
         })
     return items
+
+
+MEDIA = "{http://search.yahoo.com/mrss/}"
+IMG_RE = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
+
+
+def feed_image(it):
+    """Picture the feed attaches to a story (media:content, media:thumbnail or an image enclosure)."""
+    for el in it.iter():
+        tag = el.tag
+        url = el.get("url", "")
+        if not url.startswith("http"):
+            continue
+        if tag in (MEDIA + "content", MEDIA + "thumbnail"):
+            if el.get("medium") in (None, "image") or IMG_RE.search(url):
+                return url
+        if tag == "enclosure" and (el.get("type", "").startswith("image") or IMG_RE.search(url)):
+            return url
+    desc = it.find("description")
+    m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)', desc.text or "") if desc is not None else None
+    return m.group(1) if m else ""
+
+
+def page_image(url):
+    """The article's own preview picture (og:image), for feeds that don't include one. Best effort."""
+    try:
+        page = http_get(url, timeout=8)[:400000].decode("utf-8", "replace")
+    except Exception:
+        return ""
+    for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+                r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
+        m = re.search(pat, page)
+        if m and m.group(1).startswith("http"):
+            return html.unescape(m.group(1))
+    return ""
 
 
 def collect_news(state):
@@ -266,6 +304,9 @@ def post(kind, payload, dry):
         if payload.get("content"):
             print(f"\n[{kind}] content: {payload['content']}", end="")
         print(f"\n[{kind}] {e.get('title', '')}\n  {e.get('description', '')[:300]}")
+        pic = (e.get("image") or e.get("thumbnail") or {}).get("url")
+        if pic:
+            print(f"  picture: {pic[:120]}")
         return True
     body = json.dumps(payload).encode()
     for _ in range(3):
@@ -293,11 +334,16 @@ def news_embed(it):
     e = {
         "title": it["title"][:256],
         "url": it["link"],
-        "description": desc[:1000],
+        "description": (desc[:1000] + f"\n\n[Read the full story →]({it['link']})").strip(),
         "color": color,
-        "author": {"name": f"{label} • {it['source']}"},
-        "footer": {"text": FOOTER},
+        "author": {"name": f"{label} • {it['source']}", "icon_url": LOGO_URL},
+        "footer": {"text": FOOTER, "icon_url": LOGO_URL},
     }
+    image = it.get("image") or page_image(it["link"])
+    if image:
+        e["image"] = {"url": image}       # big article photo under the text
+    else:
+        e["thumbnail"] = {"url": LOGO_URL}  # no photo available: show the logo instead
     if it["date"]:
         e["timestamp"] = it["date"].isoformat()
     return {"embeds": [e]}
