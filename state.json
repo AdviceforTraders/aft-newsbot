@@ -7,6 +7,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T07:43:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/german-semiconductor-stocks-fall-after-microns-postearnings-slump-5094405",
+   "title": "German semiconductor stocks fall after Micron\u2019s post-earnings slump"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T07:24:42+00:00",
    "link": "https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
    "title": "Qualcomm confirms it is cutting jobs"
@@ -401,6 +407,7 @@
   "https://www.investing.com/news/stock-market-news/lindt--sprungli-proposes-new-board-member-for-agm-2027-93CH-5094342",
   "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
   "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
-  "https://www.investing.com/news/stock-market-news/australian-court-orders-telstra-super-to-pay-35-million-over-late-complaint-handling-5094327"
+  "https://www.investing.com/news/stock-market-news/australian-court-orders-telstra-super-to-pay-35-million-over-late-complaint-handling-5094327",
+  "https://www.investing.com/news/stock-market-news/german-semiconductor-stocks-fall-after-microns-postearnings-slump-5094405"
  ]
 }
