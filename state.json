@@ -7,6 +7,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T20:32:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-yields-rise-set-for-weekly-gains-as-traders-move-into-stocks-from-bonds-5095564",
+   "title": "Canadian yields rise, set for weekly gains as traders move into stocks from bonds"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T20:30:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-002-5095554",
+   "title": "Brazil stocks lower at close of trade; Bovespa down 0.02%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T20:24:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T20:19:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "title": "Equities climb in broad rally but Micron warning weighs on semis"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T19:48:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-making-significant-oversight-changes-after-aviation-telecom-outage-5095513",
    "title": "US making \u2019significant oversight changes\u2019 after aviation telecom outage"
@@ -1008,6 +1032,12 @@
   "https://decrypt.co/?p=385392",
   "https://www.investing.com/news/stock-market-news/us-making-significant-oversight-changes-after-aviation-telecom-outage-5095513",
   "https://www.investing.com/news/stock-market-news/robotics-component-stocks-and-the-2027-production-ramp-93CH-5095514",
-  "https://www.investing.com/news/stock-market-news/spy-and-triple-witching-how-to-navigate-the-final-hour-of-expiry-93CH-5095493"
+  "https://www.investing.com/news/stock-market-news/spy-and-triple-witching-how-to-navigate-the-final-hour-of-expiry-93CH-5095493",
+  "https://www.investing.com/news/stock-market-news/canadian-yields-rise-set-for-weekly-gains-as-traders-move-into-stocks-from-bonds-5095564",
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-002-5095554",
+  "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
+  "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+  "https://www.investing.com/news/stock-market-news/us-epa-finalizes-rules-easing-bidenera-heavytruck-requirements-5095523",
+  "https://www.investing.com/news/stock-market-news/soccerus-lawmakers-press-fifa-for-details-on-netflix-world-cup-deal-5095533"
  ]
 }
