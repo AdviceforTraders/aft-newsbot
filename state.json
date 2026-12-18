@@ -1,10 +1,28 @@
 {
  "alerts": {
-  "ETH:up": "2026-12-17T22:17:06.534781+00:00",
+  "ETH:up": "2026-12-18T23:45:44.227606+00:00",
   "SOL:up": "2026-12-17T22:17:07.916200+00:00"
  },
  "last_brief": "2026-12-18",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T23:30:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+   "title": "Nvidia board consulted US national security officials before Huang\u2019s return"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T23:30:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
+   "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T23:12:00+00:00",
+   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-18T22:48:27+00:00",
@@ -1181,6 +1199,9 @@
   "WP-MKTW-0005396024",
   "https://www.investing.com/news/stock-market-news/diagonal-therapeutics-files-for-nasdaq-ipo-under-symbol-diag-5095743",
   "https://www.investing.com/news/stock-market-news/lifemd-stock-rises-after-adding-novos-glemway-to-its-platform-5095735",
-  "https://www.investing.com/news/stock-market-news/un-to-pick-caretaker-chief-after-no-deal-on-secretarygeneral-diplomat-says-5095849"
+  "https://www.investing.com/news/stock-market-news/un-to-pick-caretaker-chief-after-no-deal-on-secretarygeneral-diplomat-says-5095849",
+  "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+  "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
+  "WP-MKTW-0005396418"
  ]
 }
