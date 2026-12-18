@@ -7,6 +7,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T07:24:42+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
+   "title": "Qualcomm confirms it is cutting jobs"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T07:24:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
+   "title": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-18T07:24:15+00:00",
+   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T07:20:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sprott-uranium-trust-in-talks-to-acquire-yellow-cake-in-146b-deal-93CH-5094383",
+   "title": "Sprott uranium trust in talks to acquire Yellow Cake in $1.46B deal"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T07:05:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-114-5094357",
+   "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.14%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T06:09:47+00:00",
    "link": "https://www.investing.com/news/stock-market-news/catl-sues-us-over-pentagon-military-designation-citing-lost-business-5094300",
    "title": "CATL sues U.S. over Pentagon military designation, citing lost business"
@@ -361,6 +391,16 @@
   "https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265",
   "https://www.investing.com/news/stock-market-news/goldman-sachs-names-three-airline-stocks-to-buy-for-2027-as-fuel-costs-ease-5094260",
   "https://www.investing.com/news/stock-market-news/why-is-kuaishou-technology-stock-falling-today-93CH-5094255",
-  "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248"
+  "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248",
+  "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
+  "https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
+  "https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
+  "https://www.investing.com/news/stock-market-news/sprott-uranium-trust-in-talks-to-acquire-yellow-cake-in-146b-deal-93CH-5094383",
+  "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-114-5094357",
+  "https://www.investing.com/news/stock-market-news/docmorris-to-cover-rising-medicine-copayments-for-patients-in-2027-93CH-5094343",
+  "https://www.investing.com/news/stock-market-news/lindt--sprungli-proposes-new-board-member-for-agm-2027-93CH-5094342",
+  "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
+  "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
+  "https://www.investing.com/news/stock-market-news/australian-court-orders-telstra-super-to-pay-35-million-over-late-complaint-handling-5094327"
  ]
 }
