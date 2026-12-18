@@ -154,6 +154,13 @@ def fetch_feed(source, url):
     return items
 
 
+IMAGE_BASE = "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/images/"
+SOURCE_CARDS = {   # our own branded picture per site (images/ folder)
+    "CoinDesk": "coindesk", "Cointelegraph": "cointelegraph", "Decrypt": "decrypt",
+    "CNBC Markets": "cnbc", "CNBC Finance": "cnbc", "MarketWatch": "marketwatch", "Investing.com": "investing",
+}
+ALWAYS_CARD = {"MarketWatch"}   # these sites always get our card instead of their photo
+
 MEDIA = "{http://search.yahoo.com/mrss/}"
 IMG_RE = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
 
@@ -339,11 +346,15 @@ def news_embed(it):
         "author": {"name": f"{label} • {it['source']}", "icon_url": LOGO_URL},
         "footer": {"text": FOOTER, "icon_url": LOGO_URL},
     }
-    image = it.get("image") or page_image(it["link"])
-    if image:
-        e["image"] = {"url": image}       # big article photo under the text
+    card = SOURCE_CARDS.get(it["source"])
+    if it["source"] in ALWAYS_CARD and card:
+        image = IMAGE_BASE + card + ".png"
     else:
-        e["thumbnail"] = {"url": LOGO_URL}  # no photo available: show the logo instead
+        image = it.get("image") or page_image(it["link"]) or (IMAGE_BASE + card + ".png" if card else "")
+    if image:
+        e["image"] = {"url": image}       # big picture under the text
+    else:
+        e["thumbnail"] = {"url": LOGO_URL}
     if it["date"]:
         e["timestamp"] = it["date"].isoformat()
     return {"embeds": [e]}
