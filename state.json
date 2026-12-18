@@ -7,6 +7,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T17:12:48+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle-5095421",
+   "title": "\u2019Dunesday\u2019 draws crowds to cinemas for epic box office battle"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T17:12:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T17:09:50+00:00",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T17:09:01+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-084-5095419",
+   "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.84%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-18T17:08:44+00:00",
+   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T16:38:00+00:00",
    "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
    "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
@@ -829,6 +859,18 @@
   "https://www.investing.com/news/stock-market-news/nvidia-could-make-more-money-renting-out-its-ai-chips-than-selling-them--analyst-5095359",
   "WP-MKTW-0005392275",
   "https://www.investing.com/news/stock-market-news/why-is-perella-weinberg-partners-stock-plummeting-today-93CH-5095335",
-  "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-130-5095334"
+  "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-130-5095334",
+  "https://decrypt.co/?p=385375",
+  "https://www.investing.com/news/stock-market-news/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle-5095421",
+  "https://www.investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413",
+  "108574643",
+  "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-084-5095419",
+  "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-088-5095418",
+  "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-043-5095417",
+  "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-133-5095416",
+  "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-102-5095415",
+  "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-121-5095412",
+  "https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-099-5095410",
+  "WP-MKTW-0005396013"
  ]
 }
