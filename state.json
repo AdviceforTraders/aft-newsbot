@@ -7,6 +7,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-18T15:52:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/perella-weinberg-shares-plunge-28-as-top-bankers-reportedly-head-to-evercore-5095328",
+   "title": "Perella Weinberg shares plunge 28% as top bankers reportedly head to Evercore"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T15:50:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326",
+   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.36%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T15:45:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusive-ncr-voyix-ceo-outlines-growth-ambitions-as-transformation-takes-hold-5095323",
+   "title": "Exclusive: NCR Voyix CEO outlines growth ambitions as transformation takes hold"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-18T15:37:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mtu-aero-engines-weighs-rival-bid-for-melrose-industries-bloomberg-reports-5095312",
+   "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-18T15:18:00+00:00",
    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?"
@@ -765,6 +789,14 @@
   "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5095247",
   "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5095244",
   "https://www.investing.com/news/stock-market-news/incoming-senate-majority-leader-warns-stubhub-over-consumer-arbitration-practices-5095242",
-  "108574558"
+  "108574558",
+  "https://www.investing.com/news/stock-market-news/perella-weinberg-shares-plunge-28-as-top-bankers-reportedly-head-to-evercore-5095328",
+  "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326",
+  "https://www.investing.com/news/stock-market-news/exclusive-ncr-voyix-ceo-outlines-growth-ambitions-as-transformation-takes-hold-5095323",
+  "https://www.investing.com/news/stock-market-news/mtu-aero-engines-weighs-rival-bid-for-melrose-industries-bloomberg-reports-5095312",
+  "https://www.investing.com/news/stock-market-news/micron-palo-alto-among-market-cap-stock-movers-on-friday-93CH-5095310",
+  "https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-109-5095304",
+  "https://www.investing.com/news/stock-market-news/why-is-palantir-stock-surging-today-93CH-5095303"
  ]
 }
