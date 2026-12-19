@@ -8,6 +8,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T19:46:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+   "title": "Vietjet to take 14 new planes including first A330neo jets"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T19:31:00+00:00",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T16:02:42+00:00",
    "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
    "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report"
@@ -539,36 +551,6 @@
    "date": "2026-12-18T14:20:31+00:00",
    "link": "https://www.investing.com/news/stock-market-news/nanobiotix-stock-drops-after-phase-3-trial-timeline-extended-5095182",
    "title": "Nanobiotix stock drops after Phase 3 trial timeline extended"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T13:57:00+00:00",
-   "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "title": "Missed RMDs cost Americans over $1 billion a year. Here\u2019s an easy fix."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T13:51:47+00:00",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T13:50:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-csg-stock-sliding-today-93CH-5095104",
-   "title": "Why is CSG stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T13:48:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/digi-power-x-stock-rises-on-1716m-ai-compute-contract-5095097",
-   "title": "Digi Power X stock rises on $171.6M AI compute contract"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T13:47:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/is-microns-postearnings-selloff-justified-or-a-buying-opportunity-93CH-5095096",
-   "title": "Is Micron\u2019s post-earnings selloff justified or a buying opportunity?"
   }
  ],
  "seen": [
@@ -872,6 +854,8 @@
   "WP-MKTW-0005396464",
   "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
   "https://decrypt.co/?p=385513",
-  "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
+  "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+  "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+  "WP-MKTW-0005396529"
  ]
 }
