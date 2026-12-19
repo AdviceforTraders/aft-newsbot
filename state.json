@@ -1,11 +1,29 @@
 {
  "alerts": {
   "BTC:up": "2026-12-19T02:22:59.685625+00:00",
-  "ETH:up": "2026-12-18T23:45:44.227606+00:00",
+  "ETH:up": "2026-12-19T11:58:50.559065+00:00",
   "SOL:up": "2026-12-19T01:39:55.879965+00:00"
  },
  "last_brief": "2026-12-18",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T11:42:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+   "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T11:39:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
+   "title": "Bouygues, Iliad\u2019s Free, Orange sign deal to buy SFR for \u20ac20.35 bln"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T11:20:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hansa-biopharma-wins-ema-validation-for-full-eu-approval-of-idefirix-93CH-5096448",
+   "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-19T11:08:08+00:00",
@@ -725,12 +743,6 @@
    "date": "2026-12-18T06:02:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/huawei-targets-doubling-ai-chip-shipments-in-2027-reuters-reports-5094293",
    "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T05:42:50+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/jpmorgans-dimon-says-targeting-postquantum-encryption-by-july--reuters-5094268",
-   "title": "JPMorgan\u2019s Dimon says targeting post-quantum encryption by July - Reuters"
   }
  ],
  "seen": [
@@ -1020,6 +1032,9 @@
   "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
   "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
   "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
-  "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443"
+  "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
+  "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+  "https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
+  "https://www.investing.com/news/stock-market-news/hansa-biopharma-wins-ema-validation-for-full-eu-approval-of-idefirix-93CH-5096448"
  ]
 }
