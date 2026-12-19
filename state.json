@@ -1,11 +1,17 @@
 {
  "alerts": {
-  "BTC:up": "2026-12-19T02:22:59.685625+00:00",
+  "BTC:up": "2026-12-19T14:30:52.038376+00:00",
   "ETH:up": "2026-12-19T11:58:50.559065+00:00",
   "SOL:up": "2026-12-19T13:59:31.173024+00:00"
  },
  "last_brief": "2026-12-19",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T14:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-19T13:31:00+00:00",
@@ -1009,6 +1015,7 @@
   "WP-MKTW-0005396343",
   "WP-MKTW-0005395994",
   "WP-MKTW-0005396076",
-  "WP-MKTW-0005396137"
+  "WP-MKTW-0005396137",
+  "WP-MKTW-0005395368"
  ]
 }
