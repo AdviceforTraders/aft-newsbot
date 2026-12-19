@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T07:10:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
+   "title": "Taiwan\u2019s record AI fundraising boom faces growing risks in 2027"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T02:30:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
    "title": "Anthropic expands Claude safeguards, to block pretraining research"
@@ -785,30 +791,6 @@
    "date": "2026-12-18T01:45:14+00:00",
    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T00:48:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
-   "title": "Why is Reddit stock falling after-hours today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T00:48:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
-   "title": "Why is Pro Medicus stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T00:47:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
-   "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T00:42:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-   "title": "U.S. stock futures fall; Micron slides past upbeat earnings"
   }
  ],
  "seen": [
@@ -1095,6 +1077,7 @@
   "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
   "https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
   "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-  "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091"
+  "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
+  "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286"
  ]
 }
