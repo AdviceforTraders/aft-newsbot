@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T22:40:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608",
+   "title": "Why 2027 is what really matters for Airbus stock"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T21:20:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
@@ -419,42 +425,6 @@
    "date": "2026-12-18T17:40:44+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T17:22:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/fiera-capital-surges-30-as-founder-gives-up-control-ends-dualclass-shares-5095428",
-   "title": "Fiera Capital surges 30% as founder gives up control, ends dual-class shares"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T17:12:48+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle-5095421",
-   "title": "\u2019Dunesday\u2019 draws crowds to cinemas for epic box office battle"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T17:12:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413",
-   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T17:09:50+00:00",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T17:09:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-084-5095419",
-   "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.84%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T17:08:44+00:00",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
   }
  ],
  "seen": [
@@ -761,6 +731,7 @@
   "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
   "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
   "WP-MKTW-0005396529",
-  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574"
+  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
+  "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608"
  ]
 }
