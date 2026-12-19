@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T07:49:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+   "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T07:10:56+00:00",
    "link": "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
    "title": "Taiwan\u2019s record AI fundraising boom faces growing risks in 2027"
@@ -761,36 +767,6 @@
    "date": "2026-12-18T02:42:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-5094080",
    "title": "Elon Musk says SpaceX and he will donate incremental shares monthly"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T02:19:47+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-aub-stock-rising-today-93CH-5094067",
-   "title": "Why is AUB stock rising today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T02:17:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/503-since-may-this-ai-pick-kept-climbing-in-december-is-your-2027-list-ready-5094066",
-   "title": "+503% since May: This AI pick kept climbing in December. Is your 2027 list ready?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T02:02:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/reddits-google-risk-explained-as-data-deal-enters-final-120day-stage-93CH-5094051",
-   "title": "Reddit\u2019s Google risk explained as data deal enters final 120-day stage"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T01:59:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/reddit-shares-slip-as-google-deal-enters-final-120day-period-renewal-unclear-5094039",
-   "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T01:45:14+00:00",
-   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia"
   }
  ],
  "seen": [
@@ -1078,6 +1054,7 @@
   "https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
   "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
   "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
-  "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286"
+  "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
+  "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313"
  ]
 }
