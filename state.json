@@ -7,6 +7,12 @@
  "last_brief": "2026-12-19",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-19T16:02:42+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-19T15:01:03+00:00",
    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
@@ -665,36 +671,6 @@
    "date": "2026-12-18T11:03:17+00:00",
    "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "OKX credits regulated derivatives for its European volume surge"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T10:42:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663",
-   "title": "Meta legal challenge against UK media regulator fails"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T10:34:37+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5094661",
-   "title": "Why is Advanced Micro Devices stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T10:34:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5094659",
-   "title": "Why is SK hynix stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T10:33:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5094658",
-   "title": "Why is Marvell Technology stock sliding today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T10:31:02+00:00",
-   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal"
   }
  ],
  "seen": [
@@ -997,6 +973,7 @@
   "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
   "WP-MKTW-0005396464",
   "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
-  "https://decrypt.co/?p=385513"
+  "https://decrypt.co/?p=385513",
+  "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
  ]
 }
