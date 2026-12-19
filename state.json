@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T21:20:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
+   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T19:46:57+00:00",
    "link": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
    "title": "Vietjet to take 14 new planes including first A330neo jets"
@@ -473,30 +479,6 @@
    "date": "2026-12-18T16:18:28+00:00",
    "link": "https://www.investing.com/news/stock-market-news/exclusivegm-decelerates-effort-to-pull-supply-chains-from-china-sources-say-5095360",
    "title": "Exclusive-GM decelerates effort to pull supply chains from China, sources say"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T15:52:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/perella-weinberg-shares-plunge-28-as-top-bankers-reportedly-head-to-evercore-5095328",
-   "title": "Perella Weinberg shares plunge 28% as top bankers reportedly head to Evercore"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T15:50:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326",
-   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.36%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T15:45:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/exclusive-ncr-voyix-ceo-outlines-growth-ambitions-as-transformation-takes-hold-5095323",
-   "title": "Exclusive: NCR Voyix CEO outlines growth ambitions as transformation takes hold"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T15:37:33+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/mtu-aero-engines-weighs-rival-bid-for-melrose-industries-bloomberg-reports-5095312",
-   "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports"
   }
  ],
  "seen": [
@@ -802,6 +784,7 @@
   "https://decrypt.co/?p=385513",
   "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
   "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
-  "WP-MKTW-0005396529"
+  "WP-MKTW-0005396529",
+  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574"
  ]
 }
