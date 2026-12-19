@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T11:08:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
+   "title": "Balloons with cigarettes hit Ryanair plane at Kaunas airport"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T07:49:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
    "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption"
@@ -725,12 +731,6 @@
    "date": "2026-12-18T05:42:50+00:00",
    "link": "https://www.investing.com/news/stock-market-news/jpmorgans-dimon-says-targeting-postquantum-encryption-by-july--reuters-5094268",
    "title": "JPMorgan\u2019s Dimon says targeting post-quantum encryption by July - Reuters"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T05:06:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-european-insurance-stocks-to-buy-5094227",
-   "title": "UBS names top European insurance stocks to buy"
   }
  ],
  "seen": [
@@ -1019,6 +1019,7 @@
   "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
   "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
   "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
-  "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313"
+  "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+  "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443"
  ]
 }
