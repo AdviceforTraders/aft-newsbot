@@ -8,6 +8,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T15:13:00+00:00",
+   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-19T14:54:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
+   "title": "Fire breaks out at Safran Aerospace plant in high-risk French industrial zone"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T15:00:00+00:00",
    "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
    "title": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money"
@@ -707,24 +719,6 @@
    "date": "2026-12-18T09:45:30+00:00",
    "link": "https://www.investing.com/news/stock-market-news/european-stocks-stable-amid-us-approval-of-novo-obesity-shot-ecb-decision-5094588",
    "title": "European stocks stable amid U.S. approval of Novo obesity shot, ECB decision"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T09:14:58+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-nike-stock-sliding-today-93CH-5094495",
-   "title": "Why is Nike stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T09:14:10+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-tumbling-today-93CH-5094493",
-   "title": "Why is Micron Technology stock tumbling today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T09:13:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/crypto-etfs-could-struggle-for-inflows-in-2027-as-encryption-risks-loom-citi-says-5094491",
-   "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says"
   }
  ],
  "seen": [
@@ -1024,6 +1018,8 @@
   "WP-MKTW-0005396137",
   "WP-MKTW-0005395368",
   "WP-MKTW-0005395357",
-  "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508"
+  "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+  "WP-MKTW-0005396464",
+  "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510"
  ]
 }
