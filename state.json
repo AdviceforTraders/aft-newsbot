@@ -7,6 +7,18 @@
  "last_brief": "2026-12-20",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-20T19:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-20T18:36:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
+   "title": "Nvidia to help develop research centre with Israel\u2019s Sheba medical center"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-20T16:54:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
@@ -221,18 +233,6 @@
    "date": "2026-12-19T13:31:00+00:00",
    "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
    "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T13:20:00+00:00",
-   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-   "title": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T13:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one."
   }
  ],
  "seen": [
@@ -564,6 +564,8 @@
   "WP-MKTW-0005396119",
   "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
   "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
-  "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182"
+  "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
+  "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
+  "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
  ]
 }
