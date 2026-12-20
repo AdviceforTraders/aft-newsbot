@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-20T16:54:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
+   "title": "Lula confirms Audo Faleiro as Brazil\u2019s next foreign minister"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-20T15:48:08+00:00",
    "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
    "title": "Investing.com\u2019s stocks to watch in the week ahead: December 21\u201325, 2026"
@@ -233,30 +239,6 @@
    "date": "2026-12-19T12:30:00+00:00",
    "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
    "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T11:42:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
-   "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T11:39:33+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
-   "title": "Bouygues, Iliad\u2019s Free, Orange sign deal to buy SFR for \u20ac20.35 bln"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T11:20:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hansa-biopharma-wins-ema-validation-for-full-eu-approval-of-idefirix-93CH-5096448",
-   "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T11:08:08+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
-   "title": "Balloons with cigarettes hit Ryanair plane at Kaunas airport"
   }
  ],
  "seen": [
@@ -587,6 +569,7 @@
   "https://decrypt.co/?p=385402",
   "WP-MKTW-0005396119",
   "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-  "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170"
+  "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
+  "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182"
  ]
 }
