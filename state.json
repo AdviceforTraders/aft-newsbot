@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-20T03:14:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
+   "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-20T02:32:32+00:00",
    "link": "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
    "title": "Hong Kong\u2019s IPO boom stalls as more than 600 companies await listings"
@@ -245,48 +251,6 @@
    "date": "2026-12-18T22:01:00+00:00",
    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T21:47:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T21:41:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-cannabis-stocks-plunge-20-after-judge-rejects-nonmedical-rescheduling-5095703",
-   "title": "U.S. cannabis stocks plunge 20% after judge rejects non-medical rescheduling"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T21:37:00+00:00",
-   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T21:36:02+00:00",
-   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T21:31:21+00:00",
-   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T21:30:59+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
-   "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T21:09:22+00:00",
-   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
   }
  ],
  "seen": [
@@ -598,6 +562,7 @@
   "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
   "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
   "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
-  "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730"
+  "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+  "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755"
  ]
 }
