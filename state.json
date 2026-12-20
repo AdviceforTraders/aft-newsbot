@@ -8,6 +8,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-20T14:01:42+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
+   "title": "Is Wall Street too bullish for 2027?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-20T14:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "title": "Can stocks pull off a Christmas miracle like we haven\u2019t seen in 18 years?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-20T14:00:00+00:00",
+   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "How the fight against financial crime is helping criminals"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-20T13:00:00+00:00",
    "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
    "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls"
@@ -215,12 +233,6 @@
    "date": "2026-12-19T11:08:08+00:00",
    "link": "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
    "title": "Balloons with cigarettes hit Ryanair plane at Kaunas airport"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T07:49:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
-   "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption"
   }
  ],
  "seen": [
@@ -544,6 +556,9 @@
   "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
   "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
   "WP-MKTW-0005396412",
-  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034"
+  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+  "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+  "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
+  "WP-MKTW-0005395937"
  ]
 }
