@@ -7,6 +7,12 @@
  "last_brief": "2026-12-19",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-20T11:53:00+00:00",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-20T11:01:29+00:00",
    "link": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
@@ -522,6 +528,7 @@
   "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
   "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
   "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
-  "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982"
+  "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+  "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
  ]
 }
