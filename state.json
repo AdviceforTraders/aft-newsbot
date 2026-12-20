@@ -7,6 +7,12 @@
  "last_brief": "2026-12-19",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-20T07:43:00+00:00",
+   "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-20T07:24:23+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
@@ -179,12 +185,6 @@
    "date": "2026-12-19T02:30:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
    "title": "Anthropic expands Claude safeguards, to block pretraining research"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T02:24:59+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
-   "title": "Rising Cybersecurity spending: How much does Indian IT benefit?"
   }
  ],
  "seen": [
@@ -499,6 +499,7 @@
   "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
   "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
   "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-  "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
+  "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+  "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report"
  ]
 }
