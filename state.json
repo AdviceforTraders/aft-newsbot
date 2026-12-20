@@ -8,6 +8,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-19T23:55:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+   "title": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-19T22:40:32+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608",
    "title": "Why 2027 is what really matters for Airbus stock"
@@ -377,30 +383,6 @@
    "date": "2026-12-18T18:37:00+00:00",
    "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
    "title": "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T18:24:00+00:00",
-   "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T18:23:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-flags-top-us-chemicals-stocks-to-watch-in-2027-5095450",
-   "title": "Goldman Sachs flags top U.S. chemicals stocks to watch in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-18T18:18:00+00:00",
-   "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "title": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-18T17:52:03+00:00",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
   }
  ],
  "seen": [
@@ -708,6 +690,7 @@
   "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
   "WP-MKTW-0005396529",
   "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
-  "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608"
+  "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608",
+  "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660"
  ]
 }
