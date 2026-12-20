@@ -8,6 +8,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-20T21:20:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-20T21:12:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+   "title": "SpaceX postpones Starship test flight over launchpad issue"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-20T20:00:26+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
    "title": "US Senate passes export-control legislation amid Nvidia concerns"
@@ -197,30 +209,6 @@
    "date": "2026-12-19T16:02:42+00:00",
    "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
    "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-19T15:01:03+00:00",
-   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T15:13:00+00:00",
-   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T14:54:00+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
-   "title": "Fire breaks out at Safran Aerospace plant in high-risk French industrial zone"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T15:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "title": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money"
   }
  ],
  "seen": [
@@ -555,6 +543,8 @@
   "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
   "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
-  "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+  "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+  "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251"
  ]
 }
