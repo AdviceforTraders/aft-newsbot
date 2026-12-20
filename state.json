@@ -7,6 +7,12 @@
  "last_brief": "2026-12-20",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-20T20:00:26+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-20T19:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -215,18 +221,6 @@
    "date": "2026-12-19T15:00:00+00:00",
    "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
    "title": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T14:33:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-   "title": "Chile regulator seeks 30-day halt at Anglo American copper mine"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T14:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
   }
  ],
  "seen": [
@@ -560,6 +554,7 @@
   "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
   "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-  "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
+  "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
+  "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
  ]
 }
