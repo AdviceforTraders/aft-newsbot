@@ -9,6 +9,36 @@
  "last_brief": "2026-12-21",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-21T16:48:15+00:00",
+   "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T16:35:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-092-5098642",
+   "title": "Poland stocks higher at close of trade; WIG30 up 0.92%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T16:35:00+00:00",
+   "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T16:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-025-5098634",
+   "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.25%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T16:21:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/viking-therapeutics-plunges-as-abbvie-strikes-obesity-drug-deal-with-raynovent-5098633",
+   "title": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-21T16:10:00+00:00",
    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
@@ -565,12 +595,6 @@
    "date": "2026-12-20T11:53:00+00:00",
    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Microsoft accelerates post-quantum encryption development: Reuters"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T11:01:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
-   "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ"
   }
  ],
  "seen": [
@@ -1039,6 +1063,13 @@
   "https://www.investing.com/news/stock-market-news/amazon-opens-storefront-to-ai-assistant-instinct-in-notable-strategic-shift-5098610",
   "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
   "WP-MKTW-0005396875",
-  "WP-MKTW-0005396725"
+  "WP-MKTW-0005396725",
+  "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
+  "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-092-5098642",
+  "WP-MKTW-0005396913",
+  "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-025-5098634",
+  "https://www.investing.com/news/stock-market-news/viking-therapeutics-plunges-as-abbvie-strikes-obesity-drug-deal-with-raynovent-5098633",
+  "https://www.investing.com/news/stock-market-news/gucci-owner-kering-books-12-billion-impairment-on-valentino-stake-5098632",
+  "https://www.investing.com/news/stock-market-news/novo-nordisk-files-itc-complaint-over-semaglutide-imports-5098620"
  ]
 }
