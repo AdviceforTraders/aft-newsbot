@@ -1,11 +1,61 @@
 {
  "alerts": {
   "BTC:up": "2026-12-19T14:30:52.038376+00:00",
+  "ETH:down": "2026-12-21T13:35:30.723650+00:00",
   "ETH:up": "2026-12-19T11:58:50.559065+00:00",
+  "SOL:down": "2026-12-21T13:35:32.235257+00:00",
   "SOL:up": "2026-12-19T13:59:31.173024+00:00"
  },
- "last_brief": "2026-12-20",
+ "last_brief": "2026-12-21",
  "recent": [
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T13:28:07+00:00",
+   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T13:27:48+00:00",
+   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T13:24:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+   "title": "Explainer-How a new US bill aims to limit chip access for China\u2019s AI giants"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T13:23:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261",
+   "title": "Why is Dollar General stock gaining today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T13:20:28+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/skip-the-crowded-ai-trade-for-these-5-safer-yearend-stock-picks-93CH-5098257",
+   "title": "Skip the crowded AI trade for these 5 safer year-end stock picks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T13:18:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
+   "title": "AbbVie signs up to $2.2 billion deal with China\u2019s Raynovent for obesity drug"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T12:53:55+00:00",
+   "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T12:48:18+00:00",
+   "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote"
+  },
   {
    "cat": "crypto",
    "date": "2026-12-21T12:14:52+00:00",
@@ -455,18 +505,6 @@
    "date": "2026-12-20T07:43:00+00:00",
    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T07:24:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-   "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T06:36:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
-   "title": "Senate confirms Trump\u2019s CFPB choice Johnson and other nominees"
   }
  ],
  "seen": [
@@ -888,6 +926,19 @@
   "WP-MKTW-0005389607",
   "https://www.investing.com/news/stock-market-news/global-chip-stocks-climb-as-asian-gains-spark-hopes-for-ai-rebound-5097734",
   "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-surging-today-93CH-5097918",
-  "https://www.investing.com/news/stock-market-news/why-is-vistra-stock-surging-today-93CH-5097917"
+  "https://www.investing.com/news/stock-market-news/why-is-vistra-stock-surging-today-93CH-5097917",
+  "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+  "https://decrypt.co/?p=385569",
+  "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+  "https://decrypt.co/?p=385559",
+  "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+  "https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261",
+  "https://www.investing.com/news/stock-market-news/skip-the-crowded-ai-trade-for-these-5-safer-yearend-stock-picks-93CH-5098257",
+  "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
+  "https://www.investing.com/news/stock-market-news/carscom-shares-jump-31-as-capital-one-agrees-to-buy-carshopping-site-for-993m-5098246",
+  "https://www.investing.com/news/stock-market-news/dollar-general-upgraded-at-stifel-as-higherincome-shoppers-trade-in-5098151",
+  "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
+  "https://www.investing.com/news/stock-market-news/visa-vs-mastercard-dividends-which-stock-is-the-better-compounder-93CH-5098141",
+  "WP-MKTW-0005396455"
  ]
 }
