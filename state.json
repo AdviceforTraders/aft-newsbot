@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T23:25:00+00:00",
+   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T23:20:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/laris-growth-acquisition-corp-closes-150m-ipo-on-nasdaq-432SI-5099145",
+   "title": "Laris Growth Acquisition Corp. closes $150M IPO on Nasdaq"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T23:12:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output-5099147",
+   "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T23:08:15+00:00",
+   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T23:00:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132",
+   "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T22:44:02+00:00",
    "link": "https://www.investing.com/news/stock-market-news/perella-weinberg-loses-third-senior-healthcare-banker-to-rival-ducera-partners--bloomberg-93CH-5099105",
    "title": "Perella Weinberg loses third senior healthcare banker to rival Ducera Partners - Bloomberg"
@@ -1301,6 +1331,11 @@
   "https://www.investing.com/news/stock-market-news/dc-blox-weighs-sale-as-data-center-builder-seeks-fresh-capital--bloomberg-93CH-5099098",
   "https://www.investing.com/news/stock-market-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-citing-security-risks-5099070",
   "https://www.investing.com/news/stock-market-news/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-5099046",
-  "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
+  "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049",
+  "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+  "WP-MKTW-0005397541",
+  "https://www.investing.com/news/stock-market-news/laris-growth-acquisition-corp-closes-150m-ipo-on-nasdaq-432SI-5099145",
+  "https://www.investing.com/news/stock-market-news/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output-5099147",
+  "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132"
  ]
 }
