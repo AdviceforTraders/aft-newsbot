@@ -8,6 +8,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T09:24:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
+   "title": "European luxury stocks shed $375 billion in bruising 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T09:23:41+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-5097588",
+   "title": "Altria, Japan Tobacco boost Imperial Brands bid to \u00a329.87 billion"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T09:23:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-verisure-stock-rallying-today-93CH-5097680",
+   "title": "Why is Verisure stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T09:09:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/57-55-50-upside-these-aipicked-bargains-are-primed-for-a-santa-rally-5097676",
+   "title": "+57%, +55%, +50% upside: These AI-picked bargains are primed for a Santa rally"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T09:00:00+00:00",
+   "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitget secures MiCA license in Austria, eyes European expansion"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T08:23:49+00:00",
    "link": "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
    "title": "Camurus stock falls after FDA rejects acromegaly drug over manufacturing issues"
@@ -329,12 +359,6 @@
    "date": "2026-12-20T06:36:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
    "title": "Senate confirms Trump\u2019s CFPB choice Johnson and other nominees"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T03:14:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
-   "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?"
   }
  ],
  "seen": [
@@ -711,6 +735,16 @@
   "https://www.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-5097607",
   "https://www.investing.com/news/stock-market-news/why-is-mitsubishi-heavy-industries-stock-surging-today-93CH-5097600",
   "https://www.investing.com/news/stock-market-news/why-is-bank-of-maharashtra-stock-sliding-today-93CH-5097599",
-  "https://www.investing.com/news/stock-market-news/why-is-alembic-pharmaceuticals-stock-surging-today-93CH-5097597"
+  "https://www.investing.com/news/stock-market-news/why-is-alembic-pharmaceuticals-stock-surging-today-93CH-5097597",
+  "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+  "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
+  "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-5097588",
+  "https://www.investing.com/news/stock-market-news/why-is-verisure-stock-rallying-today-93CH-5097680",
+  "https://www.investing.com/news/stock-market-news/57-55-50-upside-these-aipicked-bargains-are-primed-for-a-santa-rally-5097676",
+  "https://www.investing.com/news/stock-market-news/verisure-shares-jump-3-on-cvc-takeover-proposal-5097675",
+  "https://www.investing.com/news/stock-market-news/why-is-hansa-biopharma-stock-tumbling-today-93CH-5097674",
+  "https://www.investing.com/news/stock-market-news/why-is-bonesupport-stock-plunging-today-93CH-5097672",
+  "https://www.investing.com/news/stock-market-news/bouygues-freeiliad-orange-sign-binding-deal-to-buy-sfr-for-2035-billion-5097671",
+  "https://www.investing.com/news/stock-market-news/bonesupport-shares-fall-17-after-fda-flags-cerament-v-data-gap-93CH-5097670"
  ]
 }
