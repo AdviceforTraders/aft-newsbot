@@ -8,6 +8,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T02:00:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
+   "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T01:44:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400",
+   "title": "Microsoft\u2019s Nadella urges cheaper AI access for cybersecurity defenders"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T01:32:03+00:00",
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T01:26:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+   "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T01:22:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
+   "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T00:36:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
    "title": "OpenAI halts AI experiment after agents begin pursuing own goals"
@@ -215,18 +245,6 @@
    "date": "2026-12-19T21:20:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T19:46:57+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
-   "title": "Vietjet to take 14 new planes including first A330neo jets"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T19:31:00+00:00",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
   }
  ],
  "seen": [
@@ -567,6 +585,11 @@
   "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
   "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
   "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-  "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322"
+  "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
+  "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+  "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
+  "https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400",
+  "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+  "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395"
  ]
 }
