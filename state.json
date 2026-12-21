@@ -8,6 +8,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T07:25:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
+   "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T07:24:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat-5097562",
+   "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T07:24:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
+   "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for UK\u2019s Imperial Brands"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T07:07:53+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ipsen-licenses-corellia-adc-in-deal-worth-up-to-880-mln-5097560",
+   "title": "Ipsen licenses Corellia ADC in deal worth up to $880 mln"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T05:42:53+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
    "title": "Why is Kia stock surging today?"
@@ -299,12 +323,6 @@
    "date": "2026-12-20T01:45:52+00:00",
    "link": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
    "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T00:56:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
-   "title": "Japan moves to revive options market as single-stock trading nearly doubles"
   }
  ],
  "seen": [
@@ -666,6 +684,14 @@
   "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
   "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468",
   "https://www.investing.com/news/stock-market-news/why-is-adani-enterprises-stock-sliding-today-93CH-5097466",
-  "https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465"
+  "https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465",
+  "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
+  "https://www.investing.com/news/stock-market-news/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat-5097562",
+  "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
+  "https://www.investing.com/news/stock-market-news/ipsen-licenses-corellia-adc-in-deal-worth-up-to-880-mln-5097560",
+  "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-159-5097557",
+  "https://www.investing.com/news/stock-market-news/bnp-paribas-agrees-to-sell-portugal-personal-finance-unit-to-caixabank-5097555",
+  "https://www.investing.com/news/stock-market-news/why-is-weride-stock-surging-today-93CH-5097546",
+  "https://www.investing.com/news/stock-market-news/kering-takes-12-bln-impairment-on-valentino-stake-5097545"
  ]
 }
