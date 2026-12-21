@@ -9,6 +9,30 @@
  "last_brief": "2026-12-21",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-21T20:02:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776",
+   "title": "Canadian yields climb amid move to equities from bonds as 2026 winds down"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T20:00:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
+   "title": "California sues DraftKings, accuses it of running illegal sports gambling platform"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T20:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T19:48:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762",
+   "title": "Anthropic launches two AI models amid safety policy backlash"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-21T19:25:26+00:00",
    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -655,24 +679,6 @@
    "date": "2026-12-20T14:18:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
    "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T14:01:42+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
-   "title": "Is Wall Street too bullish for 2027?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T14:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "title": "Can stocks pull off a Christmas miracle like we haven\u2019t seen in 18 years?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-20T14:00:00+00:00",
-   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "How the fight against financial crime is helping criminals"
   }
  ],
  "seen": [
@@ -1178,6 +1184,10 @@
   "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730",
   "108574091",
   "https://www.investing.com/news/stock-market-news/analysispuma-turnaround-troubles-raise-prospect-of-further-cost-cuts-and-investor-support-5097887",
-  "https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720"
+  "https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720",
+  "https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776",
+  "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
+  "WP-MKTW-0005375436",
+  "https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762"
  ]
 }
