@@ -8,6 +8,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T03:24:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/four-central-banks-hiked-one-held-these-ai-strategies-still-beat-their-markets-5097440",
+   "title": "Four central banks hiked, one held. These AI strategies still beat their markets"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T03:12:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
+   "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T03:04:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/eurostar-reports-data-breach-says-no-payment-data-exposed-93CH-5097434",
+   "title": "Eurostar reports data breach, says no payment data exposed"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T03:03:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432",
+   "title": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T02:21:07+00:00",
    "link": "https://www.investing.com/news/stock-market-news/2026-so-far-25-ai-picks-up-50-5-doubled-and-sold-check-your-2027-plan-here-5097418",
    "title": "2026 so far: 25 AI picks up 50%+, 5 doubled and sold. Check your 2027 plan here"
@@ -245,12 +269,6 @@
    "date": "2026-12-19T22:40:32+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-2027-is-what-really-matters-for-airbus-stock-5096608",
    "title": "Why 2027 is what really matters for Airbus stock"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T21:20:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
-   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
   }
  ],
  "seen": [
@@ -597,6 +615,10 @@
   "https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400",
   "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
   "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
-  "https://www.investing.com/news/stock-market-news/2026-so-far-25-ai-picks-up-50-5-doubled-and-sold-check-your-2027-plan-here-5097418"
+  "https://www.investing.com/news/stock-market-news/2026-so-far-25-ai-picks-up-50-5-doubled-and-sold-check-your-2027-plan-here-5097418",
+  "https://www.investing.com/news/stock-market-news/four-central-banks-hiked-one-held-these-ai-strategies-still-beat-their-markets-5097440",
+  "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
+  "https://www.investing.com/news/stock-market-news/eurostar-reports-data-breach-says-no-payment-data-exposed-93CH-5097434",
+  "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432"
  ]
 }
