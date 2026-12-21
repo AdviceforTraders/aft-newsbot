@@ -8,6 +8,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T05:42:53+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
+   "title": "Why is Kia stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T05:42:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+   "title": "Microsoft\u2019s Nadella warns AI is making cyberattacks easier, urges cheaper defences"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T05:41:47+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
+   "title": "Why is Hyundai Motor stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T05:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
+   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T04:48:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
    "title": "South Korea\u2019s Kakao Pay partners with Coinbase on won-backed stablecoin initiative"
@@ -281,12 +305,6 @@
    "date": "2026-12-20T00:56:30+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
    "title": "Japan moves to revive options market as single-stock trading nearly doubles"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-19T23:55:00+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
-   "title": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI"
   }
  ],
  "seen": [
@@ -641,6 +659,13 @@
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
   "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
   "https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
-  "WP-MKTW-0005396702"
+  "WP-MKTW-0005396702",
+  "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
+  "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+  "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
+  "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
+  "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468",
+  "https://www.investing.com/news/stock-market-news/why-is-adani-enterprises-stock-sliding-today-93CH-5097466",
+  "https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465"
  ]
 }
