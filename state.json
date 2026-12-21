@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T18:32:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T18:26:41+00:00",
+   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T18:22:45+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/boeing-says-ge-engine-fix-is-critical-for-777x-approval-as-testing-hits-75-5098713",
+   "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T18:16:00+00:00",
+   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+   "title": "More Epstein files may be released in days. Here\u2019s how it could hit stocks."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T18:14:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
+   "title": "Gap layoffs, store closures to affect at least 215 jobs, filings show"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T17:45:00+00:00",
    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it."
@@ -619,18 +649,6 @@
    "date": "2026-12-20T12:45:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
    "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T12:06:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-   "title": "OpenAI faces harsher demands from lenders, FT reports"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-20T11:53:00+00:00",
-   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Microsoft accelerates post-quantum encryption development: Reuters"
   }
  ],
  "seen": [
@@ -1119,6 +1137,13 @@
   "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-069-5098677",
   "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-036-5098676",
   "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-119-5098675",
-  "WP-MKTW-0005396884"
+  "WP-MKTW-0005396884",
+  "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+  "WP-MKTW-0005396173",
+  "https://www.investing.com/news/stock-market-news/boeing-says-ge-engine-fix-is-critical-for-777x-approval-as-testing-hits-75-5098713",
+  "WP-MKTW-0005396961",
+  "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
+  "WP-MKTW-0005397222",
+  "WP-MKTW-0005397035"
  ]
 }
