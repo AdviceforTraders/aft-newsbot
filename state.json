@@ -9,6 +9,42 @@
  "last_brief": "2026-12-21",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-21T14:24:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/volkswagens-crisis-in-five-charts-5098422",
+   "title": "Volkswagen\u2019s crisis in five charts"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T14:22:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/strategy-extends-bitcoin-buying-streak-to-eight-weeks-with-1500coin-purchase-5098419",
+   "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T14:18:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-surging-today-93CH-5098412",
+   "title": "Why is Ondas stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T14:17:28+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/openai-to-give-select-clients-access-to-unreleased-ai-models-5098411",
+   "title": "OpenAI to give select clients access to unreleased AI models"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T13:51:00+00:00",
+   "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Aptos community approves post-quantum signatures with 100% support"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T13:35:36+00:00",
+   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+   "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-21T13:28:07+00:00",
    "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,12 +535,6 @@
    "date": "2026-12-20T09:00:10+00:00",
    "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
    "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-20T07:43:00+00:00",
-   "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
   }
  ],
  "seen": [
@@ -939,6 +969,17 @@
   "https://www.investing.com/news/stock-market-news/dollar-general-upgraded-at-stifel-as-higherincome-shoppers-trade-in-5098151",
   "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
   "https://www.investing.com/news/stock-market-news/visa-vs-mastercard-dividends-which-stock-is-the-better-compounder-93CH-5098141",
-  "WP-MKTW-0005396455"
+  "WP-MKTW-0005396455",
+  "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
+  "https://decrypt.co/?p=385562",
+  "https://www.investing.com/news/stock-market-news/volkswagens-crisis-in-five-charts-5098422",
+  "https://www.investing.com/news/stock-market-news/strategy-extends-bitcoin-buying-streak-to-eight-weeks-with-1500coin-purchase-5098419",
+  "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-surging-today-93CH-5098412",
+  "https://www.investing.com/news/stock-market-news/openai-to-give-select-clients-access-to-unreleased-ai-models-5098411",
+  "https://www.investing.com/news/stock-market-news/ast-spacemobile-shares-leap-on-att-tmobile-verizon-satellite-partnership-5098390",
+  "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-surging-today-93CH-5098386",
+  "https://www.investing.com/news/stock-market-news/why-is-sun-international-stock-sliding-today-93CH-5098385",
+  "https://www.investing.com/news/stock-market-news/the-bull-market-still-has-legs-oppenheimers-stoltzfus-says-5098384",
+  "https://www.investing.com/news/stock-market-news/factboxfive-facts-about-east-libyas-new-military-chief-saddam-haftar-5098353"
  ]
 }
