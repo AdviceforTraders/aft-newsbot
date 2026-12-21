@@ -9,6 +9,42 @@
  "last_brief": "2026-12-21",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-21T19:25:26+00:00",
+   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T19:18:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T19:08:00+00:00",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T19:07:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
+   "title": "AMD, Roblox among market cap stock movers on Monday"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T19:01:03+00:00",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "title": "Top 10 Best-Performing Crypto Assets of 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T19:00:54+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/cb-consumer-confidence-headlines-tuesdays-us-economic-calendar-93CH-5098739",
+   "title": "CB consumer confidence headlines Tuesday\u2019s US economic calendar"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-21T18:32:00+00:00",
    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
@@ -637,18 +673,6 @@
    "date": "2026-12-20T14:00:00+00:00",
    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "How the fight against financial crime is helping criminals"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T13:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T12:45:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
-   "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%"
   }
  ],
  "seen": [
@@ -1144,6 +1168,16 @@
   "WP-MKTW-0005396961",
   "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
   "WP-MKTW-0005397222",
-  "WP-MKTW-0005397035"
+  "WP-MKTW-0005397035",
+  "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+  "https://decrypt.co/?p=385515",
+  "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+  "WP-MKTW-0005396279",
+  "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
+  "https://www.investing.com/news/stock-market-news/cb-consumer-confidence-headlines-tuesdays-us-economic-calendar-93CH-5098739",
+  "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730",
+  "108574091",
+  "https://www.investing.com/news/stock-market-news/analysispuma-turnaround-troubles-raise-prospect-of-further-cost-cuts-and-investor-support-5097887",
+  "https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720"
  ]
 }
