@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T21:18:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
+   "title": "SpaceX launches 16th Starship, aiming for first \u2019tower-catch\u2019 of entire vehicle"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T21:18:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
+   "title": "FTC suing Roblox for misleading parents on child safety"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T21:12:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853",
+   "title": "US Justice Department sues to shut down Rhode Island supervised drug use center"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-21T21:00:29+00:00",
+   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T20:57:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832",
+   "title": "Which sector faces the clearest downside risk among US sectors in 2027?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T20:41:07+00:00",
    "link": "https://www.investing.com/news/stock-market-news/musks-donated-spacex-shares-distributed-to-us-kids-via-trump-accounts-5098810",
    "title": "Musk\u2019s donated SpaceX shares distributed to US kids via Trump Accounts"
@@ -685,18 +715,6 @@
    "date": "2026-12-20T15:48:08+00:00",
    "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
    "title": "Investing.com\u2019s stocks to watch in the week ahead: December 21\u201325, 2026"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-20T15:01:04+00:00",
-   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T15:01:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts"
   }
  ],
  "seen": [
@@ -1214,6 +1232,14 @@
   "https://www.investing.com/news/stock-market-news/why-is-viking-therapeutics-stock-plummeting-today-93CH-5098807",
   "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-surging-today-93CH-5098805",
   "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-climbing-today-93CH-5098795",
-  "https://www.investing.com/news/stock-market-news/why-is-boeing-stock-climbing-today-93CH-5098794"
+  "https://www.investing.com/news/stock-market-news/why-is-boeing-stock-climbing-today-93CH-5098794",
+  "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
+  "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
+  "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
+  "https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853",
+  "https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832",
+  "https://www.investing.com/news/stock-market-news/software-buyout-targets-for-2027-12-us-names-that-fit-the-takeprivate-profile-93CH-5098831",
+  "https://www.investing.com/news/stock-market-news/freight-sector-outlook-for-2027-xpo-csx-and-rail-stocks-after-the-cycle-turn-93CH-5098830",
+  "https://www.investing.com/news/stock-market-news/mining-stocks-outlook-for-2027-kinross-gold-leads-on-valuation-93CH-5098829"
  ]
 }
