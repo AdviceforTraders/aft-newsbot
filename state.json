@@ -8,6 +8,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-21T08:23:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
+   "title": "Camurus stock falls after FDA rejects acromegaly drug over manufacturing issues"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T08:20:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/roche-to-invest-200m-in-germany-after-policy-reversal--report-93CH-5097618",
+   "title": "Roche to invest \u20ac200M in Germany after policy reversal - report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T08:16:10+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-dip-as-investors-weigh-us-chip-export-curbs-5097615",
+   "title": "FTSE 100 today: Stocks dip as investors weigh U.S. chip export curbs"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T08:07:51+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-5097607",
+   "title": "Anglo American suspends Chile copper mine for 10 days over river contamination"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-21T07:25:17+00:00",
    "link": "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
    "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar"
@@ -311,18 +335,6 @@
    "date": "2026-12-20T03:14:31+00:00",
    "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
    "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T02:32:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
-   "title": "Hong Kong\u2019s IPO boom stalls as more than 600 companies await listings"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T01:45:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
-   "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff"
   }
  ],
  "seen": [
@@ -692,6 +704,13 @@
   "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-159-5097557",
   "https://www.investing.com/news/stock-market-news/bnp-paribas-agrees-to-sell-portugal-personal-finance-unit-to-caixabank-5097555",
   "https://www.investing.com/news/stock-market-news/why-is-weride-stock-surging-today-93CH-5097546",
-  "https://www.investing.com/news/stock-market-news/kering-takes-12-bln-impairment-on-valentino-stake-5097545"
+  "https://www.investing.com/news/stock-market-news/kering-takes-12-bln-impairment-on-valentino-stake-5097545",
+  "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
+  "https://www.investing.com/news/stock-market-news/roche-to-invest-200m-in-germany-after-policy-reversal--report-93CH-5097618",
+  "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-dip-as-investors-weigh-us-chip-export-curbs-5097615",
+  "https://www.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-5097607",
+  "https://www.investing.com/news/stock-market-news/why-is-mitsubishi-heavy-industries-stock-surging-today-93CH-5097600",
+  "https://www.investing.com/news/stock-market-news/why-is-bank-of-maharashtra-stock-sliding-today-93CH-5097599",
+  "https://www.investing.com/news/stock-market-news/why-is-alembic-pharmaceuticals-stock-surging-today-93CH-5097597"
  ]
 }
