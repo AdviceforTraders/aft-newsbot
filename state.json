@@ -9,6 +9,18 @@
  "last_brief": "2026-12-21",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-21T23:56:36+00:00",
+   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-21T23:48:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
+   "title": "Nike ends lifetime contract with NBA star Kevin Durant"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-21T23:25:00+00:00",
    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
@@ -1336,6 +1348,8 @@
   "WP-MKTW-0005397541",
   "https://www.investing.com/news/stock-market-news/laris-growth-acquisition-corp-closes-150m-ipo-on-nasdaq-432SI-5099145",
   "https://www.investing.com/news/stock-market-news/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output-5099147",
-  "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132"
+  "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132",
+  "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+  "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
  ]
 }
