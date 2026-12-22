@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T14:24:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
+   "title": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T14:23:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mizuho-tmt-specialist-favors-these-3-chip-stocks-over-nvidia-5100468",
+   "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T14:15:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/6-top-life-science-tools--diagnostics-stocks-for-2027-according-to-bofa-5100447",
+   "title": "6 Top Life Science Tools & Diagnostics Stocks for 2027, According to BofA"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T14:12:50+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusive-air-global-ceo-on-margin-recovery-us-ambitions-and-cash-returns-5100435",
+   "title": "Exclusive: AIR Global CEO on margin recovery, U.S. ambitions and cash returns"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T14:04:58+00:00",
+   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T13:42:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
    "title": "US FDA approves Gilead\u2019s CAR-T therapy from $7.8 billion Arcellx buyout"
@@ -985,30 +1015,6 @@
    "date": "2026-12-21T09:00:00+00:00",
    "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitget secures MiCA license in Austria, eyes European expansion"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T08:23:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
-   "title": "Camurus stock falls after FDA rejects acromegaly drug over manufacturing issues"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T08:20:57+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/roche-to-invest-200m-in-germany-after-policy-reversal--report-93CH-5097618",
-   "title": "Roche to invest \u20ac200M in Germany after policy reversal - report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T08:16:10+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-dip-as-investors-weigh-us-chip-export-curbs-5097615",
-   "title": "FTSE 100 today: Stocks dip as investors weigh U.S. chip export curbs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T08:07:51+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-5097607",
-   "title": "Anglo American suspends Chile copper mine for 10 days over river contamination"
   }
  ],
  "seen": [
@@ -1661,6 +1667,17 @@
   "https://www.investing.com/news/stock-market-news/lrcx-mrvl-and-lite-compared-valuation-growth-and-risk-93CH-5100144",
   "https://www.investing.com/news/stock-market-news/earnings-risks-and-contrarian-picks-among-midcap-chip-stocks-93CH-5100143",
   "https://www.investing.com/news/stock-market-news/applied-materials-vs-sandisk-amat-seen-as-better-hold-amid-china-export-risk-93CH-5100142",
-  "https://www.investing.com/news/stock-market-news/mu-vs-amd-micron-offers-stronger-riskreward-as-the-better-hold-93CH-5100140"
+  "https://www.investing.com/news/stock-market-news/mu-vs-amd-micron-offers-stronger-riskreward-as-the-better-hold-93CH-5100140",
+  "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+  "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
+  "https://www.investing.com/news/stock-market-news/mizuho-tmt-specialist-favors-these-3-chip-stocks-over-nvidia-5100468",
+  "https://www.investing.com/news/stock-market-news/6-top-life-science-tools--diagnostics-stocks-for-2027-according-to-bofa-5100447",
+  "https://www.investing.com/news/stock-market-news/exclusive-air-global-ceo-on-margin-recovery-us-ambitions-and-cash-returns-5100435",
+  "https://www.investing.com/news/stock-market-news/tsx-futures-edge-down-amid-mixed-commodity-prices-5100433",
+  "https://www.investing.com/news/stock-market-news/why-is-flowers-foods-stock-surging-today-93CH-5100431",
+  "https://www.investing.com/news/stock-market-news/gilead-sciences-rises-after-fda-grants-accelerated-approval-to-zenddmya-5100398",
+  "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-key-moves-across-us-stocks-93CH-5100383",
+  "WP-MKTW-0005397010",
+  "https://www.investing.com/news/stock-market-news/flowers-foods-shares-climb-after-activist-hestia-capital-calls-for-changes-5100361"
  ]
 }
