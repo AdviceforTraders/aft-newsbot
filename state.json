@@ -2,12 +2,36 @@
  "alerts": {
   "BTC:up": "2026-12-22T21:17:28.289997+00:00",
   "ETH:down": "2026-12-21T13:35:30.723650+00:00",
-  "ETH:up": "2026-12-19T11:58:50.559065+00:00",
+  "ETH:up": "2026-12-22T22:05:56.717190+00:00",
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
-  "SOL:up": "2026-12-19T13:59:31.173024+00:00"
+  "SOL:up": "2026-12-22T22:05:58.201201+00:00"
  },
  "last_brief": "2026-12-22",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T21:38:10+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/brookfield-sells-3b-hydropower-stake-as-pjm-grid-shortfall-deepens--bloomberg-5101170",
+   "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T21:31:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-004-5101129",
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.04%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T21:30:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-143-5101120",
+   "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 1.43%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T21:30:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-001-5101110",
+   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.01%"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-22T21:02:03+00:00",
@@ -985,24 +1009,6 @@
    "date": "2026-12-21T16:10:00+00:00",
    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
    "title": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T15:55:33+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-094-5098614",
-   "title": "Norway stocks higher at close of trade; Oslo OBX up 0.94%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T15:55:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-065-5098613",
-   "title": "Israel stocks lower at close of trade; TA 35 down 0.65%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T15:50:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5098611",
-   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.36%"
   }
  ],
  "seen": [
@@ -1743,6 +1749,13 @@
   "https://www.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-5100923",
   "https://www.investing.com/news/stock-market-news/oem-sector-outlook-sentiment-and-stock-pick-93CH-5100924",
   "https://www.investing.com/news/stock-market-news/largecap-us-bank-stocks-valuations-nii-outlook-and-sector-signals-93CH-5100922",
-  "https://www.investing.com/news/stock-market-news/asml-china-export-curbs-outlook-scenarios-odds-and-key-triggers-93CH-5100921"
+  "https://www.investing.com/news/stock-market-news/asml-china-export-curbs-outlook-scenarios-odds-and-key-triggers-93CH-5100921",
+  "https://www.investing.com/news/stock-market-news/brookfield-sells-3b-hydropower-stake-as-pjm-grid-shortfall-deepens--bloomberg-5101170",
+  "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-004-5101129",
+  "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-143-5101120",
+  "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-001-5101110",
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-086-5101097",
+  "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
+  "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093"
  ]
 }
