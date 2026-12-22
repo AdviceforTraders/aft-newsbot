@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T22:42:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber-5101372",
+   "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T22:34:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research-5101363",
+   "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T22:24:28+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T21:54:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-5101230",
+   "title": "Nike mulls cutting ties with LeBron James, Bloomberg News reports"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T21:38:10+00:00",
    "link": "https://www.investing.com/news/stock-market-news/brookfield-sells-3b-hydropower-stake-as-pjm-grid-shortfall-deepens--bloomberg-5101170",
    "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg"
@@ -979,36 +1003,6 @@
    "date": "2026-12-21T16:48:15+00:00",
    "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T16:35:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-092-5098642",
-   "title": "Poland stocks higher at close of trade; WIG30 up 0.92%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T16:35:00+00:00",
-   "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T16:30:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-025-5098634",
-   "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.25%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T16:21:00+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/viking-therapeutics-plunges-as-abbvie-strikes-obesity-drug-deal-with-raynovent-5098633",
-   "title": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T16:10:00+00:00",
-   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "title": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
   }
  ],
  "seen": [
@@ -1756,6 +1750,10 @@
   "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-001-5101110",
   "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-086-5101097",
   "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
-  "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093"
+  "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093",
+  "https://www.investing.com/news/stock-market-news/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber-5101372",
+  "https://www.investing.com/news/stock-market-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research-5101363",
+  "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+  "https://www.investing.com/news/stock-market-news/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-5101230"
  ]
 }
