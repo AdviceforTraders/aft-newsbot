@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T18:05:00+00:00",
+   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+   "title": "What \u2018Trump accounts\u2019 can teach children about investing"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T18:02:11+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/piper-sandler-names-top-picks-in-biotech-for-2027-5100768",
+   "title": "Piper Sandler names top picks in biotech for 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T17:54:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/doordash-says-doj-seeks-more-information-on-instacart-buy-5100753",
+   "title": "DoorDash says DOJ seeks more information on Instacart buy"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T17:36:41+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/new-york-measles-cases-surpass-500-amid-growing-outbreak-5100731",
+   "title": "New York measles cases surpass 500 amid growing outbreak"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T17:15:35+00:00",
+   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T17:02:28+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
    "title": "Why is Seagate Technology stock sliding today?"
@@ -973,54 +1003,6 @@
    "date": "2026-12-21T12:14:52+00:00",
    "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T12:06:41+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/singapore-widens-megaspeed-probe-to-three-more-companies-5098010",
-   "title": "Singapore widens Megaspeed probe to three more companies"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T12:05:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008",
-   "title": "Why is NVIDIA stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T12:01:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/looking-to-play-gold-and-silver-citi-says-this-stock-offers-strongest-leverage-5097973",
-   "title": "Looking to play gold and silver? Citi says this stock offers strongest leverage"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T12:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-   "title": "How to take Warren Buffett\u2019s advice \u2014 and provide a child with a gift to lower their financial stress, possibly for a lifetime"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T11:21:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-indexdriven-support-put-to-test-5097762",
-   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T11:21:00+00:00",
-   "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T11:20:57+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens-5097794",
-   "title": "Meta\u2019s $16.8 billion settlement spurs scramble to ensure money helps teens"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T11:20:42+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
-   "title": "Nvidia\u2019s troubles spur shareholder push for boardroom changes"
   }
  ],
  "seen": [
@@ -1719,6 +1701,13 @@
   "https://www.investing.com/news/stock-market-news/jensen-huang-says-nvidia-has-an-emergency-succession-plan-but-no-heir-apparent-5100677",
   "https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-sliding-today-93CH-5100676",
   "WP-MKTW-0005396960",
-  "WP-MKTW-0005397781"
+  "WP-MKTW-0005397781",
+  "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+  "WP-MKTW-0005397385",
+  "https://www.investing.com/news/stock-market-news/piper-sandler-names-top-picks-in-biotech-for-2027-5100768",
+  "https://www.investing.com/news/stock-market-news/doordash-says-doj-seeks-more-information-on-instacart-buy-5100753",
+  "https://www.investing.com/news/stock-market-news/new-york-measles-cases-surpass-500-amid-growing-outbreak-5100731",
+  "https://www.investing.com/news/stock-market-news/goldman-sachs-top-branded-consumer-goods-picks-for-2027-5100728",
+  "https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718"
  ]
 }
