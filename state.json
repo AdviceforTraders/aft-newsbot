@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T05:24:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506",
+   "title": "Malaysia names new finance minister after cabinet reshuffle"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T05:22:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-approves-12b-missile-warning-system-sale-to-saudi-arabia-93CH-5099505",
+   "title": "U.S. approves $12B missile warning system sale to Saudi Arabia"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T05:21:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504",
+   "title": "Trump administration agrees to sell Red Cross HQ site to library foundation, Washington Post reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T05:14:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/64-50-43-in-2026-ai-picks-that-outran-wall-sts-4day-rally-5099501",
+   "title": "+64%, +50%, +43% in 2026: AI picks that outran Wall St\u2019s 4-day rally"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T04:12:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
    "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote"
@@ -853,12 +877,6 @@
    "date": "2026-12-20T23:42:40+00:00",
    "link": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
    "title": "OpenAI halts experimental AI model after agents develop their own goals"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T23:00:22+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
-   "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market"
   }
  ],
  "seen": [
@@ -1420,6 +1438,15 @@
   "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
   "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
   "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
-  "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435"
+  "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435",
+  "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506",
+  "https://www.investing.com/news/stock-market-news/us-approves-12b-missile-warning-system-sale-to-saudi-arabia-93CH-5099505",
+  "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504",
+  "https://www.investing.com/news/stock-market-news/64-50-43-in-2026-ai-picks-that-outran-wall-sts-4day-rally-5099501",
+  "https://www.investing.com/news/stock-market-news/why-is-tamron-stock-plummeting-today-93CH-5099500",
+  "https://www.investing.com/news/stock-market-news/why-is-sony-stock-gaining-today-93CH-5099499",
+  "https://www.investing.com/news/stock-market-news/why-is-screen-holdings-stock-falling-today-93CH-5099498",
+  "https://www.investing.com/news/stock-market-news/why-is-tokyo-electron-stock-sliding-today-93CH-5099497",
+  "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-dropping-today-93CH-5099496"
  ]
 }
