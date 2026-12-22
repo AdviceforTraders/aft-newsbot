@@ -6,8 +6,56 @@
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
   "SOL:up": "2026-12-19T13:59:31.173024+00:00"
  },
- "last_brief": "2026-12-21",
+ "last_brief": "2026-12-22",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T13:42:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
+   "title": "US FDA approves Gilead\u2019s CAR-T therapy from $7.8 billion Arcellx buyout"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T13:38:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/american-airlines-faces-outcry-over-reported-ban-on-christmas-socks-and-santa-hats-5100305",
+   "title": "American Airlines faces outcry over reported ban on Christmas socks and Santa hats"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T13:36:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286",
+   "title": "Ukraine claims first successful FP-7 ballistic missile strike"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T13:33:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/slb-starts-3year-shell-contract-in-venezuelas-north-monagas-93CH-5100274",
+   "title": "SLB starts 3-year Shell contract in Venezuela\u2019s North Monagas"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T13:32:19+00:00",
+   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Stacks moves up post-quantum upgrade target to Q1 2027"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T13:06:49+00:00",
+   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+   "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T13:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T12:56:57+00:00",
+   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-22T12:45:03+00:00",
@@ -961,30 +1009,6 @@
    "date": "2026-12-21T08:07:51+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-5097607",
    "title": "Anglo American suspends Chile copper mine for 10 days over river contamination"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T07:25:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
-   "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T07:24:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat-5097562",
-   "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T07:24:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-   "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for UK\u2019s Imperial Brands"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T07:07:53+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ipsen-licenses-corellia-adc-in-deal-worth-up-to-880-mln-5097560",
-   "title": "Ipsen licenses Corellia ADC in deal worth up to $880 mln"
   }
  ],
  "seen": [
@@ -1621,6 +1645,22 @@
   "https://www.investing.com/news/stock-market-news/why-is-bioage-labs-stock-gaining-today-93CH-5100109",
   "https://www.investing.com/news/stock-market-news/5-tech-stocks-flash-momentum-warnings-despite-strong-1year-gains-93CH-5100086",
   "WP-MKTW-0005397678",
-  "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070"
+  "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070",
+  "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+  "https://decrypt.co/?p=385603",
+  "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
+  "https://decrypt.co/?p=385602",
+  "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
+  "https://www.investing.com/news/stock-market-news/american-airlines-faces-outcry-over-reported-ban-on-christmas-socks-and-santa-hats-5100305",
+  "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286",
+  "https://www.investing.com/news/stock-market-news/slb-starts-3year-shell-contract-in-venezuelas-north-monagas-93CH-5100274",
+  "https://www.investing.com/news/stock-market-news/jefferies-cuts-targets-on-luxury-stocks-amid-weakening-demand-5100242",
+  "https://www.investing.com/news/stock-market-news/nvidia-asml-adrs-drop-premarket-gilead-sciences-jumps-5100201",
+  "WP-MKTW-0005397692",
+  "WP-MKTW-0005397464",
+  "https://www.investing.com/news/stock-market-news/lrcx-mrvl-and-lite-compared-valuation-growth-and-risk-93CH-5100144",
+  "https://www.investing.com/news/stock-market-news/earnings-risks-and-contrarian-picks-among-midcap-chip-stocks-93CH-5100143",
+  "https://www.investing.com/news/stock-market-news/applied-materials-vs-sandisk-amat-seen-as-better-hold-amid-china-export-risk-93CH-5100142",
+  "https://www.investing.com/news/stock-market-news/mu-vs-amd-micron-offers-stronger-riskreward-as-the-better-hold-93CH-5100140"
  ]
 }
