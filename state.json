@@ -9,6 +9,54 @@
  "last_brief": "2026-12-22",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-22T19:45:13+00:00",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T19:36:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T19:36:26+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
+   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T19:33:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropics-ai-oversight-gaps-flagged-by-independent-evaluator-5100874",
+   "title": "Anthropic\u2019s AI oversight gaps flagged by independent evaluator"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T19:22:24+00:00",
+   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T19:21:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863",
+   "title": "SharkNinja shares drop after FDA flags LED mask safety concerns"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T19:09:44+00:00",
+   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T19:01:02+00:00",
+   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+   "title": "Five of the Best-Performing Crypto Stocks of 2026"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-22T18:30:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
@@ -955,54 +1003,6 @@
    "date": "2026-12-21T14:17:28+00:00",
    "link": "https://www.investing.com/news/stock-market-news/openai-to-give-select-clients-access-to-unreleased-ai-models-5098411",
    "title": "OpenAI to give select clients access to unreleased AI models"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T13:51:00+00:00",
-   "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Aptos community approves post-quantum signatures with 100% support"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T13:35:36+00:00",
-   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T13:28:07+00:00",
-   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T13:27:48+00:00",
-   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T13:24:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
-   "title": "Explainer-How a new US bill aims to limit chip access for China\u2019s AI giants"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T13:23:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261",
-   "title": "Why is Dollar General stock gaining today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T13:20:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/skip-the-crowded-ai-trade-for-these-5-safer-yearend-stock-picks-93CH-5098257",
-   "title": "Skip the crowded AI trade for these 5 safer year-end stock picks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T13:18:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
-   "title": "AbbVie signs up to $2.2 billion deal with China\u2019s Raynovent for obesity drug"
   }
  ],
  "seen": [
@@ -1711,6 +1711,19 @@
   "https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718",
   "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
   "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
-  "WP-MKTW-0005397778"
+  "WP-MKTW-0005397778",
+  "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
+  "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
+  "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+  "https://decrypt.co/?p=385506",
+  "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+  "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
+  "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
+  "https://www.investing.com/news/stock-market-news/anthropics-ai-oversight-gaps-flagged-by-independent-evaluator-5100874",
+  "https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863",
+  "WP-MKTW-0005398007",
+  "https://www.investing.com/news/stock-market-news/amd-lam-research-among-market-cap-stock-movers-on-tuesday-93CH-5100850",
+  "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
+  "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847"
  ]
 }
