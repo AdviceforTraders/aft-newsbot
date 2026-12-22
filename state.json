@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T16:11:00+00:00",
+   "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "title": "I\u2019m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T16:10:00+00:00",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T16:01:02+00:00",
+   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T16:00:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
+   "title": "Exclusive-States must act \u2019right now\u2019 to protect ICC from US sanctions, top court official says"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T15:55:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-121-5100623",
+   "title": "Norway stocks higher at close of trade; Oslo OBX up 1.21%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T15:25:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/fcc-appeals-ruling-blocking-early-review-of-disneyowned-abc-stations-5100568",
    "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations"
@@ -973,48 +1003,6 @@
    "date": "2026-12-21T10:32:11+00:00",
    "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "US Senate confirms four new SEC, CFTC commissioners"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T10:22:30+00:00",
-   "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T10:21:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-   "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T10:18:44+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-technoprobe-stock-rallying-today-93CH-5097724",
-   "title": "Why is Technoprobe stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T10:15:00+00:00",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "title": "\u2018I almost blew a gasket\u2019: I put $5,000 in a 529 for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T10:12:47+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/stock-positioning-bounces-as-discretionary-investors-lead-recovery-db-93CH-5097718",
-   "title": "Stock positioning bounces as discretionary investors lead recovery: DB"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T10:08:20+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T09:50:01+00:00",
-   "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass"
   }
  ],
  "seen": [
@@ -1688,6 +1676,19 @@
   "https://www.investing.com/news/stock-market-news/why-is-sifco-industries-stock-surging-today-93CH-5100562",
   "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561",
   "https://www.investing.com/news/stock-market-news/us-finalizes-policy-easing-curbs-on-compounding-of-unapproved-peptides-5100544",
-  "WP-MKTW-0005397185"
+  "WP-MKTW-0005397185",
+  "https://decrypt.co/?p=385607",
+  "WP-MKTW-0005397518",
+  "WP-MKTW-0005396923",
+  "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
+  "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-121-5100623",
+  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-001-5100622",
+  "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525",
+  "https://www.investing.com/news/stock-market-news/xbox-live-outage-locks-players-out-of-games-three-days-before-christmas-5100621",
+  "https://www.investing.com/news/stock-market-news/top-tsx-stock-rally-drivers-industrials-and-energy-lead-2026-gains-93CH-5100620",
+  "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-025-5100619",
+  "https://www.investing.com/news/stock-market-news/versant-media-rises-after-len-blavatnik-agrees-to-buy-onethird-voting-stake-5100618",
+  "https://www.investing.com/news/stock-market-news/why-are-silver-futures-stock-sliding-today-93CH-5100617",
+  "WP-MKTW-0005397869"
  ]
 }
