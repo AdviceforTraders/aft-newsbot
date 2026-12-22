@@ -10,6 +10,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T18:30:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
+   "title": "Court orders US to reconsider 2024 Washington DC flight award to Alaska Airlines"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T18:28:52+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
+   "title": "Wells Fargo Names Top Biotech Picks for 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T18:21:00+00:00",
+   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T18:05:00+00:00",
    "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
    "title": "What \u2018Trump accounts\u2019 can teach children about investing"
@@ -985,24 +1003,6 @@
    "date": "2026-12-21T13:18:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
    "title": "AbbVie signs up to $2.2 billion deal with China\u2019s Raynovent for obesity drug"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T12:53:55+00:00",
-   "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T12:48:18+00:00",
-   "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T12:14:52+00:00",
-   "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business"
   }
  ],
  "seen": [
@@ -1708,6 +1708,9 @@
   "https://www.investing.com/news/stock-market-news/doordash-says-doj-seeks-more-information-on-instacart-buy-5100753",
   "https://www.investing.com/news/stock-market-news/new-york-measles-cases-surpass-500-amid-growing-outbreak-5100731",
   "https://www.investing.com/news/stock-market-news/goldman-sachs-top-branded-consumer-goods-picks-for-2027-5100728",
-  "https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718"
+  "https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718",
+  "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
+  "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
+  "WP-MKTW-0005397778"
  ]
 }
