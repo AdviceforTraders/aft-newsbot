@@ -10,6 +10,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T02:17:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+   "title": "543% and counting: Our AI\u2019s best 2026 pick isn\u2019t sold yet. 10 doubles already are"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T02:14:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
+   "title": "Tamron shares plunge 17% after Sony scraps takeover proposal"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T01:14:14+00:00",
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o"
@@ -817,12 +829,6 @@
    "date": "2026-12-20T21:12:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
    "title": "SpaceX postpones Starship test flight over launchpad issue"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T20:00:26+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-   "title": "US Senate passes export-control legislation amid Nvidia concerns"
   }
  ],
  "seen": [
@@ -1375,6 +1381,8 @@
   "108566041",
   "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
   "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206"
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+  "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+  "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324"
  ]
 }
