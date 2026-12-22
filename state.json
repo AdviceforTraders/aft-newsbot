@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T09:12:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743",
+   "title": "Stellantis to halt Rennes factory output for all of February"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T09:06:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-sig-stock-rallying-today-93CH-5099739",
+   "title": "Why is SIG stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T09:03:51+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/bekaert-seeks-sale-of-tyre-unit-that-could-be-valued-at-over-2-bln--report-93CH-5099736",
+   "title": "Bekaert seeks sale of tyre unit that could be valued at over $2 bln - report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T09:02:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/up-to-48-upside-these-aipicked-bargains-are-rallying-but-still-look-cheap-5099734",
+   "title": "Up to +48% upside: These AI-picked bargains are rallying but still look cheap"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T08:30:02+00:00",
    "link": "https://www.investing.com/news/stock-market-news/astrazeneca-lupus-drug-meets-trial-goal-cancer-drug-program-scrapped-5099617",
    "title": "AstraZeneca slips after scrapping cancer drug; Saphnelo trial succeds"
@@ -871,30 +895,6 @@
    "date": "2026-12-21T03:52:03+00:00",
    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T03:24:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/four-central-banks-hiked-one-held-these-ai-strategies-still-beat-their-markets-5097440",
-   "title": "Four central banks hiked, one held. These AI strategies still beat their markets"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T03:12:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
-   "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T03:04:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/eurostar-reports-data-breach-says-no-payment-data-exposed-93CH-5097434",
-   "title": "Eurostar reports data breach, says no payment data exposed"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T03:03:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432",
-   "title": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific"
   }
  ],
  "seen": [
@@ -1484,6 +1484,13 @@
   "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
   "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661",
   "https://www.investing.com/news/stock-market-news/why-is-reckitt-benckiser-stock-tumbling-today-93CH-5099659",
-  "https://www.investing.com/news/stock-market-news/jefferies-outlines-five-predictions-for-the-us-life-insurance-sector-in-2027-5099651"
+  "https://www.investing.com/news/stock-market-news/jefferies-outlines-five-predictions-for-the-us-life-insurance-sector-in-2027-5099651",
+  "https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743",
+  "https://www.investing.com/news/stock-market-news/why-is-sig-stock-rallying-today-93CH-5099739",
+  "https://www.investing.com/news/stock-market-news/bekaert-seeks-sale-of-tyre-unit-that-could-be-valued-at-over-2-bln--report-93CH-5099736",
+  "https://www.investing.com/news/stock-market-news/up-to-48-upside-these-aipicked-bargains-are-rallying-but-still-look-cheap-5099734",
+  "https://www.investing.com/news/stock-market-news/why-is-toivo-stock-sliding-today-93CH-5099733",
+  "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
+  "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690"
  ]
 }
