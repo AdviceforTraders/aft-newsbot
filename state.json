@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "crypto",
+   "date": "2026-12-22T20:29:20+00:00",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Gemini expands prediction market business as crypto trading slows"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T20:21:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
+   "title": "CrowdStrike\u2019s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T20:20:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
+   "title": "JFrog stock: sentiment and valuation after an 85% rally"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T20:20:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-risk-valuation-and-what-the-spread-signals-93CH-5100918",
+   "title": "DoorDash-Instacart deal: risk, valuation, and what the spread signals"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T20:20:34+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
+   "title": "Paychex earnings analysis: questions answered and next catalysts"
+  },
+  {
+   "cat": "crypto",
    "date": "2026-12-22T19:45:13+00:00",
    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report"
@@ -973,36 +1003,6 @@
    "date": "2026-12-21T15:00:53+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5098541",
    "title": "Why is Netflix stock climbing today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T14:28:41+00:00",
-   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T14:24:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/volkswagens-crisis-in-five-charts-5098422",
-   "title": "Volkswagen\u2019s crisis in five charts"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T14:22:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/strategy-extends-bitcoin-buying-streak-to-eight-weeks-with-1500coin-purchase-5098419",
-   "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T14:18:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-surging-today-93CH-5098412",
-   "title": "Why is Ondas stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T14:17:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-to-give-select-clients-access-to-unreleased-ai-models-5098411",
-   "title": "OpenAI to give select clients access to unreleased AI models"
   }
  ],
  "seen": [
@@ -1724,6 +1724,16 @@
   "WP-MKTW-0005398007",
   "https://www.investing.com/news/stock-market-news/amd-lam-research-among-market-cap-stock-movers-on-tuesday-93CH-5100850",
   "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-  "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847"
+  "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847",
+  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
+  "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
+  "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
+  "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-risk-valuation-and-what-the-spread-signals-93CH-5100918",
+  "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
+  "WP-MKTW-0005397681",
+  "https://www.investing.com/news/stock-market-news/nike-weighed-ending-lebron-james-lifetime-deal-over-rival-youth-league--bloomberg-5100907",
+  "https://www.investing.com/news/stock-market-news/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-5100903",
+  "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894",
+  "https://www.investing.com/news/stock-market-news/us-cdc-sets-out-plan-to-regain-measles-elimination-status-5100891"
  ]
 }
