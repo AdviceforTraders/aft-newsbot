@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T15:25:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/fcc-appeals-ruling-blocking-early-review-of-disneyowned-abc-stations-5100568",
+   "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T15:24:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580",
+   "title": "Analysis-Altria\u2019s Imperial Brands gamble offers global reach, but not without risks"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T15:18:13+00:00",
+   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T15:14:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/insulet-started-at-underperform-as-mizuho-warns-new-rivals-will-erode-its-lead-5100570",
+   "title": "Insulet started at Underperform as Mizuho warns new rivals will erode its lead"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T15:10:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-010-5100564",
+   "title": "Morocco stocks lower at close of trade; Moroccan All Shares down 0.10%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T14:24:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
    "title": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing"
@@ -985,36 +1015,6 @@
    "date": "2026-12-21T09:50:01+00:00",
    "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T09:24:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
-   "title": "European luxury stocks shed $375 billion in bruising 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T09:23:41+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-5097588",
-   "title": "Altria, Japan Tobacco boost Imperial Brands bid to \u00a329.87 billion"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T09:23:22+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-verisure-stock-rallying-today-93CH-5097680",
-   "title": "Why is Verisure stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T09:09:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/57-55-50-upside-these-aipicked-bargains-are-primed-for-a-santa-rally-5097676",
-   "title": "+57%, +55%, +50% upside: These AI-picked bargains are primed for a Santa rally"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T09:00:00+00:00",
-   "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitget secures MiCA license in Austria, eyes European expansion"
   }
  ],
  "seen": [
@@ -1678,6 +1678,16 @@
   "https://www.investing.com/news/stock-market-news/gilead-sciences-rises-after-fda-grants-accelerated-approval-to-zenddmya-5100398",
   "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-key-moves-across-us-stocks-93CH-5100383",
   "WP-MKTW-0005397010",
-  "https://www.investing.com/news/stock-market-news/flowers-foods-shares-climb-after-activist-hestia-capital-calls-for-changes-5100361"
+  "https://www.investing.com/news/stock-market-news/flowers-foods-shares-climb-after-activist-hestia-capital-calls-for-changes-5100361",
+  "https://decrypt.co/?p=385608",
+  "https://www.investing.com/news/stock-market-news/fcc-appeals-ruling-blocking-early-review-of-disneyowned-abc-stations-5100568",
+  "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580",
+  "https://www.investing.com/news/stock-market-news/insulet-started-at-underperform-as-mizuho-warns-new-rivals-will-erode-its-lead-5100570",
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-010-5100564",
+  "https://www.investing.com/news/stock-market-news/why-is-cullinan-therapeutics-stock-tumbling-today-93CH-5100563",
+  "https://www.investing.com/news/stock-market-news/why-is-sifco-industries-stock-surging-today-93CH-5100562",
+  "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561",
+  "https://www.investing.com/news/stock-market-news/us-finalizes-policy-easing-curbs-on-compounding-of-unapproved-peptides-5100544",
+  "WP-MKTW-0005397185"
  ]
 }
