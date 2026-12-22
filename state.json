@@ -10,6 +10,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T06:00:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-215-5099532",
+   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 2.15%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T05:45:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523",
+   "title": "Nike ends lifetime deal with NBA star Kevin Durant"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T05:30:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507",
+   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.17%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T05:24:15+00:00",
    "link": "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506",
    "title": "Malaysia names new finance minister after cabinet reshuffle"
@@ -865,18 +883,6 @@
    "date": "2026-12-21T00:36:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
    "title": "OpenAI halts AI experiment after agents begin pursuing own goals"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T00:28:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-   "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-20T23:42:40+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
-   "title": "OpenAI halts experimental AI model after agents develop their own goals"
   }
  ],
  "seen": [
@@ -1447,6 +1453,9 @@
   "https://www.investing.com/news/stock-market-news/why-is-sony-stock-gaining-today-93CH-5099499",
   "https://www.investing.com/news/stock-market-news/why-is-screen-holdings-stock-falling-today-93CH-5099498",
   "https://www.investing.com/news/stock-market-news/why-is-tokyo-electron-stock-sliding-today-93CH-5099497",
-  "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-dropping-today-93CH-5099496"
+  "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-dropping-today-93CH-5099496",
+  "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-215-5099532",
+  "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523",
+  "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507"
  ]
 }
