@@ -10,6 +10,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T04:12:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
+   "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T04:01:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435",
+   "title": "China\u2019s Moonshot rolls out new lower-cost AI model"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T03:36:21+00:00",
+   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T03:25:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
    "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports"
@@ -1399,6 +1417,9 @@
   "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
   "108575848",
   "https://www.investing.com/news/stock-market-news/binance-irish-holding-company-reports-28-billion-pretax-profit-5099359",
-  "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342"
+  "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
+  "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+  "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
+  "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435"
  ]
 }
