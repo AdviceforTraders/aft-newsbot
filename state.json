@@ -10,6 +10,48 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T10:24:34+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
+   "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T10:24:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
+   "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T10:19:44+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
+   "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T10:18:54+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T10:14:15+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T10:05:07+00:00",
+   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-22T09:27:56+00:00",
+   "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T09:12:33+00:00",
    "link": "https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743",
    "title": "Stellantis to halt Rennes factory output for all of February"
@@ -883,18 +925,6 @@
    "date": "2026-12-21T04:42:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
    "title": "Philippines\u2019 Marcos nominates veteran senator Vicente Sotto for vice president"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T04:11:00+00:00",
-   "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-   "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T03:52:03+00:00",
-   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate"
   }
  ],
  "seen": [
@@ -1491,6 +1521,20 @@
   "https://www.investing.com/news/stock-market-news/up-to-48-upside-these-aipicked-bargains-are-rallying-but-still-look-cheap-5099734",
   "https://www.investing.com/news/stock-market-news/why-is-toivo-stock-sliding-today-93CH-5099733",
   "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
-  "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690"
+  "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690",
+  "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+  "https://decrypt.co/?p=385599",
+  "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
+  "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
+  "https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
+  "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
+  "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+  "WP-MKTW-0005397637",
+  "WP-MKTW-0005397612",
+  "WP-MKTW-0005397630",
+  "WP-MKTW-0005396278",
+  "WP-MKTW-0005396242",
+  "https://www.investing.com/news/stock-market-news/jefferies-raises-askul-stock-rating-on-improved-earnings-outlook-93CH-5099810",
+  "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5099809"
  ]
 }
