@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T14:08:31+00:00",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T14:00:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452",
+   "title": "Tuesday insider buys and sells: CMCT, Kodiak Sciences, Samsara"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T14:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
+   "title": "Here\u2019s something to talk about around the table this holiday: Your will and final wishes"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T13:59:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
+   "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T13:16:26+00:00",
+   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T13:00:00+00:00",
    "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
    "title": "These two professors say the unlikely solutions to America\u2019s affordability crisis may come from the world\u2019s poorest countries"
@@ -949,30 +979,6 @@
    "date": "2026-12-22T08:24:23+00:00",
    "link": "https://www.investing.com/news/stock-market-news/bmw-recalls-106405-us-vehicles-over-instrument-panel-flaw-93CH-5099674",
    "title": "BMW recalls 106,405 US vehicles over instrument panel flaw"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T07:55:40+00:00",
-   "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T07:30:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/analysismalaysias-safebet-status-under-threat-from-political-strains-us-chip-curbs-5099600",
-   "title": "Analysis-Malaysia\u2019s safe-bet status under threat from political strains, US chip curbs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T07:29:44+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/jp-morgan-picks-seven-european-internet-stocks-for-2027-5099601",
-   "title": "JP Morgan picks seven European internet stocks for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T07:12:37+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters"
   }
  ],
  "seen": [
@@ -1822,6 +1828,20 @@
   "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253",
   "https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
   "WP-MKTW-0005398407",
-  "WP-MKTW-0005398243"
+  "WP-MKTW-0005398243",
+  "https://decrypt.co/?p=385630",
+  "108576384",
+  "https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452",
+  "WP-MKTW-0005397795",
+  "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
+  "https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426",
+  "https://www.investing.com/news/stock-market-news/compass-pathways-jumps-as-fda-accepts-comp360-nda-for-depression-93CH-5102430",
+  "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
+  "WP-MKTW-0005395346",
+  "https://www.investing.com/news/stock-market-news/citi-bets-on-aidriven-growth-in-naming-top-internet-stock-picks-for-2027-5102361",
+  "WP-MKTW-0005397448",
+  "https://www.investing.com/news/stock-market-news/top-usa-chemicals-stocks-ranked-by-jefferies-5102355",
+  "https://www.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-china-curb-fears-which-setups-stand-out-93CH-5102351",
+  "https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348"
  ]
 }
