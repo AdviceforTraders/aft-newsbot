@@ -10,6 +10,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-22T23:42:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+   "title": "Trump says, \u2019We\u2019ll see\u2019 when asked if he will sign AI chips export control bill"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-22T23:12:41+00:00",
    "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
    "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China"
@@ -837,12 +843,6 @@
    "title": "Powerfleet stock drops after CEO Steve Towe announces departure"
   },
   {
-   "cat": "crypto",
-   "date": "2026-12-21T17:42:56+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
-  },
-  {
    "cat": "stocks",
    "date": "2026-12-21T21:18:56+00:00",
    "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
@@ -985,24 +985,6 @@
    "date": "2026-12-21T18:14:08+00:00",
    "link": "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
    "title": "Gap layoffs, store closures to affect at least 215 jobs, filings show"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T17:45:00+00:00",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T17:42:56+00:00",
-   "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T17:32:00+00:00",
-   "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-   "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor"
   }
  ],
  "seen": [
@@ -1758,6 +1740,7 @@
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
   "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
   "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
-  "https://www.investing.com/news/stock-market-news/trump-signals-skepticism-on-chip-export-bill-in-wsj-interview-5101443"
+  "https://www.investing.com/news/stock-market-news/trump-signals-skepticism-on-chip-export-bill-in-wsj-interview-5101443",
+  "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530"
  ]
 }
