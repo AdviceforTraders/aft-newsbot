@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T15:56:31+00:00",
+   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T15:55:45+00:00",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T15:44:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusive-nayax-ceo-on-growth-new-markets-and-path-to-1-billion-in-revenue-5102585",
+   "title": "Exclusive: Nayax CEO on growth, new markets, and path to $1 billion in revenue"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T15:33:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-spacex-among-market-cap-stock-movers-on-wednesday-93CH-5102582",
+   "title": "Anthropic, SpaceX among market cap stock movers on Wednesday"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T14:39:31+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
    "title": "Why is Ondas stock rallying today?"
@@ -955,36 +979,6 @@
    "date": "2026-12-22T10:05:07+00:00",
    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T09:27:56+00:00",
-   "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T09:12:33+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743",
-   "title": "Stellantis to halt Rennes factory output for all of February"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T09:06:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-sig-stock-rallying-today-93CH-5099739",
-   "title": "Why is SIG stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T09:03:51+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bekaert-seeks-sale-of-tyre-unit-that-could-be-valued-at-over-2-bln--report-93CH-5099736",
-   "title": "Bekaert seeks sale of tyre unit that could be valued at over $2 bln - report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T09:02:37+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/up-to-48-upside-these-aipicked-bargains-are-rallying-but-still-look-cheap-5099734",
-   "title": "Up to +48% upside: These AI-picked bargains are rallying but still look cheap"
   }
  ],
  "seen": [
@@ -1855,6 +1849,15 @@
   "https://www.investing.com/news/stock-market-news/roboai-stock-jumps-after-unit-wins-first-international-auto-deal-5102518",
   "https://www.investing.com/news/stock-market-news/medicinova-stock-drops-70-after-als-drug-trial-fails-key-goal-5102509",
   "https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500",
-  "https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497"
+  "https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
+  "108569368",
+  "108572395",
+  "https://www.investing.com/news/stock-market-news/exclusive-nayax-ceo-on-growth-new-markets-and-path-to-1-billion-in-revenue-5102585",
+  "https://www.investing.com/news/stock-market-news/anthropic-spacex-among-market-cap-stock-movers-on-wednesday-93CH-5102582",
+  "https://www.investing.com/news/stock-market-news/usar-jumps-as-china-eyes-rare-earth-export-ban-5102578",
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-018-5102575",
+  "WP-MKTW-0005398018",
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5102552",
+  "https://www.investing.com/news/stock-market-news/bnp-paribas-shares-rise-on-reported-plan-to-lift-2030-return-target-above-15-5102551"
  ]
 }
