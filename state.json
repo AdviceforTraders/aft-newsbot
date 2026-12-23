@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T22:03:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115",
+   "title": "Relmada stock rises after IND filing for bladder cancer program"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T21:31:29+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-065-5103017",
+   "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T21:31:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-012-5103012",
+   "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.12%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T21:30:34+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-092-5103006",
+   "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.92%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T21:04:00+00:00",
    "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
    "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
@@ -913,42 +937,6 @@
    "date": "2026-12-22T16:10:00+00:00",
    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T16:01:02+00:00",
-   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T16:00:07+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
-   "title": "Exclusive-States must act \u2019right now\u2019 to protect ICC from US sanctions, top court official says"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T15:55:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-121-5100623",
-   "title": "Norway stocks higher at close of trade; Oslo OBX up 1.21%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T15:25:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/fcc-appeals-ruling-blocking-early-review-of-disneyowned-abc-stations-5100568",
-   "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T15:24:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580",
-   "title": "Analysis-Altria\u2019s Imperial Brands gamble offers global reach, but not without risks"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T15:18:13+00:00",
-   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K"
   }
  ],
  "seen": [
@@ -1884,6 +1872,15 @@
   "https://www.investing.com/news/stock-market-news/smallcap-etf-comparison-costs-returns-and-2027-outlook-93CH-5102830",
   "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
   "https://www.investing.com/news/stock-market-news/nike-turnaround-outlook-cheap-valuation-but-estimates-keep-falling-93CH-5102824",
-  "https://www.investing.com/news/stock-market-news/flutter-vs-draftkings-vs-churchill-downs-how-the-numbers-compare-93CH-5102823"
+  "https://www.investing.com/news/stock-market-news/flutter-vs-draftkings-vs-churchill-downs-how-the-numbers-compare-93CH-5102823",
+  "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115",
+  "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-065-5103017",
+  "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-012-5103012",
+  "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-092-5103006",
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-063-5102975",
+  "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-054-5102972",
+  "WP-MKTW-0005398565",
+  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-148-5102948",
+  "https://www.investing.com/news/stock-market-news/resources-connection-stock-surges-on-74m-countsy-unit-sale-5102892"
  ]
 }
