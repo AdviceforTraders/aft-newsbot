@@ -10,6 +10,42 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T11:56:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
+   "title": "Morgan Stanley downgrades Reckitt after profit warning"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T11:52:00+00:00",
+   "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+   "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T11:46:08+00:00",
+   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T11:45:14+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
+   "title": "Hub Group down 10% in after hours as Raymond James flags accounting uncertainty"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T11:42:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
+   "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T11:38:12+00:00",
+   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T11:19:00+00:00",
    "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
    "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it."
@@ -901,24 +937,6 @@
    "date": "2026-12-22T07:01:11+00:00",
    "link": "https://www.investing.com/news/stock-market-news/italy-warns-of-aidriven-cyberattacks-during-holiday-season-93CH-5099577",
    "title": "Italy warns of AI-driven cyberattacks during holiday season"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T06:00:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-215-5099532",
-   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 2.15%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:45:08+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523",
-   "title": "Nike ends lifetime deal with NBA star Kevin Durant"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:30:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507",
-   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.17%"
   }
  ],
  "seen": [
@@ -1743,6 +1761,16 @@
   "WP-MKTW-0005398367",
   "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
   "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
-  "https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065"
+  "https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
+  "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+  "https://decrypt.co/?p=385626",
+  "https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
+  "WP-MKTW-0005398355",
+  "https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
+  "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
+  "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+  "https://www.investing.com/news/stock-market-news/bofa-sees-cybersecurity-growth-opportunity-in-aidriven-threat-escalation-5102166",
+  "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
+  "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115"
  ]
 }
