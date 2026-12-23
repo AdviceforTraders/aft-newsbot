@@ -10,6 +10,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T23:12:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
+   "title": "Germany\u2019s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T23:06:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T22:40:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
    "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing"
@@ -901,42 +913,6 @@
    "date": "2026-12-22T17:36:41+00:00",
    "link": "https://www.investing.com/news/stock-market-news/new-york-measles-cases-surpass-500-amid-growing-outbreak-5100731",
    "title": "New York measles cases surpass 500 amid growing outbreak"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T17:15:35+00:00",
-   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T17:02:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
-   "title": "Why is Seagate Technology stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T17:02:00+00:00",
-   "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
-   "title": "Scams are still big business: How to prevent fraud and put a wall around your assets"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T17:01:03+00:00",
-   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-   "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T17:00:45+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
-   "title": "Why is Western Digital stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T17:00:33+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
-   "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 0.48%"
   }
  ],
  "seen": [
@@ -1883,6 +1859,8 @@
   "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-148-5102948",
   "https://www.investing.com/news/stock-market-news/resources-connection-stock-surges-on-74m-countsy-unit-sale-5102892",
   "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
-  "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140"
+  "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140",
+  "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
+  "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252"
  ]
 }
