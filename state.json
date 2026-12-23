@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T14:39:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
+   "title": "Why is Ondas stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T14:36:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520",
+   "title": "Wall St opens subdued after inflation data; AI worries linger"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T14:34:16+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/roboai-stock-jumps-after-unit-wins-first-international-auto-deal-5102518",
+   "title": "Roboai stock jumps after unit wins first international auto deal"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T14:34:13+00:00",
+   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T14:30:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/medicinova-stock-drops-70-after-als-drug-trial-fails-key-goal-5102509",
+   "title": "MediciNova stock drops 70% after ALS drug trial fails key goal"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T14:08:31+00:00",
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
@@ -955,30 +985,6 @@
    "date": "2026-12-22T09:02:37+00:00",
    "link": "https://www.investing.com/news/stock-market-news/up-to-48-upside-these-aipicked-bargains-are-rallying-but-still-look-cheap-5099734",
    "title": "Up to +48% upside: These AI-picked bargains are rallying but still look cheap"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T08:30:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/astrazeneca-lupus-drug-meets-trial-goal-cancer-drug-program-scrapped-5099617",
-   "title": "AstraZeneca slips after scrapping cancer drug; Saphnelo trial succeds"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T08:24:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bmw-recalls-over-106400-us-vehicles-due-to-instrument-panel-display-failurenhtsa-says-5099677",
-   "title": "BMW recalls over 106,400 US vehicles due to instrument panel display failure, NHTSA says"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T08:24:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/european-shares-rise-as-banks-defence-stocks-gain-tech-lags-5099675",
-   "title": "European shares rise as banks, defence stocks gain; tech lags"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T08:24:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bmw-recalls-106405-us-vehicles-over-instrument-panel-flaw-93CH-5099674",
-   "title": "BMW recalls 106,405 US vehicles over instrument panel flaw"
   }
  ],
  "seen": [
@@ -1842,6 +1848,13 @@
   "WP-MKTW-0005397448",
   "https://www.investing.com/news/stock-market-news/top-usa-chemicals-stocks-ranked-by-jefferies-5102355",
   "https://www.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-china-curb-fears-which-setups-stand-out-93CH-5102351",
-  "https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348"
+  "https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348",
+  "https://decrypt.co/?p=385634",
+  "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
+  "https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520",
+  "https://www.investing.com/news/stock-market-news/roboai-stock-jumps-after-unit-wins-first-international-auto-deal-5102518",
+  "https://www.investing.com/news/stock-market-news/medicinova-stock-drops-70-after-als-drug-trial-fails-key-goal-5102509",
+  "https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500",
+  "https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497"
  ]
 }
