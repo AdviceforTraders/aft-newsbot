@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T04:00:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
+   "title": "California proposes $2.5 million penalty on Waymo over transporting minors"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T03:59:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hong-kong-democracy-activist-jimmy-lai-hospitalized-ft-reports-93CH-5101946",
+   "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T03:45:44+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/brookfield-to-sell-australian-rail-business-to-state-for-2-billion-5101943",
+   "title": "Brookfield to sell Australian rail business to state for $2 billion"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T03:08:29+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
+   "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T02:31:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
    "title": "XPeng opens Level 4 Robotaxi service to public in Guangzhou"
@@ -871,48 +895,6 @@
    "date": "2026-12-21T22:18:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-5099046",
    "title": "UN Security Council recommends insider for caretaker leader after deadlock"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:54:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-senator-warren-urges-doj-scrutiny-of-nvidias-13-billion-hugging-face-acquisition-5099010",
-   "title": "US Senator Warren urges DOJ scrutiny of Nvidia\u2019s $13 billion Hugging Face acquisition"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:44:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-house-of-representatives-approves-chips-exportcontrol-legislation-5098987",
-   "title": "US House of Representatives approves chips export-control legislation"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:42:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931",
-   "title": "Senate Democrat Cantwell raises concerns about proposed US railroad merger"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T21:40:33+00:00",
-   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "US Congress passes bill to ban prediction market bets on war, death"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:37:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/powerfleet-stock-drops-after-ceo-steve-towe-announces-departure-5098971",
-   "title": "Powerfleet stock drops after CEO Steve Towe announces departure"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:18:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
-   "title": "SpaceX launches 16th Starship, aiming for first \u2019tower-catch\u2019 of entire vehicle"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:18:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
-   "title": "FTC suing Roblox for misleading parents on child safety"
   }
  ],
  "seen": [
@@ -1681,6 +1663,10 @@
   "https://www.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-5101782",
   "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776",
   "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
-  "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904"
+  "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+  "https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
+  "https://www.investing.com/news/stock-market-news/hong-kong-democracy-activist-jimmy-lai-hospitalized-ft-reports-93CH-5101946",
+  "https://www.investing.com/news/stock-market-news/brookfield-to-sell-australian-rail-business-to-state-for-2-billion-5101943",
+  "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
  ]
 }
