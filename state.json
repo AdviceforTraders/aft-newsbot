@@ -9,6 +9,42 @@
  "last_brief": "2026-12-22",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-23T09:38:14+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T09:24:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
+   "title": "Jefferies flags AI-driven beauty shake-up, names sector winners"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T09:06:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
+   "title": "Why is Harbour Energy stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T09:01:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
+   "title": "Why is Freenet stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T09:00:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+   "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T09:00:17+00:00",
+   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-23T08:38:17+00:00",
    "link": "https://www.investing.com/news/stock-market-news/prosus-shares-rise-after-tencent-jumps-on-report-of-intel-ai-chip-commitments-5102035",
@@ -853,18 +889,6 @@
    "date": "2026-12-22T04:01:56+00:00",
    "link": "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435",
    "title": "China\u2019s Moonshot rolls out new lower-cost AI model"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T03:36:21+00:00",
-   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T03:25:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
-   "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports"
   }
  ],
  "seen": [
@@ -1665,6 +1689,16 @@
   "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
   "https://www.investing.com/news/stock-market-news/jefferies-warns-of-growing-uschina-friction-in-2027-flags-key-investment-risks-5102027",
   "https://www.investing.com/news/stock-market-news/jefferies-reiterates-anthropic-as-top-pick-after-opus-56-launch-5102020",
-  "https://www.investing.com/news/stock-market-news/solar-foods-signs-us-supply-deal-for-solein-protein-ingredient-93CH-5102021"
+  "https://www.investing.com/news/stock-market-news/solar-foods-signs-us-supply-deal-for-solein-protein-ingredient-93CH-5102021",
+  "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+  "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+  "https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
+  "https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
+  "https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
+  "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+  "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041",
+  "https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047",
+  "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-rallying-today-93CH-5102046",
+  "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040"
  ]
 }
