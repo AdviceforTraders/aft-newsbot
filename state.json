@@ -9,6 +9,30 @@
  "last_brief": "2026-12-22",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-23T10:24:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
+   "title": "Why is KB Home stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T10:21:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-stocks-inch-higher-as-oil-price-slide-lifts-travel-stocks-5102062",
+   "title": "European stocks inch higher as oil price slide lifts travel stocks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T10:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T09:59:00+00:00",
+   "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
+   "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-23T09:38:14+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -877,18 +901,6 @@
    "date": "2026-12-22T05:14:32+00:00",
    "link": "https://www.investing.com/news/stock-market-news/64-50-43-in-2026-ai-picks-that-outran-wall-sts-4day-rally-5099501",
    "title": "+64%, +50%, +43% in 2026: AI picks that outran Wall St\u2019s 4-day rally"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T04:12:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
-   "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T04:01:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435",
-   "title": "China\u2019s Moonshot rolls out new lower-cost AI model"
   }
  ],
  "seen": [
@@ -1699,6 +1711,12 @@
   "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041",
   "https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047",
   "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-rallying-today-93CH-5102046",
-  "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040"
+  "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040",
+  "https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
+  "https://www.investing.com/news/stock-market-news/european-stocks-inch-higher-as-oil-price-slide-lifts-travel-stocks-5102062",
+  "WP-MKTW-0005398272",
+  "WP-MKTW-0005396313",
+  "WP-MKTW-0005398351",
+  "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059"
  ]
 }
