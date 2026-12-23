@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T19:51:00+00:00",
+   "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+   "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T19:27:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/honda-or-toyota-can-nissan-deal-happen-this-time-and-which-is-more-likely-5102774",
+   "title": "Honda or Toyota: Can Nissan deal happen this time and which is more likely?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T19:08:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
+   "title": "Chile\u2019s mining regulator extends Anglo American\u2019s copper mine shutdown"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T19:05:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/dell-disney-among-market-cap-stock-movers-on-wednesday-93CH-5102761",
+   "title": "Dell, Disney among market cap stock movers on Wednesday"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T19:01:09+00:00",
    "link": "https://www.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5102757",
    "title": "Weekly jobless claims headline thin pre-Christmas trading Thursday"
@@ -919,36 +943,6 @@
    "date": "2026-12-22T14:04:58+00:00",
    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T13:42:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
-   "title": "US FDA approves Gilead\u2019s CAR-T therapy from $7.8 billion Arcellx buyout"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T13:38:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/american-airlines-faces-outcry-over-reported-ban-on-christmas-socks-and-santa-hats-5100305",
-   "title": "American Airlines faces outcry over reported ban on Christmas socks and Santa hats"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T13:36:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286",
-   "title": "Ukraine claims first successful FP-7 ballistic missile strike"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T13:33:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/slb-starts-3year-shell-contract-in-venezuelas-north-monagas-93CH-5100274",
-   "title": "SLB starts 3-year Shell contract in Venezuela\u2019s North Monagas"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T13:32:19+00:00",
-   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Stacks moves up post-quantum upgrade target to Q1 2027"
   }
  ],
  "seen": [
@@ -1865,6 +1859,10 @@
   "https://www.investing.com/news/stock-market-news/schwab-neutral-on-stocks-for-2027-as-earnings-growth-slows-volatility-persists-5102729",
   "https://www.investing.com/news/stock-market-news/mizuho-names-top-healthcare-reit-picks-for-2027-5102728",
   "WP-MKTW-0005398662",
-  "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723"
+  "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723",
+  "WP-MKTW-0005398637",
+  "https://www.investing.com/news/stock-market-news/honda-or-toyota-can-nissan-deal-happen-this-time-and-which-is-more-likely-5102774",
+  "https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
+  "https://www.investing.com/news/stock-market-news/dell-disney-among-market-cap-stock-movers-on-wednesday-93CH-5102761"
  ]
 }
