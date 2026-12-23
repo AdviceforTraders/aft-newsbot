@@ -6,8 +6,50 @@
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
   "SOL:up": "2026-12-22T22:05:58.201201+00:00"
  },
- "last_brief": "2026-12-22",
+ "last_brief": "2026-12-23",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T13:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "title": "These two professors say the unlikely solutions to America\u2019s affordability crisis may come from the world\u2019s poorest countries"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T12:59:00+00:00",
+   "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T12:54:54+00:00",
+   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T12:45:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-052-5102284",
+   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.52%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T12:42:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
+   "title": "TSX futures edge higher ahead of key U.S. inflation data"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T12:40:51+00:00",
+   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T12:30:44+00:00",
+   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-23T11:56:08+00:00",
@@ -931,12 +973,6 @@
    "date": "2026-12-22T07:12:37+00:00",
    "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
    "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T07:01:11+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/italy-warns-of-aidriven-cyberattacks-during-holiday-season-93CH-5099577",
-   "title": "Italy warns of AI-driven cyberattacks during holiday season"
   }
  ],
  "seen": [
@@ -1771,6 +1807,21 @@
   "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
   "https://www.investing.com/news/stock-market-news/bofa-sees-cybersecurity-growth-opportunity-in-aidriven-threat-escalation-5102166",
   "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
-  "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115"
+  "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115",
+  "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes",
+  "https://decrypt.co/?p=385612",
+  "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+  "WP-MKTW-0005394574",
+  "WP-MKTW-0005397975",
+  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-052-5102284",
+  "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
+  "https://www.investing.com/news/stock-market-news/what-is-driving-the-bullish-outlook-on-apple-heading-into-2027-5102276",
+  "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
+  "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
+  "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5102254",
+  "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253",
+  "https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
+  "WP-MKTW-0005398407",
+  "WP-MKTW-0005398243"
  ]
 }
