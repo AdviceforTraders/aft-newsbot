@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T16:35:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T16:23:50+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
+   "title": "Why is FTAI Aviation stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T16:23:00+00:00",
+   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T16:20:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
+   "title": "Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T15:56:31+00:00",
    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility"
@@ -943,42 +967,6 @@
    "date": "2026-12-22T10:50:26+00:00",
    "link": "https://www.investing.com/news/stock-market-news/citi-flags-uk-retail-headwinds-for-2027-favours-select-stocks-5099870",
    "title": "Citi flags UK retail headwinds for 2027, favours select stocks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T10:24:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
-   "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T10:24:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
-   "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T10:19:44+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
-   "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T10:18:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
-   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T10:14:15+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T10:05:07+00:00",
-   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme"
   }
  ],
  "seen": [
@@ -1858,6 +1846,16 @@
   "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-018-5102575",
   "WP-MKTW-0005398018",
   "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5102552",
-  "https://www.investing.com/news/stock-market-news/bnp-paribas-shares-rise-on-reported-plan-to-lift-2030-return-target-above-15-5102551"
+  "https://www.investing.com/news/stock-market-news/bnp-paribas-shares-rise-on-reported-plan-to-lift-2030-return-target-above-15-5102551",
+  "WP-MKTW-0005398538",
+  "https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
+  "WP-MKTW-0005398023",
+  "https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
+  "https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
+  "https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
+  "https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
+  "https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
+  "https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
+  "https://www.investing.com/news/stock-market-news/why-is-gamestop-stock-rallying-today-93CH-5102609"
  ]
 }
