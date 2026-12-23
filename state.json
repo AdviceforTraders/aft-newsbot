@@ -9,6 +9,30 @@
  "last_brief": "2026-12-22",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-23T00:55:18+00:00",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T00:28:01+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+   "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T00:01:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
+   "title": "Why is Coles stock rising today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-22T23:53:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569",
+   "title": "Coles sees sales boost from rival Woolworths\u2019 cyber disruption"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-22T23:42:39+00:00",
    "link": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
@@ -931,60 +955,6 @@
    "date": "2026-12-21T19:18:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
    "title": "Anthropic revises Claude Constitution to curb AI agent misuse"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T19:08:00+00:00",
-   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T19:07:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
-   "title": "AMD, Roblox among market cap stock movers on Monday"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T19:01:03+00:00",
-   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-   "title": "Top 10 Best-Performing Crypto Assets of 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T19:00:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/cb-consumer-confidence-headlines-tuesdays-us-economic-calendar-93CH-5098739",
-   "title": "CB consumer confidence headlines Tuesday\u2019s US economic calendar"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T18:32:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T18:26:41+00:00",
-   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T18:22:45+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/boeing-says-ge-engine-fix-is-critical-for-777x-approval-as-testing-hits-75-5098713",
-   "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T18:16:00+00:00",
-   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-   "title": "More Epstein files may be released in days. Here\u2019s how it could hit stocks."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T18:14:08+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
-   "title": "Gap layoffs, store closures to affect at least 215 jobs, filings show"
   }
  ],
  "seen": [
@@ -1741,6 +1711,10 @@
   "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
   "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
   "https://www.investing.com/news/stock-market-news/trump-signals-skepticism-on-chip-export-bill-in-wsj-interview-5101443",
-  "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530"
+  "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+  "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+  "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
+  "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569"
  ]
 }
