@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T21:04:00+00:00",
+   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T21:01:03+00:00",
+   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T20:54:00+00:00",
+   "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "title": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T20:48:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
+   "title": "UN appoints senior insider as caretaker chief after deadlock"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T20:42:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/firefly-aerospace-vs-rocket-lab-valuation-gap-and-relativevalue-case-93CH-5102844",
+   "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T20:17:14+00:00",
    "link": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
    "title": "Tesla delivers first Cybercab to private buyer"
@@ -919,18 +949,6 @@
    "date": "2026-12-22T15:18:13+00:00",
    "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
    "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T15:14:00+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/insulet-started-at-underperform-as-mizuho-warns-new-rivals-will-erode-its-lead-5100570",
-   "title": "Insulet started at Underperform as Mizuho warns new rivals will erode its lead"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T15:10:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-010-5100564",
-   "title": "Morocco stocks lower at close of trade; Moroccan All Shares down 0.10%"
   }
  ],
  "seen": [
@@ -1854,6 +1872,18 @@
   "https://www.investing.com/news/stock-market-news/dell-disney-among-market-cap-stock-movers-on-wednesday-93CH-5102761",
   "https://decrypt.co/?p=385031",
   "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
-  "https://www.investing.com/news/stock-market-news/brazils-lula-names-camilo-santana-to-key-chief-of-staff-post-5102796"
+  "https://www.investing.com/news/stock-market-news/brazils-lula-names-camilo-santana-to-key-chief-of-staff-post-5102796",
+  "https://decrypt.co/?p=385622",
+  "WP-MKTW-0005398930",
+  "WP-MKTW-0005398864",
+  "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
+  "https://www.investing.com/news/stock-market-news/firefly-aerospace-vs-rocket-lab-valuation-gap-and-relativevalue-case-93CH-5102844",
+  "https://www.investing.com/news/stock-market-news/enph-vs-sedg-pairs-trade-fundamentals-and-spread-analysis-93CH-5102843",
+  "https://www.investing.com/news/stock-market-news/holiday-retail-stocks-revolve-buckle-and-smallcap-value-picks-screened-93CH-5102837",
+  "https://www.investing.com/news/stock-market-news/pc-insurance-outlook-and-allstate-peak-profits-as-pricing-softens-93CH-5102836",
+  "https://www.investing.com/news/stock-market-news/smallcap-etf-comparison-costs-returns-and-2027-outlook-93CH-5102830",
+  "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
+  "https://www.investing.com/news/stock-market-news/nike-turnaround-outlook-cheap-valuation-but-estimates-keep-falling-93CH-5102824",
+  "https://www.investing.com/news/stock-market-news/flutter-vs-draftkings-vs-churchill-downs-how-the-numbers-compare-93CH-5102823"
  ]
 }
