@@ -10,6 +10,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T02:31:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
+   "title": "XPeng opens Level 4 Robotaxi service to public in Guangzhou"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T02:24:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T01:54:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/australias-perpetual-faces-kkr-lawsuit-over-scrapped-a22-billion-deal-5101829",
    "title": "Australia\u2019s Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal"
@@ -901,48 +913,6 @@
    "date": "2026-12-21T21:18:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
    "title": "FTC suing Roblox for misleading parents on child safety"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T21:12:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853",
-   "title": "US Justice Department sues to shut down Rhode Island supervised drug use center"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T21:00:29+00:00",
-   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "AI models cast doubt on agentic payments gaining traction in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T20:57:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832",
-   "title": "Which sector faces the clearest downside risk among US sectors in 2027?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T20:41:07+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/musks-donated-spacex-shares-distributed-to-us-kids-via-trump-accounts-5098810",
-   "title": "Musk\u2019s donated SpaceX shares distributed to US kids via Trump Accounts"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-21T20:38:35+00:00",
-   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "JPMorgan extends blockchain deposit services to Japanese lenders"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T20:33:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/alti-global-shares-jump-on-buyout-talks-report-5098808",
-   "title": "AlTi Global shares jump on buyout talks report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-21T20:31:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-viking-therapeutics-stock-plummeting-today-93CH-5098807",
-   "title": "Why is Viking Therapeutics stock plummeting today?"
   }
  ],
  "seen": [
@@ -1709,6 +1679,8 @@
   "https://www.investing.com/news/stock-market-news/110-78-70-the-ai-picks-that-didnt-wait-for-the-santa-rally-5101800",
   "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
   "https://www.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-5101782",
-  "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
+  "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776",
+  "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
+  "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904"
  ]
 }
