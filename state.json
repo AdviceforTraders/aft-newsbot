@@ -10,6 +10,48 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-23T11:19:00+00:00",
+   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T11:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "How to survive a merry little crypto interrogation this Christmas"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T10:58:00+00:00",
+   "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+   "title": "SoftBank\u2019s $200 billion OpenAI bet: Why Masayoshi Son isn\u2019t worried about a dot-com repeat"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T10:56:11+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
+   "title": "Raymond James sees improving European airline pricing, favours this stock"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T10:51:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
+   "title": "Belgium\u2019s December 2026 inflation rises to 5.15%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T10:44:56+00:00",
+   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "French working group wants Paris to become a tokenized stock hub by 2030"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-23T10:43:50+00:00",
+   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T10:24:35+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
    "title": "Why is KB Home stock sliding today?"
@@ -877,30 +919,6 @@
    "date": "2026-12-22T05:30:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507",
    "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.17%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:24:15+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506",
-   "title": "Malaysia names new finance minister after cabinet reshuffle"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:22:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-approves-12b-missile-warning-system-sale-to-saudi-arabia-93CH-5099505",
-   "title": "U.S. approves $12B missile warning system sale to Saudi Arabia"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:21:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504",
-   "title": "Trump administration agrees to sell Red Cross HQ site to library foundation, Washington Post reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T05:14:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/64-50-43-in-2026-ai-picks-that-outran-wall-sts-4day-rally-5099501",
-   "title": "+64%, +50%, +43% in 2026: AI picks that outran Wall St\u2019s 4-day rally"
   }
  ],
  "seen": [
@@ -1717,6 +1735,14 @@
   "WP-MKTW-0005398272",
   "WP-MKTW-0005396313",
   "WP-MKTW-0005398351",
-  "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059"
+  "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
+  "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+  "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+  "https://decrypt.co/?p=385624",
+  "WP-MKTW-0005398370",
+  "WP-MKTW-0005398367",
+  "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
+  "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
+  "https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065"
  ]
 }
