@@ -1,13 +1,31 @@
 {
  "alerts": {
-  "BTC:up": "2026-12-22T21:17:28.289997+00:00",
+  "BTC:up": "2026-12-24T14:58:58.190973+00:00",
   "ETH:down": "2026-12-21T13:35:30.723650+00:00",
-  "ETH:up": "2026-12-22T22:05:56.717190+00:00",
+  "ETH:up": "2026-12-24T14:58:59.745615+00:00",
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
   "SOL:up": "2026-12-22T22:05:58.201201+00:00"
  },
  "last_brief": "2026-12-24",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T14:42:58+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905",
+   "title": "Wall St opens higher as US-China trade truce brings Christmas cheer"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T14:23:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-5103893",
+   "title": "AI rivals tap Frontier Model Forum for incident-reporting framework - report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T14:06:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888",
+   "title": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-24T14:01:36+00:00",
@@ -847,30 +865,6 @@
    "date": "2026-12-23T09:00:17+00:00",
    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "China takes another swing at Bitcoin mining, this time targets rig production"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T08:38:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/prosus-shares-rise-after-tencent-jumps-on-report-of-intel-ai-chip-commitments-5102035",
-   "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T08:29:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/alstom-shares-jump-after-107-mln-brazil-metro-contract-5102033",
-   "title": "Alstom shares jump after \u20ac107 mln Brazil metro contract"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T08:24:59+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-possible-engine-stallnhtsa-says-5102032",
-   "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T08:24:42+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-fcc-clears-sale-of-telecom-italias-subsea-unit-5102031",
-   "title": "US FCC clears sale of Telecom Italia\u2019s subsea unit"
   }
  ],
  "seen": [
@@ -1900,6 +1894,9 @@
   "https://www.investing.com/news/stock-market-news/former-nvidia-customer-megaspeed-to-be-charged-in-singapore-5103863",
   "WP-MKTW-0005398870",
   "WP-MKTW-0005399146",
-  "https://www.investing.com/news/stock-market-news/bmos-top-packaged-food-picks-5103844"
+  "https://www.investing.com/news/stock-market-news/bmos-top-packaged-food-picks-5103844",
+  "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905",
+  "https://www.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-5103893",
+  "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888"
  ]
 }
