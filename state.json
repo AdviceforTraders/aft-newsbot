@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T12:06:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+   "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:05:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5103795",
+   "title": "META near-term technical setup: bullish trend, crowded oscillators"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:04:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/toyota-vs-honda-how-the-nissan-talks-shift-the-balance-93CH-5103793",
+   "title": "Toyota vs. Honda: how the Nissan talks shift the balance"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:03:01+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/altria-vs-japan-tobacco-fundamental-balance-sheet-comparison-93CH-5103792",
+   "title": "Altria vs Japan Tobacco: fundamental balance sheet comparison"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T11:18:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
@@ -817,24 +841,6 @@
    "date": "2026-12-23T06:32:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
    "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T06:00:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-341-5101961",
-   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 3.41%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T05:30:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/toyota-targets-10-million-vehicles-in-global-production-for-2027-5101956",
-   "title": "Toyota targets 10 million vehicles in global production for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T05:30:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955",
-   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.88%"
   }
  ],
  "seen": [
@@ -1835,6 +1841,17 @@
   "https://www.investing.com/news/stock-market-news/deutsche-banks-top-3-semicap-equipment-stocks-for-2027-after-valuation-reset-5103750",
   "WP-MKTW-0005398882",
   "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
-  "WP-MKTW-0005399240"
+  "WP-MKTW-0005399240",
+  "WP-MKTW-0005398922",
+  "https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5103795",
+  "https://www.investing.com/news/stock-market-news/toyota-vs-honda-how-the-nissan-talks-shift-the-balance-93CH-5103793",
+  "https://www.investing.com/news/stock-market-news/altria-vs-japan-tobacco-fundamental-balance-sheet-comparison-93CH-5103792",
+  "WP-MKTW-0005397924",
+  "https://www.investing.com/news/stock-market-news/microstrategy-technical-levels-key-support-and-resistance-amid-bitcoin-pressure-93CH-5103785",
+  "https://www.investing.com/news/stock-market-news/tyson-foods-adm-and-bunge-valuation-risks-and-traderelief-upside-compared-93CH-5103784",
+  "https://www.investing.com/news/stock-market-news/citis-top-us-interactive-media--entertainment-stock-picks-5103774",
+  "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-sliding-today-93CH-5103773",
+  "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5103772",
+  "WP-MKTW-0005399249"
  ]
 }
