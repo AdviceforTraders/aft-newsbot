@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T09:24:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+   "title": "Imperial provisionally backs \u2019final\u2019 $38.5 billion Altria, Japan Tobacco offer"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T09:18:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
+   "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T09:17:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
+   "title": "Why is Abivax stock climbing today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T09:15:41+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
+   "title": "Why is Andrada Mining stock surging today?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T09:08:08+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T08:36:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
    "title": "European shares gain on US-China trade truce optimism, lower oil"
@@ -793,12 +823,6 @@
    "date": "2026-12-23T03:45:44+00:00",
    "link": "https://www.investing.com/news/stock-market-news/brookfield-to-sell-australian-rail-business-to-state-for-2-billion-5101943",
    "title": "Brookfield to sell Australian rail business to state for $2 billion"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T03:08:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
-   "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation"
   }
  ],
  "seen": [
@@ -1779,6 +1803,14 @@
   "https://www.investing.com/news/stock-market-news/british-stocks-rise-in-christmas-eve-halfday-trade-in-6th-session-of-gains-5103678",
   "https://www.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700",
   "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
-  "https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697"
+  "https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+  "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+  "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+  "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
+  "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
+  "https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
+  "https://www.investing.com/news/stock-market-news/abivax-rises-after-filing-fda-application-for-ulcerative-colitis-drug-obefazimod-5103712",
+  "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+  "https://www.investing.com/news/stock-market-news/andrada-mining-soars-35-on-322-million-huayou-cobalt-takeover-talks-93CH-5103709"
  ]
 }
