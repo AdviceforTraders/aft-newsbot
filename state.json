@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T21:54:52+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+   "title": "Explainer-Here\u2019s what\u2019s in the China chip curbs bill Trump will sign"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T21:30:06+00:00",
    "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
    "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%"
@@ -782,36 +788,6 @@
    "date": "2026-12-23T16:35:00+00:00",
    "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
    "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T16:23:50+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
-   "title": "Why is FTAI Aviation stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T16:23:00+00:00",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T16:20:15+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
-   "title": "Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T15:56:31+00:00",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T15:55:45+00:00",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
   }
  ],
  "seen": [
@@ -1895,6 +1871,7 @@
   "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
   "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
   "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
-  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034"
+  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034",
+  "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039"
  ]
 }
