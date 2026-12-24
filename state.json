@@ -10,6 +10,18 @@
  "recent": [
   {
    "cat": "crypto",
+   "date": "2026-12-24T02:53:07+00:00",
+   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T02:52:00+00:00",
+   "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "title": "AI is getting smarter than people, Sam Altman warns \u2014 as he pitches new federal guardrails"
+  },
+  {
+   "cat": "crypto",
    "date": "2026-12-24T01:28:26+00:00",
    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR"
@@ -805,60 +817,6 @@
    "date": "2026-12-22T21:30:32+00:00",
    "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-001-5101110",
    "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.01%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T21:02:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-intelligence-deepens-ties-with-ai-labs-in-race-with-china--bloomberg-5100978",
-   "title": "U.S. intelligence deepens ties with AI labs in race with China - Bloomberg"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T21:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-   "title": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:52:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/six-flags-stock-falls-on-report-of-undisclosed-x2-roller-coaster-injuries-5100952",
-   "title": "Six Flags stock falls on report of undisclosed X2 roller coaster injuries"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:48:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
-   "title": "Trump appoints Jarrod Agen as White House communications director"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T20:29:20+00:00",
-   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Gemini expands prediction market business as crypto trading slows"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:21:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
-   "title": "CrowdStrike\u2019s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:20:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
-   "title": "JFrog stock: sentiment and valuation after an 85% rally"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:20:46+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-risk-valuation-and-what-the-spread-signals-93CH-5100918",
-   "title": "DoorDash-Instacart deal: risk, valuation, and what the spread signals"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T20:20:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
-   "title": "Paychex earnings analysis: questions answered and next catalysts"
   }
  ],
  "seen": [
@@ -1813,6 +1771,8 @@
   "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
   "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
   "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528"
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+  "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+  "WP-MKTW-0005399169"
  ]
 }
