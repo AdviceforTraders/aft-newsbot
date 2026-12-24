@@ -10,6 +10,42 @@
  "last_brief": "2026-12-24",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-24T18:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T17:59:00+00:00",
+   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T17:53:00+00:00",
+   "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+   "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T17:39:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ford-reverses-recall-guidance-warns-exhaust-leaks-pose-risk-while-driving-report-5103991",
+   "title": "Ford reverses recall guidance, warns exhaust leaks pose risk while driving -report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T17:39:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/orange-morrison-sign-final-agreements-for-french-data-center-joint-venture-5103990",
+   "title": "Orange, Morrison sign final agreements for French data center joint venture"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T17:31:54+00:00",
+   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-24T17:00:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/apollo-in-talks-to-sell-300m-in-football-transfer-debt-to-pimco-ft-reports-5103973",
@@ -812,42 +848,6 @@
    "date": "2026-12-23T12:30:44+00:00",
    "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T11:56:08+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
-   "title": "Morgan Stanley downgrades Reckitt after profit warning"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T11:52:00+00:00",
-   "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-   "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T11:46:08+00:00",
-   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T11:45:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
-   "title": "Hub Group down 10% in after hours as Raymond James flags accounting uncertainty"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T11:42:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
-   "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T11:38:12+00:00",
-   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial"
   }
  ],
  "seen": [
@@ -1899,6 +1899,18 @@
   "WP-MKTW-0005399303",
   "108577023",
   "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
-  "https://www.investing.com/news/stock-market-news/mizuho-reiterated-best-idea-status-for-this-leisure-stock-5103967"
+  "https://www.investing.com/news/stock-market-news/mizuho-reiterated-best-idea-status-for-this-leisure-stock-5103967",
+  "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+  "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+  "WP-MKTW-0005399491",
+  "WP-MKTW-0005399582",
+  "https://www.investing.com/news/stock-market-news/ford-reverses-recall-guidance-warns-exhaust-leaks-pose-risk-while-driving-report-5103991",
+  "https://www.investing.com/news/stock-market-news/orange-morrison-sign-final-agreements-for-french-data-center-joint-venture-5103990",
+  "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
+  "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982",
+  "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-climbing-today-93CH-5103981",
+  "https://www.investing.com/news/stock-market-news/why-is-resources-connection-stock-surging-today-93CH-5103980",
+  "https://www.investing.com/news/stock-market-news/why-is-relmada-therapeutics-stock-rallying-today-93CH-5103978",
+  "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-climbing-today-93CH-5103977"
  ]
 }
