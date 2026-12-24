@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T22:15:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+   "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T21:54:52+00:00",
    "link": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
    "title": "Explainer-Here\u2019s what\u2019s in the China chip curbs bill Trump will sign"
@@ -752,42 +758,6 @@
    "date": "2026-12-23T17:40:18+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T17:14:51+00:00",
-   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T17:12:00+00:00",
-   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-   "title": "Software engineers are having an identity crisis: \u2018No one here is writing code anymore\u2019"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T17:09:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686",
-   "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.94%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T17:08:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-085-5102684",
-   "title": "Spain stocks higher at close of trade; IBEX 35 up 0.85%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T17:08:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-141-5102683",
-   "title": "Portugal stocks higher at close of trade; PSI up 1.41%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T16:35:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?"
   }
  ],
  "seen": [
@@ -1872,6 +1842,7 @@
   "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
   "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
   "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034",
-  "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039"
+  "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+  "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042"
  ]
 }
