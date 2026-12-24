@@ -10,6 +10,30 @@
  "last_brief": "2026-12-24",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-24T17:00:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/apollo-in-talks-to-sell-300m-in-football-transfer-debt-to-pimco-ft-reports-5103973",
+   "title": "Apollo in talks to sell $300m in football transfer debt to Pimco, FT reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T16:55:00+00:00",
+   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "title": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T16:45:00+00:00",
+   "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+   "title": "Cyberattacks are driving the next big AI trade"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T16:34:28+00:00",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-24T16:26:00+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -824,48 +848,6 @@
    "date": "2026-12-23T11:38:12+00:00",
    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T11:19:00+00:00",
-   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T11:00:00+00:00",
-   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "How to survive a merry little crypto interrogation this Christmas"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:58:00+00:00",
-   "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-   "title": "SoftBank\u2019s $200 billion OpenAI bet: Why Masayoshi Son isn\u2019t worried about a dot-com repeat"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:56:11+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-   "title": "Raymond James sees improving European airline pricing, favours this stock"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:51:40+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
-   "title": "Belgium\u2019s December 2026 inflation rises to 5.15%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T10:44:56+00:00",
-   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "French working group wants Paris to become a tokenized stock hub by 2030"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T10:43:50+00:00",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts"
   }
  ],
  "seen": [
@@ -1911,6 +1893,12 @@
   "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
   "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-093-5103958",
   "https://www.investing.com/news/stock-market-news/anthropic-and-dell-among-market-cap-stock-movers-on-thursday-93CH-5103951",
-  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-132-5103949"
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-132-5103949",
+  "https://www.investing.com/news/stock-market-news/apollo-in-talks-to-sell-300m-in-football-transfer-debt-to-pimco-ft-reports-5103973",
+  "WP-MKTW-0005399345",
+  "WP-MKTW-0005399303",
+  "108577023",
+  "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
+  "https://www.investing.com/news/stock-market-news/mizuho-reiterated-best-idea-status-for-this-leisure-stock-5103967"
  ]
 }
