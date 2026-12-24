@@ -6,8 +6,38 @@
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
   "SOL:up": "2026-12-22T22:05:58.201201+00:00"
  },
- "last_brief": "2026-12-23",
+ "last_brief": "2026-12-24",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:56:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-stock-futures-edge-higher-on-christmas-eve-on-bullion-rally-trade-truce-5103799",
+   "title": "Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:55:00+00:00",
+   "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+   "title": "How Nvidia tumbled from its perch as America\u2019s most valuable company \u2014 in one chart"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:54:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-global-privacy-pushback-5102468",
+   "title": "Factbox-Smart glasses face growing global privacy pushback"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T12:54:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
+   "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T12:24:16+00:00",
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-24T12:06:00+00:00",
@@ -823,24 +853,6 @@
    "date": "2026-12-23T07:28:53+00:00",
    "link": "https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
    "title": "Freenet raises 2026 guidance after Telef\u00f3nica deal"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T07:09:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/skanska-wins-around-sek-490-mln-wastewater-contract-in-malmo-93CH-5102011",
-   "title": "Skanska wins around SEK 490 mln wastewater contract in Malm\u00f6"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T07:05:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/harbour-energy-sells-indonesia-assets-to-posco-for-120-mln-93CH-5102006",
-   "title": "Harbour Energy sells Indonesia assets to POSCO for $120 mln"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T06:32:22+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
-   "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal"
   }
  ],
  "seen": [
@@ -1852,6 +1864,14 @@
   "https://www.investing.com/news/stock-market-news/citis-top-us-interactive-media--entertainment-stock-picks-5103774",
   "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-sliding-today-93CH-5103773",
   "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5103772",
-  "WP-MKTW-0005399249"
+  "WP-MKTW-0005399249",
+  "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+  "https://www.investing.com/news/stock-market-news/canada-stock-futures-edge-higher-on-christmas-eve-on-bullion-rally-trade-truce-5103799",
+  "WP-MKTW-0005397908",
+  "https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-global-privacy-pushback-5102468",
+  "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
+  "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-smart-glasses-sales-company-to-appeal-5103824",
+  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-009-5103822",
+  "https://www.investing.com/news/stock-market-news/michael-burry-bets-on-uk-homebuilder-barratt-redrow-5103815"
  ]
 }
