@@ -10,6 +10,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T06:00:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+   "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T05:57:16+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+   "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T05:30:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
+   "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T05:23:35+00:00",
    "link": "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
    "title": "Toyota global sales fall for 10th straight month on China weakness"
@@ -775,24 +793,6 @@
    "date": "2026-12-23T00:55:18+00:00",
    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T00:28:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-   "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T00:01:40+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
-   "title": "Why is Coles stock rising today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T23:53:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569",
-   "title": "Coles sees sales boost from rival Woolworths\u2019 cyber disruption"
   }
  ],
  "seen": [
@@ -1758,6 +1758,9 @@
   "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
   "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
   "108559930",
-  "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661"
+  "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
+  "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+  "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+  "https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664"
  ]
 }
