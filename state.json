@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T19:12:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
+   "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T19:12:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+   "title": "KPMG global bosses approve bailout of Australian business, FT reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T19:08:00+00:00",
+   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014 and these stocks could benefit"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T19:05:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
+   "title": "Dell, Generac among market cap stock movers on Thursday"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T18:36:34+00:00",
    "link": "https://www.investing.com/news/stock-market-news/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-to-his-son-5104012",
    "title": "Libya\u2019s Khalifa Haftar hands command over divided country\u2019s east to his son"
@@ -830,24 +854,6 @@
    "date": "2026-12-23T13:59:49+00:00",
    "link": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
    "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T13:16:26+00:00",
-   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T13:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-   "title": "These two professors say the unlikely solutions to America\u2019s affordability crisis may come from the world\u2019s poorest countries"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T12:59:00+00:00",
-   "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm"
   }
  ],
  "seen": [
@@ -1922,6 +1928,11 @@
   "https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
   "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
   "https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
-  "https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002"
+  "https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002",
+  "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
+  "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+  "WP-MKTW-0005399574",
+  "https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
+  "https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020"
  ]
 }
