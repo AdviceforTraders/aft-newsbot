@@ -9,6 +9,10 @@ on:
         description: "Post the morning brief now"
         type: boolean
         default: false
+      community:
+        description: "Post the next lesson or conversation starter now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write               # lets the bot save state.json (what it already posted)
@@ -34,11 +38,16 @@ jobs:
           DISCORD_WEBHOOK_STOCKS: ${{ secrets.DISCORD_WEBHOOK_STOCKS }}
           DISCORD_WEBHOOK_ALERTS: ${{ secrets.DISCORD_WEBHOOK_ALERTS }}
           DISCORD_WEBHOOK_BRIEF: ${{ secrets.DISCORD_WEBHOOK_BRIEF }}
+          DISCORD_WEBHOOK_LEARN: ${{ secrets.DISCORD_WEBHOOK_LEARN }}
+          DISCORD_WEBHOOK_GENERAL: ${{ secrets.DISCORD_WEBHOOK_GENERAL }}
+          DISCORD_WEBHOOK_QUESTIONS: ${{ secrets.DISCORD_WEBHOOK_QUESTIONS }}
+          DISCORD_WEBHOOK_SETUPS: ${{ secrets.DISCORD_WEBHOOK_SETUPS }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LOGO_URL: ${{ vars.LOGO_URL }}
           KEYWORDS: ${{ vars.KEYWORDS }}
+          COMMUNITY_EVERY_H: ${{ vars.COMMUNITY_EVERY_H }}
           ALERT_ROLE_ID: ${{ vars.ALERT_ROLE_ID }}
-        run: python bot.py ${{ github.event.inputs.brief == 'true' && '--brief' || '' }}
+        run: python bot.py ${{ github.event.inputs.brief == 'true' && '--brief' || '' }} ${{ github.event.inputs.community == 'true' && '--community' || '' }}
       - name: Save state
         run: |
           git config user.name "newsbot"

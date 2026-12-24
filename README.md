@@ -28,6 +28,7 @@ Treat webhook URLs like passwords: anyone who has one can post in that channel.
 | `DISCORD_WEBHOOK_STOCKS` | webhook for stock news |
 | `DISCORD_WEBHOOK_ALERTS` | *(optional)* price alerts; defaults to the crypto channel |
 | `DISCORD_WEBHOOK_BRIEF` | *(optional)* morning brief |
+| `DISCORD_WEBHOOK_LEARN` / `_GENERAL` / `_QUESTIONS` / `_SETUPS` | *(optional)* lessons and conversation starters; a channel without its secret is skipped |
 | `DISCORD_WEBHOOK` | *(optional)* one webhook used for anything not set above |
 | `ANTHROPIC_API_KEY` | *(optional)* adds an AI "Why it matters" line to each headline and an AI overview in the morning brief |
 
@@ -52,6 +53,7 @@ Change these in `bot.py`, or as repo **Variables** where marked:
 - **`ALERT_PCT`:** the 24h move that triggers a price alert (default 5).
 - **`BRIEF_HOUR_UTC`:** when the brief posts (13 = 8am New York).
 - **`MAX_POSTS_PER_CATEGORY`:** the most headlines posted per run, so busy hours don't flood the channel (default 4).
+- **`COMMUNITY_EVERY_H`** (Variable): hours between lessons and conversation starters (default 3). The channels take turns. Edit the texts in `community.json`.
 - **`COINS`:** which coins get price alerts.
 - **`LOGO_URL`** (Variable): an image URL that overrides the webhook's picture.
 

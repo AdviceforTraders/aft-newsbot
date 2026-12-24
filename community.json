@@ -1,0 +1,452 @@
+{
+ "learn": [
+  {
+   "title": "What a trade really is",
+   "text": "A trade is a plan with three prices: where you get in, where you get out if you are wrong, and where you take profit. If one is missing, it is a guess.",
+   "try": "Before your next trade, write all three prices down first."
+  },
+  {
+   "title": "Risk per trade",
+   "text": "Many careful traders risk a small fixed share of their account on each trade, often around 1%. On a $1,000 account that means a losing trade costs about $10, not $100.",
+   "try": "Work out what 1% of your account is."
+  },
+  {
+   "title": "Position size",
+   "text": "Position size = money at risk ÷ distance to your stop. Risking $10 with a stop $2 away means 5 units. A wider stop means a smaller position, not a bigger loss.",
+   "try": "Size a practice trade with a $20 risk and a $4 stop. The answer is 5 units."
+  },
+  {
+   "title": "What a stop loss does",
+   "text": "A stop loss closes your trade when the price reaches the level that proves your idea wrong. In fast markets it can fill at a worse price than you set, so it limits risk but does not guarantee it.",
+   "try": "Place your stop where the idea fails, not where the loss feels comfortable."
+  },
+  {
+   "title": "Risk to reward",
+   "text": "If you risk $10 to make $20, your risk to reward is 1:2. Before fees, you only need to be right a little more than one time in three to come out ahead.",
+   "try": "Check the risk to reward of your last three trades."
+  },
+  {
+   "title": "Win rate is only half the story",
+   "text": "A trader who wins 70% of the time can still lose money if the losses are much bigger than the wins. What counts is the average result per trade.",
+   "try": "Compare your average win with your average loss."
+  },
+  {
+   "title": "Support and resistance",
+   "text": "Support is an area where buyers have stepped in before. Resistance is an area where sellers have. Treat both as zones, not exact lines, because price often pokes through them.",
+   "try": "Mark two zones on a daily chart using only the clearest turns."
+  },
+  {
+   "title": "What a trend looks like",
+   "text": "An uptrend makes higher highs and higher lows. A downtrend makes lower highs and lower lows. If you see neither, the market is probably moving sideways.",
+   "try": "Open any chart and label the last four swing points."
+  },
+  {
+   "title": "Reading a candle",
+   "text": "A candle shows four prices: open, high, low and close. The thick body is the distance from open to close. The thin wicks show how far price went before coming back.",
+   "try": "Find a candle with a long lower wick and describe what happened inside it."
+  },
+  {
+   "title": "Timeframes",
+   "text": "A 5-minute chart can be rising while the daily chart is falling. Many traders check the bigger timeframe for direction and the smaller one for timing.",
+   "try": "Look at the same market on the daily and the 1-hour chart. Do they agree?"
+  },
+  {
+   "title": "Market and limit orders",
+   "text": "A market order fills right away at the best available price. A limit order only fills at your price or better, but it may never fill at all.",
+   "try": "Think about which one suits a quiet market and which suits a fast one."
+  },
+  {
+   "title": "The spread",
+   "text": "The spread is the gap between the best buy price and the best sell price. You pay it every time you enter and exit, so frequent trading in thinly traded markets gets expensive.",
+   "try": "Compare the spread on a popular coin with a small one."
+  },
+  {
+   "title": "Slippage",
+   "text": "Slippage is the difference between the price you expected and the price you got. It grows in fast moves and in markets with few buyers and sellers.",
+   "try": "Compare the expected and actual price on your last fill."
+  },
+  {
+   "title": "Fees add up",
+   "text": "A 0.1% fee on entry and on exit is 0.2% per round trip. A hundred round trips at full size cost about 20% of your trade size in fees alone.",
+   "try": "Find your platform's fee page and note the real numbers."
+  },
+  {
+   "title": "Leverage",
+   "text": "Leverage makes gains and losses bigger by the same amount. At 10x, a move of roughly 10% against you can wipe out the money behind the trade, and often a bit sooner because of fees and margin rules.",
+   "try": "Work out how far price must move against a 5x position to do the same."
+  },
+  {
+   "title": "Liquidation",
+   "text": "With leveraged positions, the exchange can close your trade when your margin runs too low. That price is set by the exchange, so your own stop should always come well before it.",
+   "try": "Always check your liquidation price before entering."
+  },
+  {
+   "title": "The maths of losses",
+   "text": "Lose 10% and you need about 11% to get back to even. Lose 50% and you need 100%. Small losses are easy to recover from. Big ones are not.",
+   "try": "Decide the biggest drop you would accept before taking a break."
+  },
+  {
+   "title": "Volume",
+   "text": "Volume shows how much was traded. A breakout with strong volume means more people took part. A breakout with weak volume can fade more easily, though nothing is certain.",
+   "try": "Check the volume on the last big move you noticed."
+  },
+  {
+   "title": "Volatility",
+   "text": "Volatility is how much price moves around. When it rises, the same position carries more risk, so many traders use smaller size and wider stops.",
+   "try": "Compare the average daily range this week with last month."
+  },
+  {
+   "title": "Moving averages",
+   "text": "A moving average is the average price over a set number of periods. It smooths out noise and shows direction, but it always reacts late because it is built from past prices.",
+   "try": "Add a 50-day average to a chart and see where it helped and where it lagged."
+  },
+  {
+   "title": "RSI in plain words",
+   "text": "RSI measures how strong recent gains are compared with recent losses, from 0 to 100. Above 70 is called overbought, but a strong trend can stay there for a long time.",
+   "try": "Find a chart where RSI stayed above 70 while price kept rising."
+  },
+  {
+   "title": "Indicators are not signals",
+   "text": "Most indicators are calculated from price and volume you can already see. Five of them agreeing often means you are reading the same information five times.",
+   "try": "Remove one indicator from your chart and see if you miss it."
+  },
+  {
+   "title": "FOMO",
+   "text": "Fear of missing out makes people buy after a big move, when the sensible stop is already far away. Another setup will come. Your money may not.",
+   "try": "If you feel rushed, step away for ten minutes before deciding."
+  },
+  {
+   "title": "Revenge trading",
+   "text": "After a loss it is tempting to win it back at once with a bigger trade. That is usually how a small loss becomes a large one.",
+   "try": "Set a rule: after two losses in a row, stop for the day."
+  },
+  {
+   "title": "Keep a trading journal",
+   "text": "Write down why you entered, how much you risked, how it ended and how you felt. After 20 or 30 trades you will start to see patterns that memory hides.",
+   "try": "Write up your last trade in four lines."
+  },
+  {
+   "title": "Process over outcome",
+   "text": "A good trade can lose and a bad trade can win. Judge yourself on whether you followed your plan, because that is the part you control.",
+   "try": "Grade your last trade on discipline only, from 1 to 5."
+  },
+  {
+   "title": "Overtrading",
+   "text": "More trades do not mean more profit. Each one adds fees and another chance to make a mistake. Doing nothing is often a valid decision.",
+   "try": "Set a maximum number of trades per day."
+  },
+  {
+   "title": "Correlation",
+   "text": "Many coins move with Bitcoin, and many tech stocks move together. Five trades in similar assets can act like one very large trade.",
+   "try": "Check whether your open positions would all fall on the same day."
+  },
+  {
+   "title": "Diversification",
+   "text": "Spreading money across assets that behave differently can soften the damage when one goes wrong. It does not remove risk, and ten similar coins are not diversified.",
+   "try": "Group what you hold by what actually drives it."
+  },
+  {
+   "title": "Market cap",
+   "text": "Market cap = price × number of coins or shares. A coin at $0.01 is not cheap if there are trillions of them.",
+   "try": "Compare two coins by market cap instead of price."
+  },
+  {
+   "title": "Why news moves price",
+   "text": "Markets react to the gap between what happened and what people expected. Good news can push price down if everyone expected even better.",
+   "try": "Next time news breaks, ask what was already expected."
+  },
+  {
+   "title": "Interest rates",
+   "text": "When central bank rates rise, borrowing costs more and safer savings pay more, which often weighs on stocks and crypto. The reaction depends on what was already expected.",
+   "try": "Find the date of the next central bank meeting."
+  },
+  {
+   "title": "Inflation reports",
+   "text": "Inflation numbers shape what traders expect central banks to do next. Prices can jump sharply in the minutes after a release.",
+   "try": "Check an economic calendar before opening a trade."
+  },
+  {
+   "title": "Earnings season",
+   "text": "Public companies in the US report results every quarter. Shares can jump or drop overnight, and a stop loss cannot protect you while the market is closed.",
+   "try": "Look up the next earnings date before buying a stock."
+  },
+  {
+   "title": "Bull and bear traps",
+   "text": "A trap is a breakout that quickly fails and reverses. Waiting for a candle to close beyond the level can avoid some of them, at the cost of a later entry.",
+   "try": "Find one failed breakout on a chart from the past month."
+  },
+  {
+   "title": "Trading and investing",
+   "text": "Traders aim for shorter price moves and manage exits closely. Investors hold for years based on long-term value. Trouble often starts when a losing trade is quietly renamed an investment.",
+   "try": "Label each position you hold as one or the other."
+  },
+  {
+   "title": "Practise on paper first",
+   "text": "A demo account lets you learn the buttons and test a plan with no money at risk. It cannot teach the emotions of real money, so start small when you go live.",
+   "try": "Test one simple plan for 20 practice trades."
+  },
+  {
+   "title": "Backtesting",
+   "text": "Backtesting means checking how a rule would have done on past data. Good past results do not promise future ones, especially if you kept adjusting the rule until it looked perfect.",
+   "try": "Test a rule on one period, then check it on a different one."
+  },
+  {
+   "title": "How to spot a scam",
+   "text": "Guaranteed profit, pressure to act fast and requests to message privately are classic warning signs. Nobody honest needs your seed phrase or password.",
+   "try": "Never share a seed phrase, and report anyone who asks for one."
+  },
+  {
+   "title": "Protecting your account",
+   "text": "Use a strong unique password and an authenticator app for two-factor login. Codes sent by text message can be stolen through SIM swapping.",
+   "try": "Check your exchange's security settings today."
+  },
+  {
+   "title": "Building a simple plan",
+   "text": "A plan answers five questions: what you trade, when you enter, when you exit, how much you risk and when you stop for the day.",
+   "try": "Write your answers on one page."
+  },
+  {
+   "title": "The weekly review",
+   "text": "Once a week, look at your trades with a calm head. Keep one thing that worked and fix one thing that did not. One change at a time is enough.",
+   "try": "Put 20 minutes in your calendar for this weekend."
+  }
+ ],
+ "general": [
+  {
+   "title": "What got you into trading in the first place?"
+  },
+  {
+   "title": "What do you mostly trade?",
+   "poll": [
+    "Crypto",
+    "Stocks",
+    "Forex",
+    "A mix",
+    "Still learning"
+   ]
+  },
+  {
+   "title": "What is one lesson the market taught you the hard way?"
+  },
+  {
+   "title": "How long have you been trading?",
+   "poll": [
+    "Just started",
+    "Under a year",
+    "1 to 3 years",
+    "More than 3 years"
+   ]
+  },
+  {
+   "title": "Which do you find harder: getting into a trade or getting out of one?"
+  },
+  {
+   "title": "What does your trading setup look like? One phone or six screens?"
+  },
+  {
+   "title": "When do you usually look at the charts?",
+   "poll": [
+    "Morning",
+    "Afternoon",
+    "Evening",
+    "Far too late at night"
+   ]
+  },
+  {
+   "title": "What is the best trading advice you ever got, and who gave it to you?"
+  },
+  {
+   "title": "What is one trading myth you believed at the start?"
+  },
+  {
+   "title": "What hurts more?",
+   "poll": [
+    "Missing a big move",
+    "Taking a loss",
+    "Selling too early"
+   ]
+  },
+  {
+   "title": "What is your rule for stepping away after a bad day?"
+  },
+  {
+   "title": "Which book, video or person helped you understand markets better?"
+  },
+  {
+   "title": "How often do you check prices?",
+   "poll": [
+    "Every few minutes",
+    "A few times a day",
+    "Once a day",
+    "Rarely"
+   ]
+  },
+  {
+   "title": "If you could give yourself one tip on your first day of trading, what would it be?"
+  },
+  {
+   "title": "What is one thing you want to get better at this month?"
+  },
+  {
+   "title": "Which matters most to you?",
+   "poll": [
+    "Strategy",
+    "Risk management",
+    "Mindset",
+    "Patience"
+   ]
+  },
+  {
+   "title": "What do you do to switch off from the charts?"
+  },
+  {
+   "title": "Which market story are you following most closely right now?"
+  },
+  {
+   "title": "Do you keep a trading journal?",
+   "poll": [
+    "Yes, every trade",
+    "Sometimes",
+    "No, but I should",
+    "No"
+   ]
+  },
+  {
+   "title": "What is a small habit that improved your trading?"
+  },
+  {
+   "title": "Be honest: have you ever revenge traded? What did you learn?"
+  },
+  {
+   "title": "What is your usual style?",
+   "poll": [
+    "Day trading",
+    "Swing trading",
+    "Long-term holding",
+    "Still figuring it out"
+   ]
+  },
+  {
+   "title": "What was the last trade you were proud of, even if it did not make money?"
+  },
+  {
+   "title": "What would you like to see more of in this server?"
+  }
+ ],
+ "questions": [
+  {
+   "title": "What is one trading term you still find confusing?",
+   "text": "Drop the word below and someone can explain it in plain English. No question is too basic."
+  },
+  {
+   "title": "How do you decide where to put your stop loss?",
+   "text": "Share your method. A fixed percentage, a chart level or something else?"
+  },
+  {
+   "title": "How much do you risk per trade?",
+   "text": "A percentage is enough, no need to share account size. How did you settle on it?"
+  },
+  {
+   "title": "What made you close your last trade?",
+   "text": "Was it your plan, the price or a feeling?"
+  },
+  {
+   "title": "Which indicator do you actually use?",
+   "text": "And what does it tell you that price alone does not?"
+  },
+  {
+   "title": "How do you handle a losing streak?",
+   "text": "Smaller size, a break or something else? Share what works for you."
+  },
+  {
+   "title": "What would you ask an experienced trader?",
+   "text": "Post your question here and let the community answer."
+  },
+  {
+   "title": "How do you know when a trend is over?",
+   "text": "What do you look for before you change your mind?"
+  },
+  {
+   "title": "Which timeframe do you trust most, and why?",
+   "text": "Tell us how it fits your day."
+  },
+  {
+   "title": "How do you prepare before the market gets busy?",
+   "text": "Share your routine, even if it is just coffee and a watchlist."
+  },
+  {
+   "title": "How do you tell a pullback from a reversal?",
+   "text": "There is no perfect answer. What clues do you use?"
+  },
+  {
+   "title": "What stops you from following your plan?",
+   "text": "Name the one thing that gets in the way most often."
+  },
+  {
+   "title": "How do you choose what goes on your watchlist?",
+   "text": "Volume, news, a pattern or something else?"
+  },
+  {
+   "title": "Do you trade the news or stay out?",
+   "text": "Explain your approach to big announcements."
+  },
+  {
+   "title": "What did you misunderstand about leverage at first?",
+   "text": "Your answer could save someone else money."
+  },
+  {
+   "title": "How do you review your trades?",
+   "text": "Share what you write down and how often you look back."
+  }
+ ],
+ "setups": [
+  {
+   "title": "Chart of the day: what are you watching?",
+   "text": "Post one chart with the level that matters most to you and why."
+  },
+  {
+   "title": "Share a setup you decided to skip",
+   "text": "What made you stay out? Good decisions include the trades you never took."
+  },
+  {
+   "title": "Review a finished trade",
+   "text": "Post the entry, the exit and one thing you would do differently."
+  },
+  {
+   "title": "Find the support zone",
+   "text": "Pick any market, mark where you see support and let others say if they agree."
+  },
+  {
+   "title": "Your cleanest setup this week",
+   "text": "Include the entry idea, the stop and the target, so others can follow your thinking."
+  },
+  {
+   "title": "Bitcoin check-in",
+   "text": "Which level would change your mind about the current direction? Explain your reasoning."
+  },
+  {
+   "title": "Stock on your radar",
+   "text": "Share one stock you are watching and what you are waiting for."
+  },
+  {
+   "title": "Bullish and bearish case",
+   "text": "Pick one market and give one honest argument for each side."
+  },
+  {
+   "title": "Show us a failed setup",
+   "text": "What went wrong, and was it the plan or the execution?"
+  },
+  {
+   "title": "Higher timeframe view",
+   "text": "Post a weekly chart and describe the trend in one sentence."
+  },
+  {
+   "title": "Where is your idea wrong?",
+   "text": "Share a setup and start with the price that would prove it wrong."
+  },
+  {
+   "title": "Breakout or fakeout?",
+   "text": "Post a level that price is testing now and say what you would need to see."
+  }
+ ]
+}

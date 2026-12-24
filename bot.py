@@ -7,7 +7,8 @@ Each run (every 15 minutes on GitHub Actions):
   3. optionally adds a short "why it matters" line written by Claude,
   4. posts each headline to Discord as a branded card,
   5. posts a crypto price alert when BTC / ETH / SOL move a lot in 24h,
-  6. once a day, posts a morning market brief.
+  6. once a day, posts a morning market brief,
+  7. every few hours, posts a lesson or conversation starter (community.json), one channel at a time.
 
 Run locally without posting:  python3 bot.py --dry-run
 """
@@ -57,6 +58,10 @@ LOGO_URL = os.getenv("LOGO_URL", "") or "https://raw.githubusercontent.com/Advic
 ALERT_ROLE_ID = os.getenv("ALERT_ROLE_ID", "").strip()                   # Discord role pinged on price alerts (optional)
 FOOTER = "Trading Labs • News only, not financial advice"
 MODEL = "claude-opus-5-5"
+COMMUNITY_EVERY_H = float(os.getenv("COMMUNITY_EVERY_H", "") or 3)       # hours between lessons / conversation starters
+COMMUNITY_ORDER = ["learn", "general", "questions", "setups"]            # one post per slot, taking turns
+FORUMS = {"questions", "setups"}                                         # forum channels: each post opens a new thread
+COMMUNITY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "community.json")
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
 UA = "Mozilla/5.0 (compatible; AFT-newsbot/1.0)"
 
@@ -69,6 +74,11 @@ def webhook_for(kind):
         "stocks": os.getenv("DISCORD_WEBHOOK_STOCKS", default),
         "alerts": os.getenv("DISCORD_WEBHOOK_ALERTS", os.getenv("DISCORD_WEBHOOK_CRYPTO", default)),
         "brief": os.getenv("DISCORD_WEBHOOK_BRIEF", default or os.getenv("DISCORD_WEBHOOK_STOCKS", "")),
+        # community channels never fall back: without their own webhook they are skipped
+        "learn": os.getenv("DISCORD_WEBHOOK_LEARN", ""),
+        "general": os.getenv("DISCORD_WEBHOOK_GENERAL", ""),
+        "questions": os.getenv("DISCORD_WEBHOOK_QUESTIONS", ""),
+        "setups": os.getenv("DISCORD_WEBHOOK_SETUPS", ""),
     }[kind]
 
 
@@ -307,6 +317,10 @@ def post(kind, payload, dry):
     if dry or not url:
         if not dry:
             print(f"  ! no webhook set for '{kind}'; printing instead", file=sys.stderr)
+        if payload.get("poll"):
+            p = payload["poll"]
+            print(f"\n[{kind}] POLL: {p['question']['text']}  " + " / ".join(a["poll_media"]["text"] for a in p["answers"]))
+            return True
         e = payload["embeds"][0]
         if payload.get("content"):
             print(f"\n[{kind}] content: {payload['content']}", end="")
@@ -433,11 +447,50 @@ def morning_brief(state, prices, client, dry, force=False):
     state["last_brief"] = today
 
 
+# --------------------------------------------------------------------------- lessons + conversation starters
+def community_payload(kind, item, number):
+    if item.get("poll"):
+        return {"poll": {"question": {"text": item["title"]}, "duration": 24, "allow_multiselect": False,
+                         "answers": [{"poll_media": {"text": o}} for o in item["poll"]]}}
+    e = {"title": item["title"], "color": 0xFFE500, "footer": {"text": "Trading Labs", "icon_url": LOGO_URL}}
+    if kind == "learn":
+        e["author"] = {"name": f"Lesson {number}", "icon_url": LOGO_URL}
+        e["description"] = item["text"]
+        e["fields"] = [{"name": "Try it", "value": item["try"]}]
+        e["footer"]["text"] = "Trading Labs • Education only, not financial advice"
+    elif item.get("text"):
+        e["description"] = item["text"]
+    payload = {"embeds": [e], "allowed_mentions": {"parse": []}}
+    if kind in FORUMS:
+        payload["thread_name"] = item["title"][:100]
+    return payload
+
+
+def community_post(state, dry, force=False):
+    """One post per slot; the channels take turns and each list starts again when it runs out."""
+    kinds = [k for k in COMMUNITY_ORDER if dry or webhook_for(k)]
+    st = state.setdefault("community", {})
+    last = parse_date(st.get("last"))
+    # 10 minutes of slack, because GitHub starts scheduled runs at uneven times
+    if not kinds or (not force and last and now() - last < timedelta(hours=COMMUNITY_EVERY_H, minutes=-10)):
+        return
+    with open(COMMUNITY_FILE, encoding="utf-8") as f:
+        items = json.load(f)
+    turn = st.get("turn", 0)
+    kind = kinds[turn % len(kinds)]
+    n = st.get(kind, 0) % len(items[kind])
+    ok = post(kind, community_payload(kind, items[kind][n], n + 1), dry)
+    # move on even if Discord refused the post, so one bad item can never block the rest
+    st.update({"turn": turn + 1, kind: n + 1, "last": now().isoformat()})
+    print(f"community: {kind} #{n + 1} {'ok' if ok else 'FAILED'}")
+
+
 # --------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="print posts instead of sending them, and don't save state")
     ap.add_argument("--brief", action="store_true", help="post the morning brief now")
+    ap.add_argument("--community", action="store_true", help="post the next lesson or conversation starter now")
     args = ap.parse_args()
 
     state = load_state()
@@ -456,6 +509,7 @@ def main():
     prices = fetch_prices()
     price_alerts(state, prices, args.dry_run)
     morning_brief(state, prices, client, args.dry_run, force=args.brief)
+    community_post(state, args.dry_run, force=args.community)
 
     if not args.dry_run:
         save_state(state)
