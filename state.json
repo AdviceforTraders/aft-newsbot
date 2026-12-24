@@ -9,6 +9,30 @@
  "last_brief": "2026-12-23",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-24T05:23:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
+   "title": "Toyota global sales fall for 10th straight month on China weakness"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T05:18:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+   "title": "Megaspeed International to be charged in Singapore court on Monday"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T05:17:54+00:00",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T05:10:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
+   "title": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-24T04:27:05+00:00",
    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -769,36 +793,6 @@
    "date": "2026-12-22T23:53:27+00:00",
    "link": "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569",
    "title": "Coles sees sales boost from rival Woolworths\u2019 cyber disruption"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T23:42:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
-   "title": "Trump says, \u2019We\u2019ll see\u2019 when asked if he will sign AI chips export control bill"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T23:12:41+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-   "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T23:06:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
-   "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T23:02:28+00:00",
-   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T23:01:42+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-signals-skepticism-on-chip-export-bill-in-wsj-interview-5101443",
-   "title": "Trump signals skepticism on chip export bill in WSJ interview"
   }
  ],
  "seen": [
@@ -1760,6 +1754,10 @@
   "https://www.investing.com/news/stock-market-news/openai-to-resume-experimental-ai-use-under-tighter-restrictions-5103651",
   "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
   "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
-  "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655"
+  "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
+  "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
+  "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+  "108559930",
+  "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661"
  ]
 }
