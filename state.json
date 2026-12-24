@@ -4,10 +4,35 @@
   "ETH:down": "2026-12-21T13:35:30.723650+00:00",
   "ETH:up": "2026-12-24T14:58:59.745615+00:00",
   "SOL:down": "2026-12-21T13:35:32.235257+00:00",
-  "SOL:up": "2026-12-22T22:05:58.201201+00:00"
+  "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
+ "community": {},
  "last_brief": "2026-12-24",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:14:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
+   "title": "Why is Agility Robotics stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:11:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-critical-metals-stock-sliding-today-93CH-5103922",
+   "title": "Why is Critical Metals stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:10:29+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
+   "title": "Why is X Energy stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:10:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5103918",
+   "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.20%"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-24T14:42:58+00:00",
@@ -829,42 +854,6 @@
    "date": "2026-12-23T09:59:00+00:00",
    "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
    "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T09:38:14+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T09:24:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
-   "title": "Jefferies flags AI-driven beauty shake-up, names sector winners"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T09:06:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
-   "title": "Why is Harbour Energy stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T09:01:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
-   "title": "Why is Freenet stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T09:00:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
-   "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-23T09:00:17+00:00",
-   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "China takes another swing at Bitcoin mining, this time targets rig production"
   }
  ],
  "seen": [
@@ -1897,6 +1886,13 @@
   "https://www.investing.com/news/stock-market-news/bmos-top-packaged-food-picks-5103844",
   "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905",
   "https://www.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-5103893",
-  "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888"
+  "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888",
+  "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
+  "https://www.investing.com/news/stock-market-news/why-is-critical-metals-stock-sliding-today-93CH-5103922",
+  "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5103918",
+  "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-gaining-today-93CH-5103917",
+  "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-rallying-today-93CH-5103916",
+  "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5103915"
  ]
 }
