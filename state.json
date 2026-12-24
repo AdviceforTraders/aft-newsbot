@@ -10,6 +10,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T00:54:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
+   "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T00:36:58+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
+   "title": "Ray-Ban maker EssilorLuxottica to acquire Canada\u2019s New Look Vision Group"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T00:20:48+00:00",
+   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "5 unsettling ways AI could change privacy forever"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-23T23:58:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
+   "title": "SK Hynix to invest $10 billion in AI, semiconductor fund"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-23T23:12:35+00:00",
    "link": "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
    "title": "Germany\u2019s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael"
@@ -859,42 +883,6 @@
    "date": "2026-12-22T19:21:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863",
    "title": "SharkNinja shares drop after FDA flags LED mask safety concerns"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T19:09:44+00:00",
-   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-22T19:01:02+00:00",
-   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-   "title": "Five of the Best-Performing Crypto Stocks of 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T18:30:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
-   "title": "Court orders US to reconsider 2024 Washington DC flight award to Alaska Airlines"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T18:28:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
-   "title": "Wells Fargo Names Top Biotech Picks for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T18:21:00+00:00",
-   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-22T18:05:00+00:00",
-   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-   "title": "What \u2018Trump accounts\u2019 can teach children about investing"
   }
  ],
  "seen": [
@@ -1843,6 +1831,10 @@
   "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
   "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140",
   "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
-  "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252"
+  "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+  "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+  "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
+  "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
+  "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379"
  ]
 }
