@@ -1,4 +1,4 @@
-# Advice for Traders: Discord news bot
+# Trading Labs: Discord news bot
 
 Every 15 minutes it posts the newest crypto and stock headlines to your Discord as branded cards. It also posts price alerts when BTC, ETH or SOL move 5%+ in 24h, and a ☀️ Morning Market Brief every day at 8am New York time. It runs free on GitHub; your computer doesn't need to be on.
 
@@ -7,7 +7,7 @@ Every 15 minutes it posts the newest crypto and stock headlines to your Discord 
 For each channel you want (for example `#crypto-news`, `#stock-news`, `#price-alerts`, `#morning-brief`):
 
 1. Open the channel's ⚙️ **Edit Channel** → **Integrations** → **Webhooks** → **New Webhook**.
-2. Name it **Advice for Traders** and upload `logo.png` (in this folder) as its picture.
+2. Name it **Trading Labs** and upload `logo-tradinglabs.png` (in this folder) as its picture.
 3. Click **Copy Webhook URL**.
 
 You can use one channel for everything. In that case make one webhook and use it as `DISCORD_WEBHOOK`.

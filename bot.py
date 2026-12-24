@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Advice for Traders: Discord news bot.
+"""Trading Labs: Discord news bot.
 
 Each run (every 15 minutes on GitHub Actions):
   1. pulls the latest crypto + stock market headlines from public RSS feeds,
@@ -52,10 +52,10 @@ BRIEF_HOUR_UTC = int(os.getenv("BRIEF_HOUR_UTC", "13"))                  # 13 UT
 # Only headlines containing one of these words are posted (empty = post everything).
 KEYWORDS = [k.strip().lower() for k in os.getenv("KEYWORDS", "").split(",") if k.strip()]
 
-BOT_NAME = os.getenv("BOT_NAME", "Advice for Traders")
-LOGO_URL = os.getenv("LOGO_URL", "") or "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/logo.png"
+BOT_NAME = os.getenv("BOT_NAME", "Trading Labs")
+LOGO_URL = os.getenv("LOGO_URL", "") or "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/logo-tradinglabs.png"
 ALERT_ROLE_ID = os.getenv("ALERT_ROLE_ID", "").strip()                   # Discord role pinged on price alerts (optional)
-FOOTER = "Advice for Traders • News only, not financial advice"
+FOOTER = "Trading Labs • News only, not financial advice"
 MODEL = "claude-opus-5-5"
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
 UA = "Mozilla/5.0 (compatible; AFT-newsbot/1.0)"
@@ -154,8 +154,8 @@ def fetch_feed(source, url):
     return items
 
 
-IMAGE_BASE = "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/images/"
-SOURCE_CARDS = {   # our own branded picture per site (images/ folder)
+IMAGE_BASE = "https://raw.githubusercontent.com/AdviceforTraders/aft-newsbot/main/cards/"
+SOURCE_CARDS = {   # our own branded picture per site (cards/ folder)
     "CoinDesk": "coindesk", "Cointelegraph": "cointelegraph", "Decrypt": "decrypt",
     "CNBC Markets": "cnbc", "CNBC Finance": "cnbc", "MarketWatch": "marketwatch", "Investing.com": "investing",
 }
@@ -239,7 +239,7 @@ def claude_client():
 
 
 SYSTEM = (
-    "You write for 'Advice for Traders', a Discord community of retail crypto and stock traders. "
+    "You write for 'Trading Labs', a Discord community of retail crypto and stock traders. "
     "For each headline, write one plain-English sentence (max 30 words) saying what happened and why it matters to "
     "traders, using only the headline and description given. Stay neutral and factual: no price predictions, no buy/sell "
     "suggestions, no hype. If the snippet is too thin to say more, restate the news clearly."
@@ -394,7 +394,7 @@ def price_alerts(state, prices, dry):
             "title": f"{'🟢' if up else '🔴'} {sym} {'+' if up else ''}{chg:.1f}% in 24h",
             "description": f"**{sym}** is trading at **{fmt_price(price)}**, {'up' if up else 'down'} {abs(chg):.1f}% over the last 24 hours.\nVolatility is up: size positions carefully and know your invalidation point.",
             "color": 0x2ECC71 if up else 0xE74C3C,
-            "footer": {"text": FOOTER},
+            "footer": {"text": FOOTER, "icon_url": LOGO_URL},
             "timestamp": now().isoformat(),
         }]}, dry)
         alerts[key] = now().isoformat()
@@ -427,7 +427,7 @@ def morning_brief(state, prices, client, dry, force=False):
         "description": desc[:4000],
         "color": 0xF1C40F,
         "fields": fields,
-        "footer": {"text": FOOTER},
+        "footer": {"text": FOOTER, "icon_url": LOGO_URL},
         "timestamp": now().isoformat(),
     }]}, dry)
     state["last_brief"] = today
