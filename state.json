@@ -10,6 +10,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-24T11:18:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T11:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T11:13:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+   "title": "US stock futures edge higher as US-China trade truce lifts sentiment"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T11:08:13+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/deutsche-banks-top-3-semicap-equipment-stocks-for-2027-after-valuation-reset-5103750",
+   "title": "Deutsche Bank\u2019s top 3 U.S. semicap equipment stocks for 2027 after valuation reset"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T10:56:22+00:00",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US Treasury finalizes rules for state oversight of stablecoins"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-24T10:05:49+00:00",
    "link": "https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738",
    "title": "Alstom stock rises, extending gains after \u20ac107M Brazil contract"
@@ -805,18 +835,6 @@
    "date": "2026-12-23T05:30:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955",
    "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.88%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T05:24:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
-   "title": "Europe bets on factory know-how in AI robot race against US, China"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T05:07:39+00:00",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
   }
  ],
  "seen": [
@@ -1809,6 +1827,14 @@
   "https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738",
   "WP-MKTW-0005396342",
   "WP-MKTW-0005396365",
-  "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5103720"
+  "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5103720",
+  "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+  "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+  "WP-MKTW-0005399191",
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+  "https://www.investing.com/news/stock-market-news/deutsche-banks-top-3-semicap-equipment-stocks-for-2027-after-valuation-reset-5103750",
+  "WP-MKTW-0005398882",
+  "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
+  "WP-MKTW-0005399240"
  ]
 }
