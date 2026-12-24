@@ -10,6 +10,42 @@
  "last_brief": "2026-12-24",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-24T16:26:00+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T16:12:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
+   "title": "WhiteFiber shares slide 10% after warning on cloud services outlook"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-24T16:01:02+00:00",
+   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:55:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-093-5103958",
+   "title": "Israel stocks higher at close of trade; TA 35 up 0.93%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:34:10+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-and-dell-among-market-cap-stock-movers-on-thursday-93CH-5103951",
+   "title": "Anthropic and Dell among market cap stock movers on Thursday"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-24T15:30:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-132-5103949",
+   "title": "Turkey stocks higher at close of trade; BIST 100 up 1.32%"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-24T15:14:27+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
@@ -830,30 +866,6 @@
    "date": "2026-12-23T10:43:50+00:00",
    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:24:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
-   "title": "Why is KB Home stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:21:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/european-stocks-inch-higher-as-oil-price-slide-lifts-travel-stocks-5102062",
-   "title": "European stocks inch higher as oil price slide lifts travel stocks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T10:15:00+00:00",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T09:59:00+00:00",
-   "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-   "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million"
   }
  ],
  "seen": [
@@ -1893,6 +1905,12 @@
   "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5103918",
   "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-gaining-today-93CH-5103917",
   "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-rallying-today-93CH-5103916",
-  "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5103915"
+  "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5103915",
+  "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+  "https://decrypt.co/?p=385282",
+  "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
+  "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-093-5103958",
+  "https://www.investing.com/news/stock-market-news/anthropic-and-dell-among-market-cap-stock-movers-on-thursday-93CH-5103951",
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-132-5103949"
  ]
 }
