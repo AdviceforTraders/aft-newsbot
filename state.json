@@ -10,6 +10,24 @@
  "last_brief": "2026-12-25",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-25T16:04:58+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-25T16:01:04+00:00",
+   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-25T15:55:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+   "title": "Israel stocks lower at close of trade; TA 35 down 0.82%"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-25T15:30:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
@@ -464,24 +482,6 @@
    "date": "2026-12-24T10:56:22+00:00",
    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "US Treasury finalizes rules for state oversight of stablecoins"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T10:05:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738",
-   "title": "Alstom stock rises, extending gains after \u20ac107M Brazil contract"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T10:01:00+00:00",
-   "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
-   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T09:59:00+00:00",
-   "link": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
-   "title": "Kourtney Kardashian and Travis Barker\u2019s $43 million property portfolio"
   }
  ],
  "seen": [
@@ -1586,6 +1586,9 @@
   "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
   "https://decrypt.co/?p=385522",
   "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099"
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+  "https://decrypt.co/?p=385399",
+  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103"
  ]
 }
