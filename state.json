@@ -7,8 +7,14 @@
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
- "last_brief": "2026-12-24",
+ "last_brief": "2026-12-25",
  "recent": [
+  {
+   "cat": "crypto",
+   "date": "2026-12-25T13:31:41+00:00",
+   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-25T11:12:39+00:00",
@@ -1642,6 +1648,7 @@
   "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
   "WP-MKTW-0005396130",
   "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-  "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083"
+  "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+  "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
  ]
 }
