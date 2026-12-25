@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-25T11:12:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+   "title": "Uzbek president promises banking privatisations and IPOs in 2027"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-25T10:18:56+00:00",
    "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
    "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com"
@@ -548,30 +554,6 @@
    "date": "2026-12-24T05:57:16+00:00",
    "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
    "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T05:30:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
-   "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T05:23:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
-   "title": "Toyota global sales fall for 10th straight month on China weakness"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T05:18:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-   "title": "Megaspeed International to be charged in Singapore court on Monday"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T05:17:54+00:00",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026"
   }
  ],
  "seen": [
@@ -1671,6 +1653,7 @@
   "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
   "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
   "WP-MKTW-0005396130",
-  "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079"
+  "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+  "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083"
  ]
 }
