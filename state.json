@@ -10,6 +10,24 @@
  "last_brief": "2026-12-24",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-25T04:24:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+   "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-25T03:52:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+   "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-25T03:20:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+   "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-25T01:49:00+00:00",
    "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -596,18 +614,6 @@
    "date": "2026-12-23T22:40:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
    "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T22:07:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140",
-   "title": "OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T22:03:40+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115",
-   "title": "Relmada stock rises after IND filing for bladder cancer program"
   }
  ],
  "seen": [
@@ -1694,6 +1700,9 @@
   "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034",
   "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
   "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
-  "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
+  "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+  "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+  "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+  "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059"
  ]
 }
