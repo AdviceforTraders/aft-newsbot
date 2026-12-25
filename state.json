@@ -10,6 +10,12 @@
  "last_brief": "2026-12-25",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-25T21:50:46+00:00",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-25T21:20:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
@@ -326,24 +332,6 @@
    "date": "2026-12-24T16:26:00+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T16:12:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
-   "title": "WhiteFiber shares slide 10% after warning on cloud services outlook"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-24T16:01:02+00:00",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T15:55:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-093-5103958",
-   "title": "Israel stocks higher at close of trade; TA 35 up 0.93%"
   }
  ],
  "seen": [
@@ -1456,6 +1444,7 @@
   "https://decrypt.co/?p=385405",
   "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
   "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120"
+  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
  ]
 }
