@@ -10,6 +10,18 @@
  "last_brief": "2026-12-24",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-25T10:05:00+00:00",
+   "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+   "title": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-25T09:42:25+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-25T08:44:07+00:00",
    "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -560,30 +572,6 @@
    "date": "2026-12-24T05:10:36+00:00",
    "link": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
    "title": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-24T04:27:05+00:00",
-   "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T04:19:26+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
-   "title": "Sam Altman calls for U.S. AI regulator, says OpenAI has slowed model development"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T03:45:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-fortescue-stock-surging-today-93CH-5103652",
-   "title": "Why is Fortescue stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T03:41:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-to-resume-experimental-ai-use-under-tighter-restrictions-5103651",
-   "title": "OpenAI to resume experimental AI use under tighter restrictions"
   }
  ],
  "seen": [
@@ -1680,6 +1668,8 @@
   "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
   "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
   "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-  "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+  "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+  "WP-MKTW-0005396130"
  ]
 }
