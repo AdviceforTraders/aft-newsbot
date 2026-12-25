@@ -10,6 +10,18 @@
  "last_brief": "2026-12-25",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-25T18:01:02+00:00",
+   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "title": "The 10 Most-Hyped Crypto Projects of 2026"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-25T18:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-25T16:36:23+00:00",
    "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
@@ -428,36 +440,6 @@
    "date": "2026-12-24T12:54:27+00:00",
    "link": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
    "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-24T12:24:16+00:00",
-   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T12:06:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-   "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T12:05:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5103795",
-   "title": "META near-term technical setup: bullish trend, crowded oscillators"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T12:04:15+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/toyota-vs-honda-how-the-nissan-talks-shift-the-balance-93CH-5103793",
-   "title": "Toyota vs. Honda: how the Nissan talks shift the balance"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T12:03:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/altria-vs-japan-tobacco-fundamental-balance-sheet-comparison-93CH-5103792",
-   "title": "Altria vs Japan Tobacco: fundamental balance sheet comparison"
   }
  ],
  "seen": [
@@ -1566,6 +1548,8 @@
   "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
   "https://decrypt.co/?p=385399",
   "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-  "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107"
+  "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+  "https://decrypt.co/?p=385405",
+  "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary"
  ]
 }
