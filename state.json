@@ -11,6 +11,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-25T05:38:58+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
+   "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-25T05:32:11+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+   "title": "Why is Japan Tobacco stock rising today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-25T05:31:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+   "title": "Why is Toyo Engineering stock surging today?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-25T05:12:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
    "title": "What has Trump said on bill passed by Congress to restrict China\u2019s access to AI chips?"
@@ -590,18 +608,6 @@
    "date": "2026-12-24T00:36:58+00:00",
    "link": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
    "title": "Ray-Ban maker EssilorLuxottica to acquire Canada\u2019s New Look Vision Group"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-24T00:20:48+00:00",
-   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "5 unsettling ways AI could change privacy forever"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-23T23:58:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
-   "title": "SK Hynix to invest $10 billion in AI, semiconductor fund"
   }
  ],
  "seen": [
@@ -1692,6 +1698,9 @@
   "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
   "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
   "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
-  "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+  "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+  "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
+  "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+  "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065"
  ]
 }
