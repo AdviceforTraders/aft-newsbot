@@ -10,6 +10,12 @@
  "last_brief": "2026-12-26",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-26T18:53:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
+   "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-26T18:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
    "date": "2026-12-25T14:01:03+00:00",
    "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-25T13:31:41+00:00",
-   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe"
   }
  ],
  "seen": [
@@ -1262,6 +1262,7 @@
   "https://decrypt.co/?p=385526",
   "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
   "https://decrypt.co/?p=385553",
-  "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
+  "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+  "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164"
  ]
 }
