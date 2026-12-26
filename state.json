@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-26T21:20:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-26T18:53:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
    "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers"
@@ -104,24 +110,6 @@
    "date": "2026-12-25T16:36:23+00:00",
    "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
    "title": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-25T16:04:58+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-25T16:01:04+00:00",
-   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-25T15:55:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-   "title": "Israel stocks lower at close of trade; TA 35 down 0.82%"
   }
  ],
  "seen": [
@@ -1245,6 +1233,7 @@
   "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
   "https://decrypt.co/?p=385553",
   "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-  "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164"
+  "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
+  "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167"
  ]
 }
