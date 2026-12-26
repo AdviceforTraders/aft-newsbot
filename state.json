@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-26T14:18:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
+   "title": "KPMG approves funding package for Australian business amid audit scandal"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-26T13:01:00+00:00",
    "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
    "title": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now"
@@ -134,12 +140,6 @@
    "date": "2026-12-25T09:42:25+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-25T08:44:07+00:00",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows"
   }
  ],
  "seen": [
@@ -1257,6 +1257,7 @@
   "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
   "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
   "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
-  "WP-MKTW-0005397243"
+  "WP-MKTW-0005397243",
+  "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
  ]
 }
