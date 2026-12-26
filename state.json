@@ -10,6 +10,12 @@
  "last_brief": "2026-12-26",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-26T15:46:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+   "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-26T15:01:03+00:00",
    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
@@ -140,12 +146,6 @@
    "date": "2026-12-25T10:05:00+00:00",
    "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
    "title": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-25T09:42:25+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
   }
  ],
  "seen": [
@@ -1265,6 +1265,7 @@
   "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
   "WP-MKTW-0005397243",
   "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-  "https://decrypt.co/?p=385526"
+  "https://decrypt.co/?p=385526",
+  "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155"
  ]
 }
