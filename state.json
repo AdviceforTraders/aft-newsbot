@@ -10,6 +10,12 @@
  "last_brief": "2026-12-25",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-26T01:36:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+   "title": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-25T21:50:46+00:00",
    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -206,12 +212,6 @@
    "date": "2026-12-24T21:20:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034",
    "title": "Russia stocks lower at close of trade; MOEX Russia Index down 0.35%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-24T20:00:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
-   "title": "US state attorneys general urge regulators to reject Dave\u2019s bank charter bid"
   }
  ],
  "seen": [
@@ -1325,6 +1325,7 @@
   "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
   "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
   "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+  "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127"
  ]
 }
