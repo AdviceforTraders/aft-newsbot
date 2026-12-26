@@ -10,6 +10,12 @@
  "last_brief": "2026-12-25",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-26T12:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-26T08:14:01+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
@@ -134,12 +140,6 @@
    "date": "2026-12-25T07:05:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
    "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-25T06:18:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-   "title": "China plans higher fiscal spending in 2027 to support economic growth"
   }
  ],
  "seen": [
@@ -1255,6 +1255,7 @@
   "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
   "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
   "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-  "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
+  "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+  "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
  ]
 }
