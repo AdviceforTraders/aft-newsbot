@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "crypto",
+   "date": "2026-12-26T18:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027"
+  },
+  {
+   "cat": "crypto",
    "date": "2026-12-26T17:01:03+00:00",
    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1"
@@ -1255,6 +1261,7 @@
   "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
   "https://decrypt.co/?p=385526",
   "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-  "https://decrypt.co/?p=385553"
+  "https://decrypt.co/?p=385553",
+  "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
  ]
 }
