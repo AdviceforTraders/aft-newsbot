@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-27T14:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-27T14:00:00+00:00",
+   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "The West is building walls. Build your plan B first"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-27T13:15:00+00:00",
    "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
    "title": "Don\u2019t worry too much about a broad stock-market crash. But these two hot sectors are another story."
@@ -134,12 +146,6 @@
    "date": "2026-12-26T12:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-26T08:14:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
-   "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm"
   }
  ],
  "seen": [
@@ -1276,6 +1282,8 @@
   "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
   "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
   "WP-MKTW-0005398915",
-  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
+  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+  "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+  "WP-MKTW-0005398890"
  ]
 }
