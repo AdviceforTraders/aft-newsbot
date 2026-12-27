@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-27T22:30:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+   "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-27T22:16:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
    "title": "Trump says he won\u2019t sign China chip bill but will let it become law"
@@ -194,12 +200,6 @@
    "date": "2026-12-26T18:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-26T17:01:03+00:00",
-   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1"
   }
  ],
  "seen": [
@@ -1352,6 +1352,7 @@
   "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
   "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
   "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
-  "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
+  "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+  "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216"
  ]
 }
