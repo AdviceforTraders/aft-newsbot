@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-27T14:30:54+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+   "title": "Switzerland\u2019s Rieter to cut 100 jobs at Heinsberg plant in Germany"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-27T14:30:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-27T14:00:00+00:00",
    "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
    "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?"
@@ -1284,6 +1296,8 @@
   "WP-MKTW-0005398915",
   "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
   "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
-  "WP-MKTW-0005398890"
+  "WP-MKTW-0005398890",
+  "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+  "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
  ]
 }
