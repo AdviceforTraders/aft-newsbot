@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T00:18:16+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+   "title": "Japan\u2019s SMFG to acquire India\u2019s Yes Bank in $8.1 bln deal, Nikkei reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T00:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-27T23:42:02+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
    "title": "U.S. stock futures dip as Trump lets China AI chip bill become law"
@@ -200,12 +212,6 @@
    "date": "2026-12-26T18:53:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
    "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-26T18:00:00+00:00",
-   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027"
   }
  ],
  "seen": [
@@ -1360,6 +1366,8 @@
   "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
   "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
   "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+  "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+  "WP-MKTW-0005390071"
  ]
 }
