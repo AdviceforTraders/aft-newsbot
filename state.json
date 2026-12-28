@@ -10,6 +10,48 @@
  "last_brief": "2026-12-28",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-28T19:40:06+00:00",
+   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T19:31:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T19:17:10+00:00",
+   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T19:10:00+00:00",
+   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "title": "This map shows why the strike on Cuba is rattling the natural-gas market"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T19:05:14+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/magazine-luiza-shares-gain-on-jdcom-stake-talk-5104999",
+   "title": "Magazine Luiza shares gain on JD.com stake talk"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T19:01:26+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998",
+   "title": "Oracle, Tesla among market cap stock movers on Monday"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T18:56:30+00:00",
+   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-28T18:39:09+00:00",
    "link": "https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
@@ -608,12 +650,6 @@
    "date": "2026-12-27T14:00:00+00:00",
    "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "The West is building walls. Build your plan B first"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T13:15:00+00:00",
-   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-   "title": "Don\u2019t worry too much about a broad stock-market crash. But these two hot sectors are another story."
   }
  ],
  "seen": [
@@ -1912,6 +1948,18 @@
   "https://www.investing.com/news/stock-market-news/boston-scientific-medtech-valuations-and-farapulse-market-share-outlook-93CH-5104938",
   "https://www.investing.com/news/stock-market-news/schw-vs-ibkr-revenue-trends-valuations-and-a-pairs-trade-thesis-93CH-5104937",
   "https://www.investing.com/news/stock-market-news/defense-stocks-nearterm-outlook-after-the-havana-strikes-93CH-5104936",
-  "https://www.investing.com/news/stock-market-news/trade-desk-and-criteo-fundamentals-valuation-and-pairs-trade-ideas-93CH-5104929"
+  "https://www.investing.com/news/stock-market-news/trade-desk-and-criteo-fundamentals-valuation-and-pairs-trade-ideas-93CH-5104929",
+  "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+  "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+  "https://decrypt.co/?p=385700",
+  "WP-MKTW-0005400231",
+  "WP-MKTW-0005400197",
+  "https://www.investing.com/news/stock-market-news/magazine-luiza-shares-gain-on-jdcom-stake-talk-5104999",
+  "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998",
+  "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997",
+  "https://www.investing.com/news/stock-market-news/anavex-life-sciences-and-more-set-to-report-earnings-tuesday-93CH-5104996",
+  "https://www.investing.com/news/stock-market-news/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018--bloomberg-93CH-5104986",
+  "https://www.investing.com/news/stock-market-news/nxpi-vs-qcom-value-and-growth-compared-93CH-5104975",
+  "https://www.investing.com/news/stock-market-news/kla-corp-stock-analysis-fairly-valued-as-earnings-forecasts-drive-the-outlook-93CH-5104974"
  ]
 }
