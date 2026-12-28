@@ -11,6 +11,42 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T14:20:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hacks-and-outages-push-investors-to-price-in-companies-tech-dependence-5104704",
+   "title": "Hacks and outages push investors to price in companies\u2019 tech dependence"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T14:17:03+00:00",
+   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T14:11:08+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
+   "title": "Memory stocks slide as Pentagon removes China\u2019s CXMT from Section 1260H list"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:53:34+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+   "title": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T13:48:41+00:00",
+   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Vietnam grants first crypto exchange license to SCEX"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:35:10+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/sealsq-stock-falls-on-150m-capital-allocation-plan-for-2027-5104633",
+   "title": "SEALSQ stock falls on $150M capital allocation plan for 2027"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T13:30:00+00:00",
    "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
    "title": "What student loan borrowers should be watching in 2027"
@@ -440,12 +476,6 @@
    "date": "2026-12-27T12:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T08:04:11+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
-   "title": "UBS names top small- and mid-cap biotech picks for 2027"
   }
  ],
  "seen": [
@@ -1680,6 +1710,19 @@
   "https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
   "https://www.investing.com/news/stock-market-news/rcl-vs-ccl-debt-risk-valuation-and-earnings-compared-93CH-5104535",
   "https://www.investing.com/news/stock-market-news/reddit-vs-pinterest-balance-sheet-comparison-rddt-leads-on-growth-pins-on-cash-flow-93CH-5104534",
-  "https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533"
+  "https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533",
+  "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+  "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
+  "https://www.investing.com/news/stock-market-news/hacks-and-outages-push-investors-to-price-in-companies-tech-dependence-5104704",
+  "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
+  "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+  "https://www.investing.com/news/stock-market-news/sealsq-stock-falls-on-150m-capital-allocation-plan-for-2027-5104633",
+  "https://www.investing.com/news/stock-market-news/cadeler-stock-rises-after-winning-200300m-wind-foundation-deal-5104627",
+  "https://www.investing.com/news/stock-market-news/metlen-to-sell-ppc-full-ownership-of-1000-mw-of-energy-storage-projects-5104617",
+  "108572465",
+  "https://www.investing.com/news/stock-market-news/sl-science-stock-drops-after-1for20-share-consolidation-announcement-93CH-5104611",
+  "https://www.investing.com/news/stock-market-news/mountain-point-closes-second-quantdriven-clo-backed-by-octaura-data--bloomberg-93CH-5104610",
+  "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5104609",
+  "https://www.investing.com/news/stock-market-news/why-is-american-bitcoin-stock-sliding-today-93CH-5104608"
  ]
 }
