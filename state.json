@@ -11,6 +11,54 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T12:16:00+00:00",
+   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+   "title": "U.S. strikes Cuba. Why tech stocks were already falling."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T12:04:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/yeti-stock-expands-john-deere-collab-with-new-drinkware-formats-jefferies-comments-93CH-5104465",
+   "title": "YETI stock expands John Deere collab with new drinkware formats, Jefferies comments"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T12:01:03+00:00",
+   "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+   "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T12:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "title": "Google just pulled off a surprising AI comeback. Here\u2019s how."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T12:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Can crypto self-custody survive the next decade?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T11:56:31+00:00",
+   "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T11:54:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5104430",
+   "title": "Mizuho\u2019s Jordan Klein shares his top tech stock picks and avoids for 2027"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T11:39:47+00:00",
+   "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T11:20:49+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-motorola-solutions-stock-climbing-today-93CH-5104385",
    "title": "Why is Motorola Solutions stock climbing today?"
@@ -368,12 +416,6 @@
    "date": "2026-12-27T06:41:51+00:00",
    "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
    "title": "China securities group urges coordinated support to stabilize stock market: report"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T05:36:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports"
   }
  ],
  "seen": [
@@ -1581,6 +1623,21 @@
   "https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355",
   "https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339",
   "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5104336",
-  "https://www.investing.com/news/stock-market-news/fomc-december-minutes-due-wednesday-in-holidayshortened-week-deutche-bank-comments-93CH-5104325"
+  "https://www.investing.com/news/stock-market-news/fomc-december-minutes-due-wednesday-in-holidayshortened-week-deutche-bank-comments-93CH-5104325",
+  "https://decrypt.co/?p=385639",
+  "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade",
+  "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+  "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+  "WP-MKTW-0005399968",
+  "https://www.investing.com/news/stock-market-news/yeti-stock-expands-john-deere-collab-with-new-drinkware-formats-jefferies-comments-93CH-5104465",
+  "WP-MKTW-0005390174",
+  "https://www.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5104430",
+  "https://www.investing.com/news/stock-market-news/motorola-solutions-surges-51-in-2026-tops-52week-high-93CH-5104425",
+  "https://www.investing.com/news/stock-market-news/visa-mastercard-report-strongest-us-holiday-retail-sales-since-2022-93CH-5104409",
+  "https://www.investing.com/news/stock-market-news/anglo-american-to-keep-chile-copper-mine-shut-until-govt-approves-fixes-5104408",
+  "https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-stock-sliding-today-93CH-5104407",
+  "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-sliding-today-93CH-5104406",
+  "https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-sliding-today-93CH-5104405",
+  "https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-sliding-today-93CH-5104404"
  ]
 }
