@@ -10,6 +10,24 @@
  "last_brief": "2026-12-27",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-28T03:28:24+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T03:12:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-handling-of-criminal-proceeds-5104239",
+   "title": "Singapore charges Megaspeed over alleged handling of criminal proceeds"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T02:29:02+00:00",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-28T02:30:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
@@ -230,12 +248,6 @@
    "date": "2026-12-26T23:06:20+00:00",
    "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
    "title": "Coinbase says hackers exploited bug to steal corporate cash"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-26T21:20:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
   }
  ],
  "seen": [
@@ -1397,6 +1409,9 @@
   "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
   "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
   "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
-  "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235"
+  "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
+  "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam",
+  "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-handling-of-criminal-proceeds-5104239",
+  "108577541"
  ]
 }
