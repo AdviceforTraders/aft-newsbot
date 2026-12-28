@@ -10,6 +10,36 @@
  "last_brief": "2026-12-28",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-28T17:50:47+00:00",
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T17:36:45+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/eddie-hearn-says-matchroom-is-worth-2-billion-amid-sale-reports-5104917",
+   "title": "Eddie Hearn says Matchroom is worth \u00a32 billion amid sale reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T17:24:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T17:08:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899",
+   "title": "Spain stocks higher at close of trade; IBEX 35 up 0.03%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T17:08:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898",
+   "title": "Portugal stocks lower at close of trade; PSI down 0.22%"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-28T17:06:00+00:00",
    "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
@@ -566,12 +596,6 @@
    "date": "2026-12-27T12:45:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
    "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-27T12:00:00+00:00",
-   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026"
   }
  ],
  "seen": [
@@ -1854,6 +1878,15 @@
   "WP-MKTW-0005399056",
   "https://www.investing.com/news/stock-market-news/abacus-global-management-shares-fall-after-warning-on-year-of-financial-statements-5104875",
   "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law-5104868",
-  "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-119-5104867"
+  "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-119-5104867",
+  "https://decrypt.co/?p=385682",
+  "https://www.investing.com/news/stock-market-news/eddie-hearn-says-matchroom-is-worth-2-billion-amid-sale-reports-5104917",
+  "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+  "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899",
+  "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898",
+  "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-059-5104897",
+  "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
+  "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-037-5104895",
+  "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-052-5104893"
  ]
 }
