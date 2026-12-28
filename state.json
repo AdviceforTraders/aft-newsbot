@@ -10,6 +10,12 @@
  "last_brief": "2026-12-27",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-28T02:30:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-28T01:41:23+00:00",
    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1390,6 +1396,7 @@
   "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
   "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
   "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
-  "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224"
+  "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+  "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235"
  ]
 }
