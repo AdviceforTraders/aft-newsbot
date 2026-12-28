@@ -10,6 +10,18 @@
  "last_brief": "2026-12-28",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-28T20:12:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
+   "title": "China\u2019s JD in talks to buy minority stake in Brazil\u2019s Magazine Luiza, Valor reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T19:59:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021",
+   "title": "U.S. strikes military targets in Havana amid hemispheric push, Jefferies comments"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-28T19:40:06+00:00",
    "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -626,30 +638,6 @@
    "date": "2026-12-27T14:48:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T14:30:54+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-   "title": "Switzerland\u2019s Rieter to cut 100 jobs at Heinsberg plant in Germany"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T14:30:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
-   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T14:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-   "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-27T14:00:00+00:00",
-   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "The West is building walls. Build your plan B first"
   }
  ],
  "seen": [
@@ -1960,6 +1948,8 @@
   "https://www.investing.com/news/stock-market-news/anavex-life-sciences-and-more-set-to-report-earnings-tuesday-93CH-5104996",
   "https://www.investing.com/news/stock-market-news/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018--bloomberg-93CH-5104986",
   "https://www.investing.com/news/stock-market-news/nxpi-vs-qcom-value-and-growth-compared-93CH-5104975",
-  "https://www.investing.com/news/stock-market-news/kla-corp-stock-analysis-fairly-valued-as-earnings-forecasts-drive-the-outlook-93CH-5104974"
+  "https://www.investing.com/news/stock-market-news/kla-corp-stock-analysis-fairly-valued-as-earnings-forecasts-drive-the-outlook-93CH-5104974",
+  "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
+  "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021"
  ]
 }
