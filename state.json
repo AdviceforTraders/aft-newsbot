@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T11:20:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-motorola-solutions-stock-climbing-today-93CH-5104385",
+   "title": "Why is Motorola Solutions stock climbing today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T11:18:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-ericsson-stock-slipping-today-93CH-5104375",
+   "title": "Why is Ericsson stock slipping today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T11:15:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hedge-funds-cut-us-market-exposure-while-buying-single-stocks-93CH-5104371",
+   "title": "Hedge funds cut US market exposure while buying single stocks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T11:06:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
+   "title": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T10:36:35+00:00",
+   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T10:30:00+00:00",
    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?"
@@ -344,12 +374,6 @@
    "date": "2026-12-27T05:36:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
    "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T05:28:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
-   "title": "Israel kills Hezbollah military commander near Beirut"
   }
  ],
  "seen": [
@@ -1548,6 +1572,15 @@
   "https://www.investing.com/news/stock-market-news/goldman-sachs-sees-2-us-gdp-growth-in-2027-one-more-rate-hike-93CH-5104306",
   "https://www.investing.com/news/stock-market-news/usda-cold-storage-data-shows-mixed-signals-for-cold-and-line-according-to-citi-93CH-5104304",
   "WP-MKTW-0005399828",
-  "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-030-5104299"
+  "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-030-5104299",
+  "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+  "https://www.investing.com/news/stock-market-news/why-is-motorola-solutions-stock-climbing-today-93CH-5104385",
+  "https://www.investing.com/news/stock-market-news/why-is-ericsson-stock-slipping-today-93CH-5104375",
+  "https://www.investing.com/news/stock-market-news/hedge-funds-cut-us-market-exposure-while-buying-single-stocks-93CH-5104371",
+  "https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
+  "https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355",
+  "https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339",
+  "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5104336",
+  "https://www.investing.com/news/stock-market-news/fomc-december-minutes-due-wednesday-in-holidayshortened-week-deutche-bank-comments-93CH-5104325"
  ]
 }
