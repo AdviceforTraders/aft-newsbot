@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T09:20:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+   "title": "China\u2019s banks to boost cybersecurity budgets for 2027 amid AI threats - report"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T09:06:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivechinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say-5104289",
+   "title": "Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T08:42:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/prysmian-to-buy-tkh-groups-optical-fiber-business-for-225-million-euros-5104288",
+   "title": "Prysmian to buy TKH Group\u2019s optical fiber business for 225 million euros"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T08:33:45+00:00",
+   "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "China warns of crypto mining malware targeting AI developers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T08:30:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
+   "title": "European shares muted as energy gains offset tech losses"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T08:15:55+00:00",
    "link": "https://www.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5104273",
    "title": "European shares edge up toward 1-month highs, bucking global tech slide"
@@ -290,12 +320,6 @@
    "date": "2026-12-27T05:28:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
    "title": "Israel kills Hezbollah military commander near Beirut"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T03:09:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
-   "title": "Musk says SpaceX to give two shares to newly claimed child accounts"
   }
  ],
  "seen": [
@@ -1478,6 +1502,11 @@
   "https://www.investing.com/news/stock-market-news/why-is-cyient-dlm-stock-crashing-today-93CH-5104279",
   "https://www.investing.com/news/stock-market-news/why-is-olectra-greentech-stock-rallying-today-93CH-5104278",
   "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5104277",
-  "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275"
+  "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275",
+  "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
+  "https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+  "https://www.investing.com/news/stock-market-news/exclusivechinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say-5104289",
+  "https://www.investing.com/news/stock-market-news/prysmian-to-buy-tkh-groups-optical-fiber-business-for-225-million-euros-5104288",
+  "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287"
  ]
 }
