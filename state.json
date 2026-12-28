@@ -10,6 +10,30 @@
  "last_brief": "2026-12-27",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-28T01:41:23+00:00",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T01:30:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
+   "title": "Japanese education minister resigns over fundraising scandal"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T01:18:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
+   "title": "Maybank Singapore cyber incident leads to unauthorised transfers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T00:37:13+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+   "title": "Coinbase says hackers exploited bug to steal corporate cash"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-28T00:18:16+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
@@ -206,12 +230,6 @@
    "date": "2026-12-26T21:20:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-26T18:53:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
-   "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers"
   }
  ],
  "seen": [
@@ -1368,6 +1386,10 @@
   "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
   "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
   "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
-  "WP-MKTW-0005390071"
+  "WP-MKTW-0005390071",
+  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+  "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
+  "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
+  "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224"
  ]
 }
