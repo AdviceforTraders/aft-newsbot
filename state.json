@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T22:56:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/under-armour-rises-after-fairfax-financial-discloses-233m-stock-buy-5105376",
+   "title": "Under Armour rises after Fairfax Financial discloses $23.3M stock buy"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T22:42:55+00:00",
    "link": "https://www.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5104389",
    "title": "U.S. chip stocks claw back losses to end session higher"
@@ -2016,6 +2022,7 @@
   "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
   "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
   "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281",
-  "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-climbing-today-93CH-5105267"
+  "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-climbing-today-93CH-5105267",
+  "https://www.investing.com/news/stock-market-news/under-armour-rises-after-fairfax-financial-discloses-233m-stock-buy-5105376"
  ]
 }
