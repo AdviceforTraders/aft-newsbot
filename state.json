@@ -7,8 +7,44 @@
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
- "last_brief": "2026-12-27",
+ "last_brief": "2026-12-28",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:30:00+00:00",
+   "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+   "title": "What student loan borrowers should be watching in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:17:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-us-biotech-picks-for-2027-5104599",
+   "title": "Jefferies Names Top U.S. Biotech Picks for 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:17:11+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-5-european-hotel-stocks-with-room-to-grow-in-2027-5104598",
+   "title": "UBS Names Top 5 European Hotel Stocks With Room to Grow in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T13:08:45+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/s-korea-raises-cuba-travel-alert-to-level-3-after-us-strikes-93CH-5104580",
+   "title": "S. Korea raises Cuba travel alert to Level 3 after US strikes"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T13:02:24+00:00",
+   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T12:16:09+00:00",
+   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-28T12:16:00+00:00",
@@ -410,12 +446,6 @@
    "date": "2026-12-27T08:04:11+00:00",
    "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
    "title": "UBS names top small- and mid-cap biotech picks for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-27T06:41:51+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-   "title": "China securities group urges coordinated support to stabilize stock market: report"
   }
  ],
  "seen": [
@@ -1638,6 +1668,18 @@
   "https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-stock-sliding-today-93CH-5104407",
   "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-sliding-today-93CH-5104406",
   "https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-sliding-today-93CH-5104405",
-  "https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-sliding-today-93CH-5104404"
+  "https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-sliding-today-93CH-5104404",
+  "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027",
+  "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+  "WP-MKTW-0005396356",
+  "https://www.investing.com/news/stock-market-news/jefferies-names-top-us-biotech-picks-for-2027-5104599",
+  "https://www.investing.com/news/stock-market-news/ubs-names-top-5-european-hotel-stocks-with-room-to-grow-in-2027-5104598",
+  "https://www.investing.com/news/stock-market-news/s-korea-raises-cuba-travel-alert-to-level-3-after-us-strikes-93CH-5104580",
+  "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
+  "https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5104578",
+  "https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
+  "https://www.investing.com/news/stock-market-news/rcl-vs-ccl-debt-risk-valuation-and-earnings-compared-93CH-5104535",
+  "https://www.investing.com/news/stock-market-news/reddit-vs-pinterest-balance-sheet-comparison-rddt-leads-on-growth-pins-on-cash-flow-93CH-5104534",
+  "https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533"
  ]
 }
