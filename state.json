@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T05:18:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+   "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-28T04:50:19+00:00",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T04:24:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
    "title": "Trump calls Taiwan part of China in social media post"
@@ -266,12 +278,6 @@
    "date": "2026-12-27T00:18:23+00:00",
    "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
    "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-26T23:06:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
-   "title": "Coinbase says hackers exploited bug to steal corporate cash"
   }
  ],
  "seen": [
@@ -1442,6 +1448,8 @@
   "https://www.investing.com/news/stock-market-news/why-is-japanese-yen-us-dollar-stock-sliding-today-93CH-5104246",
   "https://www.investing.com/news/stock-market-news/why-is-yes-bank-stock-climbing-today-93CH-5104245",
   "https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
-  "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
+  "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+  "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252"
  ]
 }
