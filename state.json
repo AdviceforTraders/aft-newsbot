@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-28T15:55:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837",
+   "title": "Norway stocks higher at close of trade; Oslo OBX up 0.54%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T15:55:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836",
+   "title": "Israel stocks lower at close of trade; TA 35 down 0.32%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T15:55:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835",
+   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.65%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-28T15:39:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+   "title": "Conduent stock surges on $225M receivables facility deal"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-28T15:23:28+00:00",
    "link": "https://www.investing.com/news/stock-market-news/strategy-pauses-bitcoin-buying-repurchases-243m-of-preferred-shares-5104807",
    "title": "Strategy pauses Bitcoin buying, repurchases $243M of preferred shares"
@@ -1767,6 +1791,16 @@
   "https://www.investing.com/news/stock-market-news/why-is-kohls-stock-rallying-today-93CH-5104793",
   "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-034-5104792",
   "WP-MKTW-0005400096",
-  "WP-MKTW-0005398083"
+  "WP-MKTW-0005398083",
+  "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837",
+  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836",
+  "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835",
+  "https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+  "WP-MKTW-0005400064",
+  "https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826",
+  "https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+  "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817",
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812",
+  "https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809"
  ]
 }
