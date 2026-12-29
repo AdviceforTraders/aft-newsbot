@@ -10,6 +10,30 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-29T20:34:57+00:00",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T20:34:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+   "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T20:24:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+   "title": "US judge blocks Kalshi, Coinnbase stock perpetuals"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T20:08:10+00:00",
+   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-29T19:50:09+00:00",
    "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
@@ -836,24 +860,6 @@
    "date": "2026-12-28T15:01:03+00:00",
    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
    "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T14:20:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hacks-and-outages-push-investors-to-price-in-companies-tech-dependence-5104704",
-   "title": "Hacks and outages push investors to price in companies\u2019 tech dependence"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T14:17:03+00:00",
-   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T14:11:08+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
-   "title": "Memory stocks slide as Pentagon removes China\u2019s CXMT from Section 1260H list"
   }
  ],
  "seen": [
@@ -2346,6 +2352,10 @@
   "https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-2326m-for-pricefixing-cartel-93CH-5106407",
   "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
   "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
-  "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-to-an-alltime-high-today-93CH-5106392"
+  "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-to-an-alltime-high-today-93CH-5106392",
+  "https://decrypt.co/?p=385781",
+  "https://decrypt.co/?p=385762",
+  "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+  "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441"
  ]
 }
