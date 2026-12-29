@@ -10,6 +10,30 @@
  "last_brief": "2026-12-28",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-29T10:24:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/telsey-visits-sporting-goods-stores-ahead-of-christmas-holiday-93CH-5105833",
+   "title": "Telsey visits sporting goods stores ahead of Christmas holiday"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T10:19:32+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-comments-as-cxmt-removed-from-us-military-list-on-technicality-not-policy-shift-93CH-5105828",
+   "title": "Jefferies comments as CXMT removed from US military list on technicality, not policy shift"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T10:08:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-strikes-cuba-naval-shipyard-cruise-lines-face-limited-nearterm-impact-says-wells-fargo-93CH-5105822",
+   "title": "US strikes Cuba naval shipyard; cruise lines face limited near-term impact says Wells Fargo"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T10:06:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
+   "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-29T09:42:18+00:00",
    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -734,30 +758,6 @@
    "date": "2026-12-28T04:50:19+00:00",
    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T04:24:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
-   "title": "Trump calls Taiwan part of China in social media post"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T04:06:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104247",
-   "title": "Why is SK Hynix stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T04:05:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-japanese-yen-us-dollar-stock-sliding-today-93CH-5104246",
-   "title": "Why is Japanese Yen US Dollar stock sliding today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T04:04:07+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-yes-bank-stock-climbing-today-93CH-5104245",
-   "title": "Why is Yes Bank stock climbing today?"
   }
  ],
  "seen": [
@@ -2139,6 +2139,16 @@
   "https://www.investing.com/news/stock-market-news/amper-stock-jumps-after-elinsa-wins-two-navantia-contracts-93CH-5105809",
   "https://www.investing.com/news/stock-market-news/barratt-shares-extend-gains-after-michael-burry-reveals-stake-in-uk-housebuilder-5105807",
   "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806",
-  "https://www.investing.com/news/stock-market-news/nissan-recalls-196617-vehicles-over-rearview-camera-software-bug-93CH-5105804"
+  "https://www.investing.com/news/stock-market-news/nissan-recalls-196617-vehicles-over-rearview-camera-software-bug-93CH-5105804",
+  "https://www.investing.com/news/stock-market-news/telsey-visits-sporting-goods-stores-ahead-of-christmas-holiday-93CH-5105833",
+  "https://www.investing.com/news/stock-market-news/jefferies-comments-as-cxmt-removed-from-us-military-list-on-technicality-not-policy-shift-93CH-5105828",
+  "https://www.investing.com/news/stock-market-news/us-strikes-cuba-naval-shipyard-cruise-lines-face-limited-nearterm-impact-says-wells-fargo-93CH-5105822",
+  "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
+  "WP-MKTW-0005399871",
+  "WP-MKTW-0005399834",
+  "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-103-5105817",
+  "https://www.investing.com/news/stock-market-news/why-is-irce-stock-sliding-today-93CH-5105815",
+  "https://www.investing.com/news/stock-market-news/why-is-amper-stock-rallying-today-93CH-5105814",
+  "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813"
  ]
 }
