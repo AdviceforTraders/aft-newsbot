@@ -11,6 +11,48 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T11:22:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-wells-fargo-says-a-santa-claus-rally-is-no-crystal-ball-5105884",
+   "title": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\""
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T11:18:29+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855",
+   "title": "Analysis-AI trade faces tougher test as investors seek winners beyond tech in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T11:18:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/soteria-battery-innovation-group-files-for-ipo-on-nyse-american-432SI-5105858",
+   "title": "Soteria Battery Innovation Group files for IPO on NYSE American"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T11:16:01+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/dmint-files-for-ipo-on-nasdaq-plans-spinoff-from-olb-group-432SI-5105853",
+   "title": "DMINT files for IPO on Nasdaq, plans spin-off from OLB Group"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T11:00:20+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T11:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Crypto\u2019s biggest market winners and losers of 2026"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T10:35:56+00:00",
+   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T10:24:17+00:00",
    "link": "https://www.investing.com/news/stock-market-news/telsey-visits-sporting-goods-stores-ahead-of-christmas-holiday-93CH-5105833",
    "title": "Telsey visits sporting goods stores ahead of Christmas holiday"
@@ -746,18 +788,6 @@
    "date": "2026-12-28T06:00:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
    "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.34%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T05:18:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
-   "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T04:50:19+00:00",
-   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
   }
  ],
  "seen": [
@@ -2149,6 +2179,19 @@
   "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-103-5105817",
   "https://www.investing.com/news/stock-market-news/why-is-irce-stock-sliding-today-93CH-5105815",
   "https://www.investing.com/news/stock-market-news/why-is-amper-stock-rallying-today-93CH-5105814",
-  "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813"
+  "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813",
+  "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+  "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026",
+  "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+  "https://www.investing.com/news/stock-market-news/why-wells-fargo-says-a-santa-claus-rally-is-no-crystal-ball-5105884",
+  "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855",
+  "https://www.investing.com/news/stock-market-news/soteria-battery-innovation-group-files-for-ipo-on-nyse-american-432SI-5105858",
+  "https://www.investing.com/news/stock-market-news/dmint-files-for-ipo-on-nasdaq-plans-spinoff-from-olb-group-432SI-5105853",
+  "WP-MKTW-0005400355",
+  "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5105872",
+  "https://www.investing.com/news/stock-market-news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-5105857",
+  "https://www.investing.com/news/stock-market-news/7-us-utility-stocks-with-high-upside-potential-heading-into-2027-93CH-5105852",
+  "https://www.investing.com/news/stock-market-news/metlen-sells-155-mw-battery-storage-projects-in-germany-to-nofar-93CH-5105843",
+  "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5105835"
  ]
 }
