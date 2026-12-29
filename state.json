@@ -11,6 +11,42 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T19:50:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
+   "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T19:41:00+00:00",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "title": "Dow and S&P 500 are on track for their first \u2018death crosses\u2019 since April 2025"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T19:16:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-2326m-for-pricefixing-cartel-93CH-5106407",
+   "title": "Italy fines cable makers $232.6M for price-fixing cartel"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T19:16:03+00:00",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T19:07:10+00:00",
+   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T19:06:14+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
+   "title": "Micron, Arm among market cap stock movers on Tuesday"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T18:52:02+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
    "title": "Why is Uber stock sliding today?"
@@ -818,48 +854,6 @@
    "date": "2026-12-28T14:11:08+00:00",
    "link": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
    "title": "Memory stocks slide as Pentagon removes China\u2019s CXMT from Section 1260H list"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:53:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-   "title": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T13:48:41+00:00",
-   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Vietnam grants first crypto exchange license to SCEX"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:35:10+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sealsq-stock-falls-on-150m-capital-allocation-plan-for-2027-5104633",
-   "title": "SEALSQ stock falls on $150M capital allocation plan for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:30:00+00:00",
-   "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
-   "title": "What student loan borrowers should be watching in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:17:15+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-us-biotech-picks-for-2027-5104599",
-   "title": "Jefferies Names Top U.S. Biotech Picks for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:17:11+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-5-european-hotel-stocks-with-room-to-grow-in-2027-5104598",
-   "title": "UBS Names Top 5 European Hotel Stocks With Room to Grow in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T13:08:45+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/s-korea-raises-cuba-travel-alert-to-level-3-after-us-strikes-93CH-5104580",
-   "title": "S. Korea raises Cuba travel alert to Level 3 after US strikes"
   }
  ],
  "seen": [
@@ -2344,6 +2338,14 @@
   "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
   "https://www.investing.com/news/stock-market-news/new-york-measles-cases-rise-to-511-this-year-state-health-department-says-5106373",
   "https://www.investing.com/news/stock-market-news/citi-sees-downside-risk-to-brazil-fuel-margins-amid-low-prices-93CH-5106372",
-  "https://www.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-5106365"
+  "https://www.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-5106365",
+  "https://decrypt.co/?p=385760",
+  "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+  "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
+  "WP-MKTW-0005400568",
+  "https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-2326m-for-pricefixing-cartel-93CH-5106407",
+  "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
+  "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+  "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-to-an-alltime-high-today-93CH-5106392"
  ]
 }
