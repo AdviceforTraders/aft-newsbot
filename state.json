@@ -11,6 +11,48 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T12:20:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
+   "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T12:13:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/poundstretcher-files-for-administration-putting-3000-jobs-at-risk-5105934",
+   "title": "Poundstretcher files for administration, putting 3,000 jobs at risk"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T12:12:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tj-maxx-ross-vie-for-rural-america-in-wave-of-smalltown-retail-investment-5105926",
+   "title": "TJ Maxx, Ross vie for rural America in wave of small-town retail investment"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T12:11:54+00:00",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T12:01:46+00:00",
+   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T12:01:04+00:00",
+   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T12:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+   "title": "The race to build self-improving AI has an unconventional contender"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T11:22:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-wells-fargo-says-a-santa-claus-rally-is-no-crystal-ball-5105884",
    "title": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\""
@@ -776,18 +818,6 @@
    "date": "2026-12-28T07:33:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-asaka-riken-stock-surging-today-93CH-5104280",
    "title": "Why is Asaka Riken stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T06:18:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
-   "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T06:00:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
-   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.34%"
   }
  ],
  "seen": [
@@ -2192,6 +2222,16 @@
   "https://www.investing.com/news/stock-market-news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-5105857",
   "https://www.investing.com/news/stock-market-news/7-us-utility-stocks-with-high-upside-potential-heading-into-2027-93CH-5105852",
   "https://www.investing.com/news/stock-market-news/metlen-sells-155-mw-battery-storage-projects-in-germany-to-nofar-93CH-5105843",
-  "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5105835"
+  "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5105835",
+  "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+  "https://decrypt.co/?p=384816",
+  "https://decrypt.co/?p=385641",
+  "https://www.investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
+  "https://www.investing.com/news/stock-market-news/poundstretcher-files-for-administration-putting-3000-jobs-at-risk-5105934",
+  "https://www.investing.com/news/stock-market-news/tj-maxx-ross-vie-for-rural-america-in-wave-of-smalltown-retail-investment-5105926",
+  "WP-MKTW-0005395307",
+  "https://www.investing.com/news/stock-market-news/nhtsa-expands-tesla-door-handle-probe-to-37m-vehicles-5105909",
+  "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
+  "https://www.investing.com/news/stock-market-news/3-longterm-tech-stocks-to-buy-and-hold-through-ai-uncertainty-93CH-5105901"
  ]
 }
