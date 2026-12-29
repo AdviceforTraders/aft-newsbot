@@ -10,6 +10,42 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-29T16:52:31+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T16:42:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jj-moves-ahead-with-55-billion-talc-settlement-5106267",
+   "title": "J&J moves ahead with $5.5 billion talc settlement"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T16:37:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+   "title": "US House panel sets February hearing with leading AI executives"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T16:35:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5106278",
+   "title": "Why is Alphabet stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T16:35:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-ses-ai-stock-surging-today-93CH-5106277",
+   "title": "Why is SES AI stock surging today?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T16:34:37+00:00",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-29T16:00:21+00:00",
    "link": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243",
@@ -830,30 +866,6 @@
    "date": "2026-12-28T11:18:07+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-ericsson-stock-slipping-today-93CH-5104375",
    "title": "Why is Ericsson stock slipping today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T11:15:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hedge-funds-cut-us-market-exposure-while-buying-single-stocks-93CH-5104371",
-   "title": "Hedge funds cut US market exposure while buying single stocks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T11:06:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
-   "title": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T10:36:35+00:00",
-   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T10:30:00+00:00",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?"
   }
  ],
  "seen": [
@@ -2308,6 +2320,15 @@
   "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-013-5106234",
   "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-103-5106227",
   "https://www.investing.com/news/stock-market-news/why-is-universal-technical-institute-stock-rallying-today-93CH-5106210",
-  "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-sliding-today-93CH-5106208"
+  "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-sliding-today-93CH-5106208",
+  "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+  "https://decrypt.co/?p=385752",
+  "https://www.investing.com/news/stock-market-news/jj-moves-ahead-with-55-billion-talc-settlement-5106267",
+  "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+  "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5106278",
+  "https://www.investing.com/news/stock-market-news/why-is-ses-ai-stock-surging-today-93CH-5106277",
+  "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-161-5106276",
+  "WP-MKTW-0005376272",
+  "https://www.investing.com/news/stock-market-news/musk-amodei-zuckerberg-others-to-testify-before-us-house-on-ai-safety-feb-9-5106274"
  ]
 }
