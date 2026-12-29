@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T08:41:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
+   "title": "Why is Cadeler stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T08:40:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
+   "title": "Why is Jubilee Metals stock climbing today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T08:39:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
+   "title": "Why is ACG Metals stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T08:39:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
+   "title": "Why is Getech stock surging today?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T08:29:09+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T07:00:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-131-5105776",
    "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.31%"
@@ -710,18 +740,6 @@
    "date": "2026-12-28T03:12:02+00:00",
    "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-handling-of-criminal-proceeds-5104239",
    "title": "Singapore charges Megaspeed over alleged handling of criminal proceeds"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T02:29:02+00:00",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T02:30:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
-   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports"
   }
  ],
  "seen": [
@@ -2087,6 +2105,17 @@
   "https://www.investing.com/news/stock-market-news/why-is-pjbumi-stock-collapsing-today-93CH-5105768",
   "https://www.investing.com/news/stock-market-news/why-is-dominion-stock-surging-today-93CH-5105767",
   "https://www.investing.com/news/stock-market-news/why-is-shaanxi-micot-pharmaceutical-technology-stock-surging-today-93CH-5105766",
-  "https://www.investing.com/news/stock-market-news/nordex-wins-two-spanish-wind-orders-totaling-165-mw-93CH-5105765"
+  "https://www.investing.com/news/stock-market-news/nordex-wins-two-spanish-wind-orders-totaling-165-mw-93CH-5105765",
+  "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+  "https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
+  "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
+  "https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
+  "https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
+  "https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-218-million-for-pricefixing-cartel-5105797",
+  "https://www.investing.com/news/stock-market-news/why-is-nordex-stock-climbing-today-93CH-5105796",
+  "https://www.investing.com/news/stock-market-news/nissan-to-recall-over-196000-us-vehicles-over-rear-view-camera-glitch-5105793",
+  "https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
+  "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5105794",
+  "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789"
  ]
 }
