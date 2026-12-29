@@ -10,6 +10,30 @@
  "last_brief": "2026-12-28",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-29T02:15:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
+   "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T01:51:47+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
+   "title": "Standard Chartered hit by second online banking outage in Asia this month"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T01:39:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+   "title": "NEXTDC rejects Goodman, Digital Realty plan over control concerns"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T01:22:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
+   "title": "Why is Janus Electric stock tumbling today?"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-29T00:20:45+00:00",
    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2033,6 +2057,12 @@
   "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
   "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
   "https://www.investing.com/news/stock-market-news/new-bill-gates-nonprofit-received-10-billion-in-donations-in-2025-5105492",
-  "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443"
+  "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443",
+  "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
+  "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
+  "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+  "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
+  "https://www.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5105614",
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
  ]
 }
