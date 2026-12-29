@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T18:52:02+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
+   "title": "Why is Uber stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T18:48:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
+   "title": "Why is Under Armour stock gaining today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T18:43:00+00:00",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T18:42:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
+   "title": "US CDC reports 23rd measles-related death in 2026"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T18:31:02+00:00",
+   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T18:05:00+00:00",
    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
    "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027."
@@ -830,24 +860,6 @@
    "date": "2026-12-28T13:08:45+00:00",
    "link": "https://www.investing.com/news/stock-market-news/s-korea-raises-cuba-travel-alert-to-level-3-after-us-strikes-93CH-5104580",
    "title": "S. Korea raises Cuba travel alert to Level 3 after US strikes"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T13:02:24+00:00",
-   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T12:16:09+00:00",
-   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T12:16:00+00:00",
-   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "title": "U.S. strikes Cuba. Why tech stocks were already falling."
   }
  ],
  "seen": [
@@ -2323,6 +2335,15 @@
   "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-005-5106313",
   "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-007-5106312",
   "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-054-5106311",
-  "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5106310"
+  "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5106310",
+  "https://decrypt.co/?p=385758",
+  "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
+  "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
+  "WP-MKTW-0005400561",
+  "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
+  "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
+  "https://www.investing.com/news/stock-market-news/new-york-measles-cases-rise-to-511-this-year-state-health-department-says-5106373",
+  "https://www.investing.com/news/stock-market-news/citi-sees-downside-risk-to-brazil-fuel-margins-amid-low-prices-93CH-5106372",
+  "https://www.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-5106365"
  ]
 }
