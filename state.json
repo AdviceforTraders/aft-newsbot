@@ -10,6 +10,48 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-29T21:59:45+00:00",
+   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T21:36:03+00:00",
+   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T21:31:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.05%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T21:30:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-029-5106608",
+   "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.29%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T21:30:29+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
+   "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T21:30:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
+   "title": "Brazil stocks higher at close of trade; Bovespa up 0.74%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T21:25:13+00:00",
+   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-29T21:08:42+00:00",
    "link": "https://www.investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
@@ -836,36 +878,6 @@
    "date": "2026-12-28T16:22:15+00:00",
    "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
    "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T15:55:57+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837",
-   "title": "Norway stocks higher at close of trade; Oslo OBX up 0.54%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T15:55:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836",
-   "title": "Israel stocks lower at close of trade; TA 35 down 0.32%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T15:55:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835",
-   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.65%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T15:39:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
-   "title": "Conduent stock surges on $225M receivables facility deal"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T15:23:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/strategy-pauses-bitcoin-buying-repurchases-243m-of-preferred-shares-5104807",
-   "title": "Strategy pauses Bitcoin buying, repurchases $243M of preferred shares"
   }
  ],
  "seen": [
@@ -2373,6 +2385,15 @@
   "https://www.investing.com/news/stock-market-news/ai-chip-equipment-leaders-fundamentals-and-valuations-across-regions-93CH-5106464",
   "https://www.investing.com/news/stock-market-news/cxmts-fiveyear-market-impact-on-samsung-sk-hynix-and-micron-93CH-5106458",
   "https://www.investing.com/news/stock-market-news/kratos-vs-rocket-lab-how-the-two-space-stocks-compare-93CH-5106456",
-  "https://www.investing.com/news/stock-market-news/xerox-and-kodak-cyber-thesis-weighed-what-the-numbers-show-93CH-5106455"
+  "https://www.investing.com/news/stock-market-news/xerox-and-kodak-cyber-thesis-weighed-what-the-numbers-show-93CH-5106455",
+  "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+  "https://decrypt.co/?p=385765",
+  "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+  "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
+  "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-029-5106608",
+  "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
+  "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
+  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-038-5106552"
  ]
 }
