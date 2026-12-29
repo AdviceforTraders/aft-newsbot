@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-29T23:11:00+00:00",
+   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T23:02:40+00:00",
+   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "21Shares to shutter 9 US crypto ETFs in January"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T22:42:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
+   "title": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T22:39:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
+   "title": "Small-cap financials screen: Pathward leads on value and buybacks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-29T22:39:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
+   "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T22:15:40+00:00",
    "link": "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746",
    "title": "Lula names Rossano Maranh\u00e3o as Banco do Brasil CEO amid farm loan crisis"
@@ -842,48 +872,6 @@
    "date": "2026-12-28T17:24:33+00:00",
    "link": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
    "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T17:08:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899",
-   "title": "Spain stocks higher at close of trade; IBEX 35 up 0.03%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T17:08:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898",
-   "title": "Portugal stocks lower at close of trade; PSI down 0.22%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T17:06:00+00:00",
-   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T17:00:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-036-5104885",
-   "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 0.36%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T17:00:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-020-5104880",
-   "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 0.20%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T16:58:44+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-qualcomm-stock-sliding-today-93CH-5104879",
-   "title": "Why is Qualcomm stock sliding today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T16:58:01+00:00",
-   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash"
   }
  ],
  "seen": [
@@ -2403,6 +2391,11 @@
   "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-038-5106552",
   "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
   "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
-  "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746"
+  "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746",
+  "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+  "WP-MKTW-0005400605",
+  "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
+  "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
+  "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808"
  ]
 }
