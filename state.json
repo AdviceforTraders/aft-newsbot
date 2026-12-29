@@ -10,6 +10,24 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-29T22:15:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746",
+   "title": "Lula names Rossano Maranh\u00e3o as Banco do Brasil CEO amid farm loan crisis"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T22:12:43+00:00",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-29T22:09:54+00:00",
+   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-29T21:59:45+00:00",
    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -866,18 +884,6 @@
    "date": "2026-12-28T16:58:01+00:00",
    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T16:43:29+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T16:22:15+00:00",
-   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-   "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin"
   }
  ],
  "seen": [
@@ -2394,6 +2400,9 @@
   "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
   "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
   "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
-  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-038-5106552"
+  "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-038-5106552",
+  "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+  "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
+  "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746"
  ]
 }
