@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T15:12:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
+   "title": "Explainer-What we know about the hack that hit Google\u2019s AI models"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T15:11:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
+   "title": "Why is Cloudflare stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T15:10:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
+   "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.30%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T15:09:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
+   "title": "Why is Akamai Technologies stock rallying today?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T14:30:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
    "title": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement"
@@ -866,54 +890,6 @@
    "date": "2026-12-29T09:42:18+00:00",
    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Lido plans January governance vote for post-quantum staking transition"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T09:09:49+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/amper-stock-jumps-after-elinsa-wins-two-navantia-contracts-93CH-5105809",
-   "title": "Amper stock jumps after Elinsa wins two Navantia contracts"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T09:03:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/barratt-shares-extend-gains-after-michael-burry-reveals-stake-in-uk-housebuilder-5105807",
-   "title": "Barratt shares extend gains after Michael Burry reveals stake in U.K. housebuilder"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T09:01:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806",
-   "title": "Why is Entain stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T08:50:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nissan-recalls-196617-vehicles-over-rearview-camera-software-bug-93CH-5105804",
-   "title": "Nissan recalls 196,617 vehicles over rearview camera software bug"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T08:41:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
-   "title": "Why is Cadeler stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T08:40:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
-   "title": "Why is Jubilee Metals stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T08:39:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
-   "title": "Why is ACG Metals stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T08:39:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
-   "title": "Why is Getech stock surging today?"
   }
  ],
  "seen": [
@@ -2523,6 +2499,14 @@
   "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-climbing-today-93CH-5107408",
   "https://www.investing.com/news/stock-market-news/tuesday-insider-moves-top-buys-and-sells-in-us-stocks-93CH-5107407",
   "WP-MKTW-0005400678",
-  "https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391"
+  "https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391",
+  "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
+  "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
+  "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
+  "https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
+  "https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5107514",
+  "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5107510",
+  "https://www.investing.com/news/stock-market-news/why-is-blackberry-stock-surging-today-93CH-5107503"
  ]
 }
