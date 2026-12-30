@@ -10,6 +10,36 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T20:56:52+00:00",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:54:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:38:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/midcap-biotech-sector-outlook-sentiment-fundamentals-and-stock-pick-93CH-5107808",
+   "title": "Midcap biotech sector outlook: sentiment, fundamentals, and stock pick"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:37:52+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/quantum-computing-stocks-sentiment-fundamentals-and-a-relative-ranking-93CH-5107807",
+   "title": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:37:52+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ionq-valuation-and-catalysts-quantum-growth-priced-at-29x-forward-sales-93CH-5107806",
+   "title": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T20:21:00+00:00",
    "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
@@ -890,36 +920,6 @@
    "date": "2026-12-29T15:55:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-013-5106234",
    "title": "Israel stocks higher at close of trade; TA 35 up 0.13%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T15:05:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5106179",
-   "title": "Why is MP Materials stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T15:02:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-moderna-stock-rallying-today-93CH-5106174",
-   "title": "Why is Moderna stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T15:00:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-rocket-lab-stock-rallying-today-93CH-5106169",
-   "title": "Why is Rocket Lab stock rallying today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T15:00:00+00:00",
-   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T14:58:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-rallying-today-93CH-5106162",
-   "title": "Why is IREN stock rallying today?"
   }
  ],
  "seen": [
@@ -2591,6 +2591,12 @@
   "https://www.investing.com/news/stock-market-news/truckload-spot-rates-near-yearend-highs-on-linehaul-gains-susquehanna-says-93CH-5107788",
   "https://www.investing.com/news/stock-market-news/jefferies-feeling-better-heading-into-the-new-year-93CH-5107785",
   "https://www.investing.com/news/stock-market-news/why-is-vital-farms-stock-rallying-today-93CH-5107782",
-  "108579299"
+  "108579299",
+  "https://decrypt.co/?p=385846",
+  "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819",
+  "https://www.investing.com/news/stock-market-news/midcap-biotech-sector-outlook-sentiment-fundamentals-and-stock-pick-93CH-5107808",
+  "https://www.investing.com/news/stock-market-news/ionq-valuation-and-catalysts-quantum-growth-priced-at-29x-forward-sales-93CH-5107806",
+  "https://www.investing.com/news/stock-market-news/quantum-computing-stocks-sentiment-fundamentals-and-a-relative-ranking-93CH-5107807",
+  "https://www.investing.com/news/stock-market-news/precious-metals-ranked-on-2027-potential-93CH-5107805"
  ]
 }
