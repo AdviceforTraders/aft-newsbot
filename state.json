@@ -10,6 +10,48 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T17:01:02+00:00",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T16:41:00+00:00",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T16:36:58+00:00",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T16:35:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-030-5107620",
+   "title": "Poland stocks lower at close of trade; WIG30 down 0.30%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T16:34:00+00:00",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T16:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-011-5107615",
+   "title": "Denmark stocks higher at close of trade; OMX Copenhagen 20 up 0.11%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T16:21:32+00:00",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T16:04:00+00:00",
    "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
@@ -872,30 +914,6 @@
    "date": "2026-12-29T11:16:01+00:00",
    "link": "https://www.investing.com/news/stock-market-news/dmint-files-for-ipo-on-nasdaq-plans-spinoff-from-olb-group-432SI-5105853",
    "title": "DMINT files for IPO on Nasdaq, plans spin-off from OLB Group"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T11:00:20+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T11:00:00+00:00",
-   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Crypto\u2019s biggest market winners and losers of 2026"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T10:35:56+00:00",
-   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T10:24:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/telsey-visits-sporting-goods-stores-ahead-of-christmas-holiday-93CH-5105833",
-   "title": "Telsey visits sporting goods stores ahead of Christmas holiday"
   }
  ],
  "seen": [
@@ -2524,6 +2542,16 @@
   "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
   "https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
   "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5107562",
-  "WP-MKTW-0005400705"
+  "WP-MKTW-0005400705",
+  "https://decrypt.co/?p=385812",
+  "https://decrypt.co/?p=385809",
+  "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+  "WP-MKTW-0005400658",
+  "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-030-5107620",
+  "WP-MKTW-0005400967",
+  "https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-011-5107615",
+  "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5107603",
+  "https://www.investing.com/news/stock-market-news/american-commercial-jets-fly-over-cuba-en-route-to-jamaica-first-since-military-strikes-5107602",
+  "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5107601"
  ]
 }
