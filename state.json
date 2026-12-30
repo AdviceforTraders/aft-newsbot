@@ -10,6 +10,36 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-30T18:34:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T18:30:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701",
+   "title": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T18:29:11+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
+   "title": "European medtech stocks: valuation map and Smith & Nephew outlook"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T18:28:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/tyson-foods-vs-sysco-catalyst-comparison-and-valuation-signals-93CH-5107703",
+   "title": "Tyson Foods vs. Sysco: catalyst comparison and valuation signals"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T18:25:50+00:00",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-30T17:46:32+00:00",
    "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
@@ -878,48 +908,6 @@
    "date": "2026-12-29T12:44:39+00:00",
    "link": "https://www.investing.com/news/stock-market-news/which-market-sectors-carry-the-highest-macro-risk-in-2027-93CH-5105959",
    "title": "Which market sectors carry the highest macro risk in 2027?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:20:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
-   "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:13:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/poundstretcher-files-for-administration-putting-3000-jobs-at-risk-5105934",
-   "title": "Poundstretcher files for administration, putting 3,000 jobs at risk"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:12:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/tj-maxx-ross-vie-for-rural-america-in-wave-of-smalltown-retail-investment-5105926",
-   "title": "TJ Maxx, Ross vie for rural America in wave of small-town retail investment"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T12:11:54+00:00",
-   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T12:01:46+00:00",
-   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T12:01:04+00:00",
-   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-   "title": "The race to build self-improving AI has an unconventional contender"
   }
  ],
  "seen": [
@@ -2565,6 +2553,14 @@
   "https://www.investing.com/news/stock-market-news/why-is-hawaiian-electric-industries-stock-sliding-to-a-52week-low-today-93CH-5107677",
   "https://www.investing.com/news/stock-market-news/fermi-reverses-early-gains-as-analyst-warns-project-matador-is-not-derisked-5107660",
   "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
-  "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647"
+  "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
+  "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+  "WP-MKTW-0005401059",
+  "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701",
+  "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
+  "https://www.investing.com/news/stock-market-news/tyson-foods-vs-sysco-catalyst-comparison-and-valuation-signals-93CH-5107703",
+  "https://www.investing.com/news/stock-market-news/base-metals-etfs-to-watch-heading-into-2027-93CH-5107702",
+  "https://www.investing.com/news/stock-market-news/cybersecurity-etf-alternatives-as-the-sector-trades-at-overbought-levels-93CH-5107699",
+  "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691"
  ]
 }
