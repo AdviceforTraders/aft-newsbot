@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "crypto",
+   "date": "2026-12-30T17:46:32+00:00",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T17:46:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/abbott-shares-rise-4-after-cms-hikes-cologuard-plus-reimbursement-by-26-5107683",
+   "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T17:42:40+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T17:35:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-hawaiian-electric-industries-stock-sliding-to-a-52week-low-today-93CH-5107677",
+   "title": "Why is Hawaiian Electric Industries stock sliding to a 52-week low today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T17:25:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/fermi-reverses-early-gains-as-analyst-warns-project-matador-is-not-derisked-5107660",
+   "title": "Fermi reverses early gains as analyst warns Project Matador is not de-risked"
+  },
+  {
+   "cat": "crypto",
    "date": "2026-12-30T17:01:02+00:00",
    "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs"
@@ -890,30 +920,6 @@
    "date": "2026-12-29T12:00:00+00:00",
    "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
    "title": "The race to build self-improving AI has an unconventional contender"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T11:22:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-wells-fargo-says-a-santa-claus-rally-is-no-crystal-ball-5105884",
-   "title": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\""
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T11:18:29+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855",
-   "title": "Analysis-AI trade faces tougher test as investors seek winners beyond tech in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T11:18:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/soteria-battery-innovation-group-files-for-ipo-on-nyse-american-432SI-5105858",
-   "title": "Soteria Battery Innovation Group files for IPO on NYSE American"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T11:16:01+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/dmint-files-for-ipo-on-nasdaq-plans-spinoff-from-olb-group-432SI-5105853",
-   "title": "DMINT files for IPO on Nasdaq, plans spin-off from OLB Group"
   }
  ],
  "seen": [
@@ -2552,6 +2558,13 @@
   "https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-011-5107615",
   "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5107603",
   "https://www.investing.com/news/stock-market-news/american-commercial-jets-fly-over-cuba-en-route-to-jamaica-first-since-military-strikes-5107602",
-  "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5107601"
+  "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5107601",
+  "https://decrypt.co/?p=385814",
+  "https://www.investing.com/news/stock-market-news/abbott-shares-rise-4-after-cms-hikes-cologuard-plus-reimbursement-by-26-5107683",
+  "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+  "https://www.investing.com/news/stock-market-news/why-is-hawaiian-electric-industries-stock-sliding-to-a-52week-low-today-93CH-5107677",
+  "https://www.investing.com/news/stock-market-news/fermi-reverses-early-gains-as-analyst-warns-project-matador-is-not-derisked-5107660",
+  "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
+  "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647"
  ]
 }
