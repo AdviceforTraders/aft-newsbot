@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T10:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "title": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T10:03:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/after-a-140-return-a-new-list-of-aipicks-for-january-is-coming-friday-5107159",
+   "title": "After a 140% return: A new list of AI-picks for January is COMING FRIDAY"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T10:03:00+00:00",
+   "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T10:01:06+00:00",
+   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T09:35:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
    "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 0.60%"
@@ -800,12 +824,6 @@
    "date": "2026-12-29T04:34:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
    "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T04:29:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hong-kong-home-prices-fall-for-second-straight-month-93CH-5105738",
-   "title": "Hong Kong home prices fall for second straight month"
   }
  ],
  "seen": [
@@ -2370,6 +2388,10 @@
   "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147",
   "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146",
   "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
-  "https://www.investing.com/news/stock-market-news/gucci-ceo-apologizes-for-leaked-video-remarks-on-gg-marmont-5107126"
+  "https://www.investing.com/news/stock-market-news/gucci-ceo-apologizes-for-leaked-video-remarks-on-gg-marmont-5107126",
+  "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+  "WP-MKTW-0005400817",
+  "https://www.investing.com/news/stock-market-news/after-a-140-return-a-new-list-of-aipicks-for-january-is-coming-friday-5107159",
+  "WP-MKTW-0005399877"
  ]
 }
