@@ -7,8 +7,44 @@
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
- "last_brief": "2026-12-29",
+ "last_brief": "2026-12-30",
  "recent": [
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T13:07:52+00:00",
+   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T13:03:00+00:00",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T13:00:47+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
+   "title": "U.S. defense stocks slip premarket as Trump notes \u2019extremely good\u2019 Cuba talks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T12:59:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/jnj-vs-pg-dividend-comparison-and-valuation-breakdown-93CH-5107312",
+   "title": "JNJ vs PG: dividend comparison and valuation breakdown"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T12:57:06+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/three-growth-stocks-to-watch-in-2027-93CH-5107311",
+   "title": "Three growth stocks to watch in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T12:55:37+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-technical-setup-heading-into-2027-93CH-5107310",
+   "title": "Anthropic stock technical setup heading into 2027"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-30T12:30:00+00:00",
@@ -854,24 +890,6 @@
    "date": "2026-12-29T08:29:09+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T07:00:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-131-5105776",
-   "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.31%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T06:46:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/south-korea-plans-income-tax-band-changes-to-ease-cost-of-living-93CH-5105773",
-   "title": "South Korea plans income tax band changes to ease cost of living"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T06:45:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-ahnlab-stock-sliding-today-93CH-5105772",
-   "title": "Why is Ahnlab stock sliding today?"
   }
  ],
  "seen": [
@@ -2459,6 +2477,17 @@
   "WP-MKTW-0005400691",
   "WP-MKTW-0005397431",
   "https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
-  "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244"
+  "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+  "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
+  "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+  "https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
+  "https://www.investing.com/news/stock-market-news/jnj-vs-pg-dividend-comparison-and-valuation-breakdown-93CH-5107312",
+  "https://www.investing.com/news/stock-market-news/three-growth-stocks-to-watch-in-2027-93CH-5107311",
+  "https://www.investing.com/news/stock-market-news/anthropic-stock-technical-setup-heading-into-2027-93CH-5107310",
+  "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+  "https://www.investing.com/news/stock-market-news/why-is-sharonai-stock-surging-today-93CH-5107308",
+  "https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
+  "https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
+  "https://www.investing.com/news/stock-market-news/servicenow-salesforce-and-datadog-three-saas-stocks-to-watch-in-2027-93CH-5107299"
  ]
 }
