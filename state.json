@@ -11,6 +11,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T06:00:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
+   "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T05:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
+   "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T05:24:26+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088",
+   "title": "India\u2019s Vedanta group targets $50 billion revenue, $20 billion profit over next two years"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T05:07:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
    "title": "S. Korea blocks Naver\u2019s $11 bln takeover of top crypto exchange operator"
@@ -728,30 +746,6 @@
    "date": "2026-12-29T01:22:31+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
    "title": "Why is Janus Electric stock tumbling today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T00:20:45+00:00",
-   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T00:18:22+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
-   "title": "UK watchdog tells consumers not to share bank details with AI agents"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T23:48:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/new-bill-gates-nonprofit-received-10-billion-in-donations-in-2025-5105492",
-   "title": "New Bill Gates nonprofit received $10 billion in donations in 2025"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T23:36:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443",
-   "title": "US judge closes Musk, Tesla fund created through SEC settlement"
   }
  ],
  "seen": [
@@ -2287,6 +2281,9 @@
   "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
   "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
   "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-  "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087"
+  "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
+  "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
+  "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
+  "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088"
  ]
 }
