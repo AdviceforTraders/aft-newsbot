@@ -10,6 +10,36 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T07:44:17+00:00",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T07:23:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hochschild-delays-monte-do-carmo-investment-decision-to-h2-2027-5107118",
+   "title": "Hochschild delays Monte do Carmo investment decision to H2 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T07:18:15+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/reckitt-to-pay-up-to-425-million-to-settle-major-us-baby-formula-claims-5107116",
+   "title": "Reckitt to pay up to $425 million to settle major US baby formula claims"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T07:15:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/reckitt-settles-80-of-mead-johnson-nec-claims-for-425m-93CH-5107115",
+   "title": "Reckitt settles 80% of Mead Johnson NEC claims for $425M"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T07:05:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
+   "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.48%"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T06:00:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
@@ -734,18 +764,6 @@
    "date": "2026-12-29T01:51:47+00:00",
    "link": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
    "title": "Standard Chartered hit by second online banking outage in Asia this month"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T01:39:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
-   "title": "NEXTDC rejects Goodman, Digital Realty plan over control concerns"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T01:22:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
-   "title": "Why is Janus Electric stock tumbling today?"
   }
  ],
  "seen": [
@@ -2284,6 +2302,13 @@
   "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
   "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
   "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
-  "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088"
+  "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088",
+  "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+  "https://www.investing.com/news/stock-market-news/hochschild-delays-monte-do-carmo-investment-decision-to-h2-2027-5107118",
+  "https://www.investing.com/news/stock-market-news/reckitt-to-pay-up-to-425-million-to-settle-major-us-baby-formula-claims-5107116",
+  "https://www.investing.com/news/stock-market-news/reckitt-settles-80-of-mead-johnson-nec-claims-for-425m-93CH-5107115",
+  "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
+  "https://www.investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113",
+  "https://www.investing.com/news/stock-market-news/jio-financial-flags-cyber-incident-at-jio-payments-bank-unit-93CH-5107112"
  ]
 }
