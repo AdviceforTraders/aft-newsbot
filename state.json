@@ -11,6 +11,42 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T19:30:33+00:00",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T19:28:00+00:00",
+   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T19:09:45+00:00",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T19:05:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+   "title": "Cisco, Rubrik among market cap stock movers on Wednesday"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T19:01:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "title": "The VIX is at its lowest level since October \u2014 and that could spell trouble for stocks in the new year"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T18:46:04+00:00",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T18:34:00+00:00",
    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed."
@@ -878,36 +914,6 @@
    "date": "2026-12-29T13:46:45+00:00",
    "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T13:12:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
-   "title": "Factbox-Global finance industry grapples with surge in cyberattacks"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T12:51:46+00:00",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:47:37+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/which-corners-of-tech-sector-look-best-positioned-to-outperform-in-2027-93CH-5105964",
-   "title": "Which corners of tech sector look best positioned to outperform in 2027?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:45:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-001-5105960",
-   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.01%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T12:44:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/which-market-sectors-carry-the-highest-macro-risk-in-2027-93CH-5105959",
-   "title": "Which market sectors carry the highest macro risk in 2027?"
   }
  ],
  "seen": [
@@ -2561,6 +2567,15 @@
   "https://www.investing.com/news/stock-market-news/tyson-foods-vs-sysco-catalyst-comparison-and-valuation-signals-93CH-5107703",
   "https://www.investing.com/news/stock-market-news/base-metals-etfs-to-watch-heading-into-2027-93CH-5107702",
   "https://www.investing.com/news/stock-market-news/cybersecurity-etf-alternatives-as-the-sector-trades-at-overbought-levels-93CH-5107699",
-  "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691"
+  "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691",
+  "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+  "https://decrypt.co/?p=385827",
+  "108579226",
+  "WP-MKTW-0005401095",
+  "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+  "WP-MKTW-0005401088",
+  "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724",
+  "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+  "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721"
  ]
 }
