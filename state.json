@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T03:30:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
+   "title": "Amazon\u2019s low-price promise is about to go on trial"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T03:06:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+   "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI\u2019s chips - The Information"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T02:54:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI\u2019s jalape\u00f1o chips, the Information reports"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T02:42:28+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038",
+   "title": "Chinese chip designers CVA, XTX jump in Hong Kong trading debuts"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T01:57:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
    "title": "HKMA demands report from Standard Chartered after widespread outage"
@@ -746,48 +770,6 @@
    "date": "2026-12-28T21:45:59+00:00",
    "link": "https://www.investing.com/news/stock-market-news/block-nears-resolution-of-cash-app-oversight-suit-with-150m-settlement-5105236",
    "title": "Block nears resolution of Cash App oversight suit with $150M settlement"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T21:31:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.11%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T21:30:34+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-047-5105179",
-   "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.47%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T21:30:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-001-5105159",
-   "title": "Brazil stocks higher at close of trade; Bovespa up 0.01%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T21:14:45+00:00",
-   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T20:59:00+00:00",
-   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-   "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T20:56:12+00:00",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T20:48:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-pulls-hidden-scanner-from-claude-desktop-after-critics-call-it-spyware-5105064",
-   "title": "Anthropic pulls hidden scanner from Claude Desktop after critics call it \u2019spyware\u2019"
   }
  ],
  "seen": [
@@ -2315,6 +2297,10 @@
   "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
   "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
   "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
-  "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007"
+  "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+  "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
+  "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+  "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+  "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038"
  ]
 }
