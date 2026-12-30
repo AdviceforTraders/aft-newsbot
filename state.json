@@ -11,6 +11,42 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T20:21:00+00:00",
+   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "title": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+   "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:11:00+00:00",
+   "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T20:05:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/truckload-spot-rates-near-yearend-highs-on-linehaul-gains-susquehanna-says-93CH-5107788",
+   "title": "Truckload spot rates near year-end highs on linehaul gains Susquehanna says"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T20:04:25+00:00",
+   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T19:38:27+00:00",
+   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T19:30:33+00:00",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
@@ -884,36 +920,6 @@
    "date": "2026-12-29T14:58:30+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-rallying-today-93CH-5106162",
    "title": "Why is IREN stock rallying today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T14:24:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
-   "title": "Rigetti stock rises after 108-qubit quantum system installed in India"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T14:10:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
-   "title": "Why is Lifezone Metals stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T14:02:10+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087",
-   "title": "Monday insider buys and sells: value plays and profit-taking"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T13:59:15+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/lifezone-metals-stock-rises-on-831m-kabanga-nickel-stake-sale-5106075",
-   "title": "Lifezone Metals stock rises on $831M Kabanga Nickel stake sale"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T13:46:45+00:00",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card"
   }
  ],
  "seen": [
@@ -2576,6 +2582,15 @@
   "WP-MKTW-0005401088",
   "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724",
   "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
-  "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721"
+  "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721",
+  "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
+  "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+  "WP-MKTW-0005401232",
+  "WP-MKTW-0005327209",
+  "WP-MKTW-0005401031",
+  "https://www.investing.com/news/stock-market-news/truckload-spot-rates-near-yearend-highs-on-linehaul-gains-susquehanna-says-93CH-5107788",
+  "https://www.investing.com/news/stock-market-news/jefferies-feeling-better-heading-into-the-new-year-93CH-5107785",
+  "https://www.investing.com/news/stock-market-news/why-is-vital-farms-stock-rallying-today-93CH-5107782",
+  "108579299"
  ]
 }
