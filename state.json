@@ -10,6 +10,42 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T11:01:03+00:00",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T11:00:00+00:00",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T10:30:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
+   "title": "Ford names new China president to accelerate transformation"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T10:30:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+   "title": "India stocks lower at close of trade; Nifty 50 down 0.51%"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T10:25:56+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T09:44:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155",
+   "title": "Will the Santa Claus rally show up for Wall Street this year?"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T10:15:00+00:00",
    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
@@ -800,30 +836,6 @@
    "date": "2026-12-29T05:30:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-057-5105744",
    "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T04:57:30+00:00",
-   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T04:41:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741",
-   "title": "Why is CXMT stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T04:38:06+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740",
-   "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T04:34:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
-   "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist"
   }
  ],
  "seen": [
@@ -2392,6 +2404,12 @@
   "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
   "WP-MKTW-0005400817",
   "https://www.investing.com/news/stock-market-news/after-a-140-return-a-new-list-of-aipicks-for-january-is-coming-friday-5107159",
-  "WP-MKTW-0005399877"
+  "WP-MKTW-0005399877",
+  "https://decrypt.co/?p=385785",
+  "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+  "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+  "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
+  "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+  "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155"
  ]
 }
