@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T09:35:03+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
+   "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 0.60%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T09:31:14+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T09:24:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/turkey-says-its-russian-s400-defence-systems-have-left-the-country-5107142",
+   "title": "Turkey says its Russian S-400 defence systems have left the country"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T09:06:38+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+   "title": "Kering shares fall as company seeks to stem damage after CEO describes clients as \u2019crazies\u2019"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T08:34:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-rs-stock-plunging-today-93CH-5107141",
    "title": "Why is RS stock plunging today?"
@@ -2337,6 +2361,15 @@
   "https://www.investing.com/news/stock-market-news/samsung-sdi-to-take-full-control-of-us-battery-venture-with-stellantis-5107130",
   "https://www.investing.com/news/stock-market-news/orron-energy-stock-jumps-after-capex-guidance-hike-on-4-gw-german-grid-deal-5107135",
   "https://www.investing.com/news/stock-market-news/kia-to-recall-about-93000-us-vehicles-over-instrument-panel-display-failure-5107134",
-  "https://www.investing.com/news/stock-market-news/saipem-stock-edges-higher-after-3b-epci-contract-win-in-africa-93CH-5107132"
+  "https://www.investing.com/news/stock-market-news/saipem-stock-edges-higher-after-3b-epci-contract-win-in-africa-93CH-5107132",
+  "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
+  "https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
+  "https://www.investing.com/news/stock-market-news/turkey-says-its-russian-s400-defence-systems-have-left-the-country-5107142",
+  "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+  "https://www.investing.com/news/stock-market-news/why-is-reckitt-benckiser-stock-rallying-today-93CH-5107148",
+  "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147",
+  "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146",
+  "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
+  "https://www.investing.com/news/stock-market-news/gucci-ceo-apologizes-for-leaked-video-remarks-on-gg-marmont-5107126"
  ]
 }
