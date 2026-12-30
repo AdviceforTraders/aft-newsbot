@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T00:05:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-29T23:11:00+00:00",
    "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
    "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech."
@@ -830,24 +836,6 @@
    "date": "2026-12-28T18:56:30+00:00",
    "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T18:39:09+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
-   "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T18:24:45+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
-   "title": "US FDA ends all COVID-19 medical device emergency use authorizations"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T18:13:00+00:00",
-   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-   "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade"
   }
  ],
  "seen": [
@@ -2372,6 +2360,7 @@
   "WP-MKTW-0005400605",
   "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
   "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
-  "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808"
+  "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
  ]
 }
