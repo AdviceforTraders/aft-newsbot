@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-30T01:57:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+   "title": "HKMA demands report from Standard Chartered after widespread outage"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T01:54:18+00:00",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-30T00:05:00+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
    "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
@@ -776,24 +788,6 @@
    "date": "2026-12-28T20:48:43+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-pulls-hidden-scanner-from-claude-desktop-after-critics-call-it-spyware-5105064",
    "title": "Anthropic pulls hidden scanner from Claude Desktop after critics call it \u2019spyware\u2019"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T20:29:52+00:00",
-   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T20:12:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
-   "title": "China\u2019s JD in talks to buy minority stake in Brazil\u2019s Magazine Luiza, Valor reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T19:59:09+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021",
-   "title": "U.S. strikes military targets in Havana amid hemispheric push, Jefferies comments"
   }
  ],
  "seen": [
@@ -2319,6 +2313,8 @@
   "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
   "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
   "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+  "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
+  "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007"
  ]
 }
