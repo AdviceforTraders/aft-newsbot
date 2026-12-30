@@ -10,6 +10,36 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-30T11:47:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming."
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T11:44:23+00:00",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T11:35:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/susquehanna-flags-iwm-puts-smh-call-opportunities-into-2027-93CH-5107232",
+   "title": "Susquehanna flags IWM puts, SMH call opportunities into 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T11:31:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/whats-next-for-markets-analyst-shares-his-outlook-for-stocks-forex-gold-5107228",
+   "title": "What\u2019s next for markets? Analyst shares his outlook for stocks, forex, gold"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T11:13:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
+   "title": "Musk\u2019s Tesla set to end delivery slump as Europe gains offset China, US declines"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-30T11:01:03+00:00",
    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
@@ -830,12 +860,6 @@
    "date": "2026-12-29T06:00:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-243-5105746",
    "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.43%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T05:30:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-057-5105744",
-   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%"
   }
  ],
  "seen": [
@@ -2410,6 +2434,11 @@
   "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
   "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
   "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
-  "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155"
+  "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155",
+  "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+  "WP-MKTW-0005400898",
+  "https://www.investing.com/news/stock-market-news/susquehanna-flags-iwm-puts-smh-call-opportunities-into-2027-93CH-5107232",
+  "https://www.investing.com/news/stock-market-news/whats-next-for-markets-analyst-shares-his-outlook-for-stocks-forex-gold-5107228",
+  "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188"
  ]
 }
