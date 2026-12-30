@@ -10,6 +10,24 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T23:26:58+00:00",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T23:13:14+00:00",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T23:00:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/apollos-rowan-black-relinquish-board-nomination-rights-5108258",
+   "title": "Apollo\u2019s Rowan, Black relinquish board nomination rights"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T22:54:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
@@ -890,36 +908,6 @@
    "date": "2026-12-29T18:05:00+00:00",
    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
    "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T17:52:00+00:00",
-   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-   "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T17:48:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-5106346",
-   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T17:41:49+00:00",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T17:30:20+00:00",
-   "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T17:26:00+00:00",
-   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off."
   }
  ],
  "seen": [
@@ -2610,6 +2598,9 @@
   "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
   "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
   "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
-  "WP-MKTW-0005400570"
+  "WP-MKTW-0005400570",
+  "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+  "108578983",
+  "https://www.investing.com/news/stock-market-news/apollos-rowan-black-relinquish-board-nomination-rights-5108258"
  ]
 }
