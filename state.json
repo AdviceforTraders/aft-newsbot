@@ -10,6 +10,24 @@
  "last_brief": "2026-12-29",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-30T03:58:16+00:00",
+   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T03:48:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+   "title": "South Korea blocks Naver\u2019s $11 billion takeover of crypto exchange operator"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T03:36:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
+   "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-30T03:30:59+00:00",
    "link": "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
@@ -746,30 +764,6 @@
    "date": "2026-12-28T22:39:37+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-climbing-today-93CH-5105354",
    "title": "Why is IONQ stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T22:32:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
-   "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T22:32:32+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
-   "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-28T22:12:01+00:00",
-   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-28T21:45:59+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/block-nears-resolution-of-cash-app-oversight-suit-with-150m-settlement-5105236",
-   "title": "Block nears resolution of Cash App oversight suit with $150M settlement"
   }
  ],
  "seen": [
@@ -2301,6 +2295,9 @@
   "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
   "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
   "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
-  "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038"
+  "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038",
+  "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+  "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+  "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080"
  ]
 }
