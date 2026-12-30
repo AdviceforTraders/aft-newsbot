@@ -10,6 +10,36 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-30T14:30:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
+   "title": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T14:28:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
+   "title": "Pharma sector to expand AI use in clinical trials despite modest gains: Globaldata"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T14:24:57+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+   "title": "Banks tighten cyber defences amid wave of year-end attacks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-30T14:12:43+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
+   "title": "NRG Energy shares rise on 1.2 GW Texas gas plant deal for AI hyperscaler"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-30T13:48:57+00:00",
+   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-30T13:07:52+00:00",
    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -884,12 +914,6 @@
    "date": "2026-12-29T08:39:06+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
    "title": "Why is Getech stock surging today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T08:29:09+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
   }
  ],
  "seen": [
@@ -2488,6 +2512,17 @@
   "https://www.investing.com/news/stock-market-news/why-is-sharonai-stock-surging-today-93CH-5107308",
   "https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
   "https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
-  "https://www.investing.com/news/stock-market-news/servicenow-salesforce-and-datadog-three-saas-stocks-to-watch-in-2027-93CH-5107299"
+  "https://www.investing.com/news/stock-market-news/servicenow-salesforce-and-datadog-three-saas-stocks-to-watch-in-2027-93CH-5107299",
+  "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+  "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
+  "https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
+  "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+  "https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
+  "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
+  "https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
+  "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-climbing-today-93CH-5107408",
+  "https://www.investing.com/news/stock-market-news/tuesday-insider-moves-top-buys-and-sells-in-us-stocks-93CH-5107407",
+  "WP-MKTW-0005400678",
+  "https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391"
  ]
 }
