@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T01:38:29+00:00",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "title": "China's factory activity contracts for a third straight month"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T00:45:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397",
+   "title": "Woolworths says recent cyberattacks hit sales by $647 mln"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T00:32:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
    "title": "U.S. stock futures steady after Wall Street\u2019s third straight decline"
@@ -854,42 +866,6 @@
    "date": "2026-12-29T20:08:10+00:00",
    "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T19:50:09+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
-   "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T19:41:00+00:00",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "title": "Dow and S&P 500 are on track for their first \u2018death crosses\u2019 since April 2025"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T19:16:27+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-2326m-for-pricefixing-cartel-93CH-5106407",
-   "title": "Italy fines cable makers $232.6M for price-fixing cartel"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T19:16:03+00:00",
-   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T19:07:10+00:00",
-   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T19:06:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
-   "title": "Micron, Arm among market cap stock movers on Tuesday"
   }
  ],
  "seen": [
@@ -2586,6 +2562,8 @@
   "https://www.investing.com/news/stock-market-news/apollos-rowan-black-relinquish-board-nomination-rights-5108258",
   "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
   "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
-  "WP-MKTW-0005401027"
+  "WP-MKTW-0005401027",
+  "108579396",
+  "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397"
  ]
 }
