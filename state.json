@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T16:06:20+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+   "title": "Some loyal Gucci customers shun brand as company stands by CEO"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-31T16:01:03+00:00",
+   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T16:00:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
+   "title": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T16:00:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
+   "title": "Israel stocks lower at close of trade; TA 35 down 0.80%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T15:59:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913",
+   "title": "Why is Bullish stock rallying today?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T15:43:00+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5108893",
    "title": "Why is CoreWeave stock sliding today?"
@@ -842,48 +872,6 @@
    "date": "2026-12-30T11:00:00+00:00",
    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Three ways crypto could deepen its ties with Wall Street in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T10:30:31+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
-   "title": "Ford names new China president to accelerate transformation"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T10:30:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
-   "title": "India stocks lower at close of trade; Nifty 50 down 0.51%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T10:25:56+00:00",
-   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T10:15:00+00:00",
-   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "title": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T10:03:17+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/after-a-140-return-a-new-list-of-aipicks-for-january-is-coming-friday-5107159",
-   "title": "After a 140% return: A new list of AI-picks for January is COMING FRIDAY"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T10:03:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
-   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T10:01:06+00:00",
-   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bittensor stops producing blocks amid suspected crypto exploit"
   }
  ],
  "seen": [
@@ -2674,6 +2662,15 @@
   "WP-MKTW-0005401299",
   "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-sliding-today-93CH-5108856",
   "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-sliding-today-93CH-5108853",
-  "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-sliding-today-93CH-5108836"
+  "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-sliding-today-93CH-5108836",
+  "https://decrypt.co/?p=385788",
+  "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+  "https://www.investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
+  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
+  "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913",
+  "https://www.investing.com/news/stock-market-news/why-is-hyperliquid-strategies-stock-rallying-today-93CH-5108909",
+  "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-012-5108906",
+  "https://www.investing.com/news/stock-market-news/bp-and-conocophillips-to-rejoin-us-west-coast-oil-lobby-group-5108905",
+  "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-sliding-today-93CH-5108898"
  ]
 }
