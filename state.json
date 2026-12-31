@@ -10,6 +10,18 @@
  "last_brief": "2026-12-31",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-31T18:43:00+00:00",
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T18:16:00+00:00",
+   "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+   "title": "How the stock market has been transformed heading into 2027"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-31T18:01:03+00:00",
    "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -848,30 +860,6 @@
    "date": "2026-12-30T12:57:06+00:00",
    "link": "https://www.investing.com/news/stock-market-news/three-growth-stocks-to-watch-in-2027-93CH-5107311",
    "title": "Three growth stocks to watch in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T12:55:37+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-technical-setup-heading-into-2027-93CH-5107310",
-   "title": "Anthropic stock technical setup heading into 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T12:30:00+00:00",
-   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T12:22:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
-   "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T12:22:07+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
-   "title": "4 cybersecurity stocks to buy in the sector\u2019s new golden age"
   }
  ],
  "seen": [
@@ -2679,6 +2667,8 @@
   "https://decrypt.co/?p=385830",
   "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
   "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
-  "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996"
+  "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+  "WP-MKTW-0005401522",
+  "WP-MKTW-0005401501"
  ]
 }
