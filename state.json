@@ -7,8 +7,44 @@
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
- "last_brief": "2026-12-30",
+ "last_brief": "2026-12-31",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:59:52+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/gm-vs-ford-vs-stellantis-ranking-the-best-hold-through-2027-93CH-5108716",
+   "title": "GM vs Ford vs Stellantis: ranking the best hold through 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:58:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715",
+   "title": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:58:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+   "title": "Canada futures flat on New Year\u2019s Eve, caps 11.4% annual gain"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:56:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/boeing-vs-airbus-valuation-risks-and-2027-outlook-compared-93CH-5108711",
+   "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-31T12:40:29+00:00",
+   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-31T12:30:00+00:00",
+   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock"
+  },
   {
    "cat": "stocks",
    "date": "2026-12-31T12:06:16+00:00",
@@ -854,12 +890,6 @@
    "date": "2026-12-30T07:15:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/reckitt-settles-80-of-mead-johnson-nec-claims-for-425m-93CH-5107115",
    "title": "Reckitt settles 80% of Mead Johnson NEC claims for $425M"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T07:05:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
-   "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.48%"
   }
  ],
  "seen": [
@@ -2613,6 +2643,21 @@
   "https://www.investing.com/news/stock-market-news/analyst-data-reveals-wall-streets-top-consensus-chip-stock-buys-for-2027-93CH-5108664",
   "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652",
   "https://www.investing.com/news/stock-market-news/these-market-sectors-are-positioned-to-outperform-in-early-2027-93CH-5108649",
-  "WP-MKTW-0005401466"
+  "WP-MKTW-0005401466",
+  "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+  "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+  "https://www.investing.com/news/stock-market-news/gm-vs-ford-vs-stellantis-ranking-the-best-hold-through-2027-93CH-5108716",
+  "https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715",
+  "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+  "https://www.investing.com/news/stock-market-news/boeing-vs-airbus-valuation-risks-and-2027-outlook-compared-93CH-5108711",
+  "https://www.investing.com/news/stock-market-news/gucciowner-kering-discarded-157000-bags-shoes-worth-tens-of-millions-in-2025-5108701",
+  "https://www.investing.com/news/stock-market-news/dividend-safety-check-pep-kmb-and-wec-for-a-2027-income-portfolio-93CH-5108706",
+  "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703",
+  "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-rallying-on-new-years-eve-93CH-5108699",
+  "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-surging-on-new-years-eve-93CH-5108698",
+  "WP-MKTW-0005401135",
+  "WP-MKTW-0005401375",
+  "WP-MKTW-0005400963",
+  "https://www.investing.com/news/stock-market-news/us-industrials-stocks-most-favored-by-analyst-consensus-heading-into-2027-93CH-5108688"
  ]
 }
