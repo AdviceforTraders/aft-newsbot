@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T08:32:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+   "title": "FTSE 100 today: Stocks eye sixth yearly gain as miners rally on copper surge"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T08:22:12+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
+   "title": "European shares ease on New Year\u2019s eve; cap 12% annual rally"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T08:18:56+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
+   "title": "European stocks muted in year-end trade; set for yearly gain"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T08:12:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
+   "title": "Factbox-What do Trump\u2019s new copper tariffs cover and who supplies the US?"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T07:18:55+00:00",
    "link": "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
    "title": "Syncona secures \u00a375 mln revolving credit facility with Metro Bank"
@@ -788,24 +812,6 @@
    "date": "2026-12-30T02:54:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
    "title": "Oracle borrowing up to $16 billion to buy OpenAI\u2019s jalape\u00f1o chips, the Information reports"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T02:42:28+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038",
-   "title": "Chinese chip designers CVA, XTX jump in Hong Kong trading debuts"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T01:57:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
-   "title": "HKMA demands report from Standard Chartered after widespread outage"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T01:54:18+00:00",
-   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
   }
  ],
  "seen": [
@@ -2519,6 +2525,11 @@
   "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
   "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
   "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
-  "https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471"
+  "https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471",
+  "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+  "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
+  "https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
+  "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
+  "https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500"
  ]
 }
