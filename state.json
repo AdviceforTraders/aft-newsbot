@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T15:43:00+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5108893",
+   "title": "Why is CoreWeave stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T15:37:00+00:00",
+   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+   "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There\u2019s good news and bad news."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T15:34:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/general-electric-and-microstrategy-among-market-cap-stock-movers-on-thursday-93CH-5108887",
+   "title": "General Electric and MicroStrategy among market cap stock movers on Thursday"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T15:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-213-5108885",
+   "title": "Turkey stocks higher at close of trade; BIST 100 up 2.13%"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T14:42:46+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-sliding-today-93CH-5108827",
    "title": "Why is Applovin stock sliding today?"
@@ -839,12 +863,6 @@
   },
   {
    "cat": "stocks",
-   "date": "2026-12-30T09:44:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155",
-   "title": "Will the Santa Claus rally show up for Wall Street this year?"
-  },
-  {
-   "cat": "stocks",
    "date": "2026-12-30T10:15:00+00:00",
    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
    "title": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?"
@@ -866,30 +884,6 @@
    "date": "2026-12-30T10:01:06+00:00",
    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Bittensor stops producing blocks amid suspected crypto exploit"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T09:35:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
-   "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 0.60%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T09:31:14+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
-   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T09:24:20+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/turkey-says-its-russian-s400-defence-systems-have-left-the-country-5107142",
-   "title": "Turkey says its Russian S-400 defence systems have left the country"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T09:06:38+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
-   "title": "Kering shares fall as company seeks to stem damage after CEO describes clients as \u2019crazies\u2019"
   }
  ],
  "seen": [
@@ -2670,6 +2664,16 @@
   "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5108824",
   "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5108820",
   "https://www.investing.com/news/stock-market-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite-5108816",
-  "https://www.investing.com/news/stock-market-news/wedbush-sees-ma-driving-cybersecurity-as-ai-breach-reports-rise-93CH-5108811"
+  "https://www.investing.com/news/stock-market-news/wedbush-sees-ma-driving-cybersecurity-as-ai-breach-reports-rise-93CH-5108811",
+  "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5108893",
+  "WP-MKTW-0005400657",
+  "https://www.investing.com/news/stock-market-news/general-electric-and-microstrategy-among-market-cap-stock-movers-on-thursday-93CH-5108887",
+  "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-213-5108885",
+  "https://www.investing.com/news/stock-market-news/kroger-sends-workers-talking-points-amid-media-government-criticismmemo-5108874",
+  "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-023-5108872",
+  "WP-MKTW-0005401299",
+  "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-sliding-today-93CH-5108856",
+  "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-sliding-today-93CH-5108853",
+  "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-sliding-today-93CH-5108836"
  ]
 }
