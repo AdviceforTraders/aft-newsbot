@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T09:24:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+   "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T09:06:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-freeportmcmoran-stock-surging-today-93CH-5108536",
+   "title": "Why is Freeport-McMoRan stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T09:06:13+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-southern-copper-stock-surging-today-93CH-5108535",
+   "title": "Why is Southern Copper stock surging today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T09:05:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534",
+   "title": "Why is Teck Resources Class B stock surging today?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-31T08:38:29+00:00",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T08:32:09+00:00",
    "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
    "title": "FTSE 100 today: Stocks eye sixth yearly gain as miners rally on copper surge"
@@ -788,30 +818,6 @@
    "date": "2026-12-30T03:48:36+00:00",
    "link": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
    "title": "South Korea blocks Naver\u2019s $11 billion takeover of crypto exchange operator"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T03:36:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-   "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T03:30:59+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
-   "title": "Amazon\u2019s low-price promise is about to go on trial"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T03:06:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
-   "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI\u2019s chips - The Information"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T02:54:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
-   "title": "Oracle borrowing up to $16 billion to buy OpenAI\u2019s jalape\u00f1o chips, the Information reports"
   }
  ],
  "seen": [
@@ -2530,6 +2536,16 @@
   "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
   "https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
   "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
-  "https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500"
+  "https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
+  "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+  "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+  "https://www.investing.com/news/stock-market-news/why-is-freeportmcmoran-stock-surging-today-93CH-5108536",
+  "https://www.investing.com/news/stock-market-news/why-is-southern-copper-stock-surging-today-93CH-5108535",
+  "https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534",
+  "https://www.investing.com/news/stock-market-news/why-is-hudbay-minerals-stock-surging-today-93CH-5108533",
+  "https://www.investing.com/news/stock-market-news/brunello-cucinelli-hit-by-ransom-demand-after-cyberattack-5108531",
+  "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528",
+  "https://www.investing.com/news/stock-market-news/why-is-anglo-american-stock-rallying-today-93CH-5108527",
+  "https://www.investing.com/news/stock-market-news/why-is-fresnillo-stock-gaining-today-93CH-5108526"
  ]
 }
