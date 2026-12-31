@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T21:30:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T21:30:31+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+   "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T21:30:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
+   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T21:25:05+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
+   "title": "Colombia stocks lower at close of trade; COLCAP unchanged"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T20:35:00+00:00",
    "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
    "title": "Nvidia\u2019s stock is having its worst year since 2022 \u2014 why analysts are betting on a big 2027 comeback"
@@ -830,30 +854,6 @@
    "date": "2026-12-30T15:54:28+00:00",
    "link": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
    "title": "SpaceX shares fall after report it used Anthropic\u2019s AI to train Grok"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T15:12:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
-   "title": "Explainer-What we know about the hack that hit Google\u2019s AI models"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T15:11:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
-   "title": "Why is Cloudflare stock surging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T15:10:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
-   "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.30%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T15:09:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
-   "title": "Why is Akamai Technologies stock rallying today?"
   }
  ],
  "seen": [
@@ -2679,6 +2679,13 @@
   "https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042",
   "https://www.investing.com/news/stock-market-news/how-the-mag-7-became-the-lag-7-in-2026-5109039",
   "WP-MKTW-0005401316",
-  "https://www.investing.com/news/stock-market-news/faa-signs-new-tech-deal-with-air-space-intelligence-5109058"
+  "https://www.investing.com/news/stock-market-news/faa-signs-new-tech-deal-with-air-space-intelligence-5109058",
+  "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+  "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+  "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
+  "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
+  "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
+  "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
+  "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
  ]
 }
