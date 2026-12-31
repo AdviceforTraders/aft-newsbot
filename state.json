@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T07:18:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
+   "title": "Syncona secures \u00a375 mln revolving credit facility with Metro Bank"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T06:35:27+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471",
+   "title": "Cancellation threat hangs over offshore wind schemes in Europe - report"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T06:18:44+00:00",
    "link": "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
    "title": "Analysis-Asian financial firms sacrifice speed, efficiency as cyber threats mount"
@@ -2505,6 +2517,8 @@
   "WP-MKTW-0005400966",
   "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
   "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
-  "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
+  "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+  "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
+  "https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471"
  ]
 }
