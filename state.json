@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T22:36:21+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+   "title": "New York sued over children\u2019s online safety law"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T22:29:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+   "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T21:30:59+00:00",
    "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
    "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%"
@@ -782,42 +794,6 @@
    "date": "2026-12-30T17:25:49+00:00",
    "link": "https://www.investing.com/news/stock-market-news/fermi-reverses-early-gains-as-analyst-warns-project-matador-is-not-derisked-5107660",
    "title": "Fermi reverses early gains as analyst warns Project Matador is not de-risked"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T17:01:02+00:00",
-   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T16:41:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one."
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T16:36:58+00:00",
-   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T16:35:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-030-5107620",
-   "title": "Poland stocks lower at close of trade; WIG30 down 0.30%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T16:34:00+00:00",
-   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027."
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T16:30:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-011-5107615",
-   "title": "Denmark stocks higher at close of trade; OMX Copenhagen 20 up 0.11%"
   }
  ],
  "seen": [
@@ -2650,6 +2626,8 @@
   "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
   "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
   "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
-  "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+  "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+  "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+  "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407"
  ]
 }
