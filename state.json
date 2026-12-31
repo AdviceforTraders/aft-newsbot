@@ -10,6 +10,30 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-31T10:56:30+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
+   "title": "Citi\u2019s 2027 U.S. equity strategy outlook: Where macro meets micro"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T10:42:18+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
+   "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T10:41:09+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/carlyle-fm-launch-435-million-bid-to-take-gpi-private-93CH-5108586",
+   "title": "Carlyle, FM launch \u20ac435 million bid to take GPI private"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T10:36:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+   "title": "Copper miners rise as Trump announces tariffs on refined copper imports"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-31T10:25:50+00:00",
    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -824,18 +848,6 @@
    "date": "2026-12-30T05:30:04+00:00",
    "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
    "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T05:24:26+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088",
-   "title": "India\u2019s Vedanta group targets $50 billion revenue, $20 billion profit over next two years"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T05:07:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
-   "title": "S. Korea blocks Naver\u2019s $11 bln takeover of top crypto exchange operator"
   }
  ],
  "seen": [
@@ -2575,6 +2587,11 @@
   "https://www.investing.com/news/stock-market-news/why-is-okta-stock-rallying-today-93CH-5108542",
   "https://www.investing.com/news/stock-market-news/why-is-crowdstrike-stock-rallying-today-93CH-5108541",
   "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-  "https://www.investing.com/news/stock-market-news/why-is-teck-resources-stock-surging-today-93CH-5108539"
+  "https://www.investing.com/news/stock-market-news/why-is-teck-resources-stock-surging-today-93CH-5108539",
+  "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
+  "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
+  "https://www.investing.com/news/stock-market-news/carlyle-fm-launch-435-million-bid-to-take-gpi-private-93CH-5108586",
+  "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+  "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-072-5108572"
  ]
 }
