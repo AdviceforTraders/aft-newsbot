@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T12:06:16+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681",
+   "title": "Trump signs US aviation safety bill after fatal air collision"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:04:55+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/these-healthcare-stocks-are-wall-streets-top-consensus-buys-for-2027-93CH-5108680",
+   "title": "These healthcare stocks are Wall Street\u2019s top consensus buys for 2027"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:00:23+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
+   "title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T12:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+   "title": "Why Elon Musk\u2019s $1 trillion target for SpaceX revenue in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T10:56:30+00:00",
    "link": "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
    "title": "Citi\u2019s 2027 U.S. equity strategy outlook: Where macro meets micro"
@@ -836,18 +860,6 @@
    "date": "2026-12-30T07:05:03+00:00",
    "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
    "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.48%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T06:00:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
-   "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T05:30:04+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
-   "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%"
   }
  ],
  "seen": [
@@ -2592,6 +2604,15 @@
   "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
   "https://www.investing.com/news/stock-market-news/carlyle-fm-launch-435-million-bid-to-take-gpi-private-93CH-5108586",
   "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-  "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-072-5108572"
+  "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-072-5108572",
+  "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681",
+  "https://www.investing.com/news/stock-market-news/these-healthcare-stocks-are-wall-streets-top-consensus-buys-for-2027-93CH-5108680",
+  "https://www.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
+  "WP-MKTW-0005400740",
+  "https://www.investing.com/news/stock-market-news/bmo-capital-comments-on-trump-administration-copper-tariffs-and-price-surge-93CH-5108668",
+  "https://www.investing.com/news/stock-market-news/analyst-data-reveals-wall-streets-top-consensus-chip-stock-buys-for-2027-93CH-5108664",
+  "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652",
+  "https://www.investing.com/news/stock-market-news/these-market-sectors-are-positioned-to-outperform-in-early-2027-93CH-5108649",
+  "WP-MKTW-0005401466"
  ]
 }
