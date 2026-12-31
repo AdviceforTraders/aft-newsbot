@@ -11,6 +11,36 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T02:24:33+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
+   "title": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T02:18:24+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424",
+   "title": "China state investment firms pledge to help stabilise stock market"
+  },
+  {
+   "cat": "crypto",
+   "date": "2026-12-31T02:14:05+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T02:13:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419",
+   "title": "U.S. judge rejects Google, Meta, TikTok challenge to California youth law"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T01:45:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
+   "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T01:38:29+00:00",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "title": "China's factory activity contracts for a third straight month"
@@ -836,36 +866,6 @@
    "date": "2026-12-29T20:52:10+00:00",
    "link": "https://www.investing.com/news/stock-market-news/cinemark-vs-amc-outlook-and-fundamentals-for-movie-theater-stocks-93CH-5106471",
    "title": "Cinemark vs. AMC: outlook and fundamentals for movie theater stocks"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T20:35:54+00:00",
-   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Ethereum to pause attester slashing amid AI security concerns"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T20:34:57+00:00",
-   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-   "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T20:34:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
-   "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T20:24:21+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
-   "title": "US judge blocks Kalshi, Coinnbase stock perpetuals"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T20:08:10+00:00",
-   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets"
   }
  ],
  "seen": [
@@ -2564,6 +2564,11 @@
   "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
   "WP-MKTW-0005401027",
   "108579396",
-  "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397"
+  "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397",
+  "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+  "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
+  "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424",
+  "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419",
+  "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408"
  ]
 }
