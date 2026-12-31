@@ -10,6 +10,24 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2026-12-31T06:18:44+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
+   "title": "Analysis-Asian financial firms sacrifice speed, efficiency as cyber threats mount"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T06:00:04+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.60%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T05:32:50+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+   "title": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices"
+  },
+  {
    "cat": "crypto",
    "date": "2026-12-31T05:09:07+00:00",
    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -776,12 +794,6 @@
    "date": "2026-12-30T01:54:18+00:00",
    "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T00:05:00+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
   }
  ],
  "seen": [
@@ -2490,6 +2502,9 @@
   "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
   "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
   "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
-  "WP-MKTW-0005400966"
+  "WP-MKTW-0005400966",
+  "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
+  "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+  "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
  ]
 }
