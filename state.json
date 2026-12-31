@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T14:42:46+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-sliding-today-93CH-5108827",
+   "title": "Why is Applovin stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T14:40:58+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5108824",
+   "title": "Why is Anthropic stock sliding today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T14:39:13+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5108820",
+   "title": "Why is Circle Internet stock rallying today?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T14:36:35+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite-5108816",
+   "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes sap appetite"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T14:01:29+00:00",
    "link": "https://www.investing.com/news/stock-market-news/wednesdays-top-insider-buys-and-sells-kymera-airbnb-crowdstrike-93CH-5108764",
    "title": "Wednesday\u2019s top insider buys and sells: Kymera, Airbnb, CrowdStrike"
@@ -866,36 +890,6 @@
    "date": "2026-12-30T09:06:38+00:00",
    "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
    "title": "Kering shares fall as company seeks to stem damage after CEO describes clients as \u2019crazies\u2019"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T08:34:03+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-rs-stock-plunging-today-93CH-5107141",
-   "title": "Why is RS stock plunging today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T08:33:43+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-saipem-stock-climbing-today-93CH-5107140",
-   "title": "Why is Saipem stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T08:33:25+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-climbing-today-93CH-5107139",
-   "title": "Why is Stellantis stock climbing today?"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T08:25:39+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/rs-group-flags-cyber-incident-hitting-emea-and-asia-pacific-ops-5107119",
-   "title": "RS Group flags cyber incident hitting EMEA and Asia Pacific ops; shares tumble"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T08:09:35+00:00",
-   "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "What EU crypto users need to know about the Jan. 1 tax deadline"
   }
  ],
  "seen": [
@@ -2671,6 +2665,11 @@
   "https://www.investing.com/news/stock-market-news/jefferies-on-copper-tariffs-bottom-line-buy-fcx-93CH-5108750",
   "WP-MKTW-0005401201",
   "WP-MKTW-0005401398",
-  "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724"
+  "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724",
+  "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-sliding-today-93CH-5108827",
+  "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5108824",
+  "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5108820",
+  "https://www.investing.com/news/stock-market-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite-5108816",
+  "https://www.investing.com/news/stock-market-news/wedbush-sees-ma-driving-cybersecurity-as-ai-breach-reports-rise-93CH-5108811"
  ]
 }
