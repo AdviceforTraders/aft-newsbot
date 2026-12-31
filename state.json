@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2026-12-31T03:42:22+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
+   "title": "Analysis-China\u2019s consumer subsidy boom fades, leaving demand problem unsolved"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T03:34:36+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
+   "title": "Asia stocks ease on AI worries, Fed tightening outlook; annual gains intact"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T03:12:26+00:00",
    "link": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
    "title": "Trump signs legislation to ban Chinese cars through at least 2042"
@@ -788,36 +800,6 @@
    "date": "2026-12-29T22:39:05+00:00",
    "link": "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
    "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-29T22:15:40+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746",
-   "title": "Lula names Rossano Maranh\u00e3o as Banco do Brasil CEO amid farm loan crisis"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T22:12:43+00:00",
-   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T22:09:54+00:00",
-   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T21:59:45+00:00",
-   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-29T21:36:03+00:00",
-   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say"
   }
  ],
  "seen": [
@@ -2522,6 +2504,8 @@
   "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424",
   "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419",
   "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
-  "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445"
+  "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+  "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
+  "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449"
  ]
 }
