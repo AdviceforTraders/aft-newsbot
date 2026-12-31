@@ -10,6 +10,36 @@
  "last_brief": "2026-12-30",
  "recent": [
   {
+   "cat": "crypto",
+   "date": "2026-12-31T10:25:50+00:00",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T10:12:59+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
+   "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T10:02:00+00:00",
+   "link": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+   "title": "7 celebrities who celebrated their success by buying homes for their parents"
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T09:59:00+00:00",
+   "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+   "title": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action."
+  },
+  {
+   "cat": "stocks",
+   "date": "2026-12-31T09:53:17+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5108546",
+   "title": "Why is Rubrik stock surging today?"
+  },
+  {
    "cat": "stocks",
    "date": "2026-12-31T09:24:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
@@ -806,18 +836,6 @@
    "date": "2026-12-30T05:07:25+00:00",
    "link": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
    "title": "S. Korea blocks Naver\u2019s $11 bln takeover of top crypto exchange operator"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T03:58:16+00:00",
-   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T03:48:36+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
-   "title": "South Korea blocks Naver\u2019s $11 billion takeover of crypto exchange operator"
   }
  ],
  "seen": [
@@ -2546,6 +2564,17 @@
   "https://www.investing.com/news/stock-market-news/brunello-cucinelli-hit-by-ransom-demand-after-cyberattack-5108531",
   "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528",
   "https://www.investing.com/news/stock-market-news/why-is-anglo-american-stock-rallying-today-93CH-5108527",
-  "https://www.investing.com/news/stock-market-news/why-is-fresnillo-stock-gaining-today-93CH-5108526"
+  "https://www.investing.com/news/stock-market-news/why-is-fresnillo-stock-gaining-today-93CH-5108526",
+  "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
+  "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
+  "WP-MKTW-0005399839",
+  "WP-MKTW-0005401442",
+  "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5108546",
+  "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-rallying-today-93CH-5108545",
+  "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-climbing-today-93CH-5108544",
+  "https://www.investing.com/news/stock-market-news/why-is-okta-stock-rallying-today-93CH-5108542",
+  "https://www.investing.com/news/stock-market-news/why-is-crowdstrike-stock-rallying-today-93CH-5108541",
+  "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
+  "https://www.investing.com/news/stock-market-news/why-is-teck-resources-stock-surging-today-93CH-5108539"
  ]
 }
