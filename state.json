@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2027-01-01T18:04:00+00:00",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+  },
+  {
+   "cat": "crypto",
+   "date": "2027-01-01T18:01:03+00:00",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T18:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily."
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T17:54:10+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst"
+  },
+  {
+   "cat": "stocks",
    "date": "2027-01-01T17:22:00+00:00",
    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
    "title": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
@@ -446,42 +470,6 @@
    "date": "2026-12-31T12:56:24+00:00",
    "link": "https://www.investing.com/news/stock-market-news/boeing-vs-airbus-valuation-risks-and-2027-outlook-compared-93CH-5108711",
    "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-31T12:40:29+00:00",
-   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-31T12:30:00+00:00",
-   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:06:16+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681",
-   "title": "Trump signs US aviation safety bill after fatal air collision"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:04:55+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/these-healthcare-stocks-are-wall-streets-top-consensus-buys-for-2027-93CH-5108680",
-   "title": "These healthcare stocks are Wall Street\u2019s top consensus buys for 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:00:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
-   "title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:00:00+00:00",
-   "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-   "title": "Why Elon Musk\u2019s $1 trillion target for SpaceX revenue in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds"
   }
  ],
  "seen": [
@@ -2342,6 +2330,10 @@
   "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
   "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
   "WP-MKTW-0005389185",
-  "WP-MKTW-0005379012"
+  "WP-MKTW-0005379012",
+  "https://decrypt.co/?p=385838",
+  "WP-MKTW-0005401958",
+  "WP-MKTW-0005374732",
+  "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
  ]
 }
