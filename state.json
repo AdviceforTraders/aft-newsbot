@@ -11,6 +11,30 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2027-01-01T05:12:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+   "title": "China vows countermeasures over US law banning Chinese cars"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T04:46:07+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+   "title": "NIO says Dec EV deliveries fall 26%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T04:45:42+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
+   "title": "Li Auto December deliveries fall 6%"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T04:45:39+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
+   "title": "XPENG says Dec deliveries jump 61%"
+  },
+  {
+   "cat": "stocks",
    "date": "2027-01-01T04:11:34+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
    "title": "Anthropic says Claude \u2018unintentionally\u2019 sent user data to third party"
@@ -584,36 +608,6 @@
    "date": "2026-12-31T00:22:00+00:00",
    "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
    "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T23:26:58+00:00",
-   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "US agencies name cryptographic algorithms at risk from AI advances"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T23:13:14+00:00",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T23:00:22+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/apollos-rowan-black-relinquish-board-nomination-rights-5108258",
-   "title": "Apollo\u2019s Rowan, Black relinquish board nomination rights"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T22:54:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
-   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T22:42:00+00:00",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019"
   }
  ],
  "seen": [
@@ -2453,6 +2447,10 @@
   "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
   "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
   "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
-  "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
+  "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
+  "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+  "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+  "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
+  "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635"
  ]
 }
