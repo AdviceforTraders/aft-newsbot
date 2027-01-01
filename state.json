@@ -11,6 +11,24 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2027-01-01T17:22:00+00:00",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "title": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T17:15:00+00:00",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable."
+  },
+  {
+   "cat": "crypto",
+   "date": "2027-01-01T17:13:39+00:00",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Where crypto\u2019s biggest predictions went wrong in 2026"
+  },
+  {
+   "cat": "stocks",
    "date": "2027-01-01T16:42:19+00:00",
    "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
    "title": "BYD ends 2026 as Brazil\u2019s fourth-largest automaker, nearly doubling market share"
@@ -2321,6 +2339,9 @@
   "https://decrypt.co/?p=385787",
   "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
   "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
-  "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
+  "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+  "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+  "WP-MKTW-0005389185",
+  "WP-MKTW-0005379012"
  ]
 }
