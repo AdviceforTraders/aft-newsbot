@@ -10,6 +10,18 @@
  "last_brief": "2027-01-01",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2027-01-01T16:42:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+   "title": "BYD ends 2026 as Brazil\u2019s fourth-largest automaker, nearly doubling market share"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T16:36:14+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+   "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
+  },
+  {
    "cat": "crypto",
    "date": "2027-01-01T16:14:13+00:00",
    "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -452,30 +464,6 @@
    "date": "2026-12-31T12:00:00+00:00",
    "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
    "title": "Why Elon Musk\u2019s $1 trillion target for SpaceX revenue in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T10:56:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
-   "title": "Citi\u2019s 2027 U.S. equity strategy outlook: Where macro meets micro"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T10:42:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
-   "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T10:41:09+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/carlyle-fm-launch-435-million-bid-to-take-gpi-private-93CH-5108586",
-   "title": "Carlyle, FM launch \u20ac435 million bid to take GPI private"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T10:36:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports"
   }
  ],
  "seen": [
@@ -2331,6 +2319,8 @@
   "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
   "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
   "https://decrypt.co/?p=385787",
-  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703"
+  "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+  "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+  "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
  ]
 }
