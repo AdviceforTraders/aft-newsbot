@@ -11,6 +11,18 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2027-01-01T03:18:19+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents"
+  },
+  {
+   "cat": "stocks",
+   "date": "2027-01-01T02:18:25+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+   "title": "China court declares Evergrande\u2019s main property unit bankrupt"
+  },
+  {
+   "cat": "stocks",
    "date": "2026-12-31T23:48:22+00:00",
    "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
    "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months"
@@ -620,60 +632,6 @@
    "date": "2026-12-30T21:46:13+00:00",
    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "title": "Fed officials float larger rate hikes as inflation progress stalls"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T21:31:30+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-098-5107985",
-   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T21:31:02+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5107979",
-   "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T21:30:35+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-060-5107968",
-   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.60%"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T21:30:05+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-007-5107942",
-   "title": "Brazil stocks lower at close of trade; Bovespa down 0.07%"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-30T20:56:52+00:00",
-   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-   "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T20:54:23+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819",
-   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T20:38:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/midcap-biotech-sector-outlook-sentiment-fundamentals-and-stock-pick-93CH-5107808",
-   "title": "Midcap biotech sector outlook: sentiment, fundamentals, and stock pick"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T20:37:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/quantum-computing-stocks-sentiment-fundamentals-and-a-relative-ranking-93CH-5107807",
-   "title": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-30T20:37:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ionq-valuation-and-catalysts-quantum-growth-priced-at-29x-forward-sales-93CH-5107806",
-   "title": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales"
   }
  ],
  "seen": [
@@ -2510,6 +2468,8 @@
   "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
   "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
   "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
-  "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544"
+  "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+  "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+  "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618"
  ]
 }
