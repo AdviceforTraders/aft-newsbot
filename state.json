@@ -11,6 +11,12 @@
  "recent": [
   {
    "cat": "stocks",
+   "date": "2027-01-01T19:00:49+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+   "title": "Manufacturing PMI and Fed\u2019s Barr among economic events due Monday"
+  },
+  {
+   "cat": "stocks",
    "date": "2027-01-01T18:04:00+00:00",
    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
@@ -446,30 +452,6 @@
    "date": "2026-12-31T13:30:00+00:00",
    "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
    "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:59:52+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/gm-vs-ford-vs-stellantis-ranking-the-best-hold-through-2027-93CH-5108716",
-   "title": "GM vs Ford vs Stellantis: ranking the best hold through 2027"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:58:18+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715",
-   "title": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:58:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-   "title": "Canada futures flat on New Year\u2019s Eve, caps 11.4% annual gain"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T12:56:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/boeing-vs-airbus-valuation-risks-and-2027-outlook-compared-93CH-5108711",
-   "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared"
   }
  ],
  "seen": [
@@ -2334,6 +2316,7 @@
   "https://decrypt.co/?p=385838",
   "WP-MKTW-0005401958",
   "WP-MKTW-0005374732",
-  "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+  "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+  "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
  ]
 }
