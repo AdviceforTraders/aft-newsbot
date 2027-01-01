@@ -10,6 +10,18 @@
  "last_brief": "2027-01-01",
  "recent": [
   {
+   "cat": "stocks",
+   "date": "2027-01-01T14:01:26+00:00",
+   "link": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+   "title": "Thursday insider buys and sells: Energy, biotech, and more"
+  },
+  {
+   "cat": "crypto",
+   "date": "2027-01-01T14:01:03+00:00",
+   "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?"
+  },
+  {
    "cat": "crypto",
    "date": "2027-01-01T13:33:03+00:00",
    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -500,36 +512,6 @@
    "date": "2026-12-31T09:05:18+00:00",
    "link": "https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534",
    "title": "Why is Teck Resources Class B stock surging today?"
-  },
-  {
-   "cat": "crypto",
-   "date": "2026-12-31T08:38:29+00:00",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T08:32:09+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
-   "title": "FTSE 100 today: Stocks eye sixth yearly gain as miners rally on copper surge"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T08:22:12+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
-   "title": "European shares ease on New Year\u2019s eve; cap 12% annual rally"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T08:18:56+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
-   "title": "European stocks muted in year-end trade; set for yearly gain"
-  },
-  {
-   "cat": "stocks",
-   "date": "2026-12-31T08:12:24+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
-   "title": "Factbox-What do Trump\u2019s new copper tariffs cover and who supplies the US?"
   }
  ],
  "seen": [
@@ -2380,6 +2362,8 @@
   "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
   "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
   "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
-  "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+  "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+  "https://decrypt.co/?p=385226",
+  "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683"
  ]
 }
