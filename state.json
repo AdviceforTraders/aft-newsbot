@@ -8,8 +8,14 @@
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
- "last_brief": "2027-01-01",
+ "last_brief": "2027-01-02",
  "recent": [
+  {
+   "cat": "stocks",
+   "date": "2027-01-02T13:00:00+00:00",
+   "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "title": "AI-driven layoffs jumped 160% in 2026 \u2014 but there\u2019s a bigger worry for job seekers in 2027"
+  },
   {
    "cat": "crypto",
    "date": "2027-01-02T08:51:00+00:00",
@@ -2034,6 +2040,7 @@
   "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
   "WP-MKTW-0005401999",
   "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
-  "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says"
+  "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+  "WP-MKTW-0005401267"
  ]
 }
