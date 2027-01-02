@@ -2,9 +2,9 @@
  "alerts": {
   "BTC:down": "2027-01-02T07:37:55.505186+00:00",
   "BTC:up": "2026-12-31T00:52:34.609406+00:00",
-  "ETH:down": "2026-12-21T13:35:30.723650+00:00",
+  "ETH:down": "2027-01-02T09:48:13.404823+00:00",
   "ETH:up": "2026-12-31T00:52:36.130470+00:00",
-  "SOL:down": "2026-12-21T13:35:32.235257+00:00",
+  "SOL:down": "2027-01-02T09:48:14.811440+00:00",
   "SOL:up": "2026-12-24T15:46:15.877950+00:00"
  },
  "community": {},
@@ -195,12 +195,6 @@
    "date": "2027-01-01T04:11:34+00:00",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
    "title": "Anthropic says Claude \u2018unintentionally\u2019 sent user data to third party"
-  },
-  {
-   "cat": "stocks",
-   "date": "2027-01-01T03:18:19+00:00",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-   "title": "Anthropic to audit data practices, vendor ties after privacy incidents"
   }
  ],
  "seen": [
